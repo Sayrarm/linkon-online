@@ -469,8 +469,8 @@ export const en = {
       addTeamButton: "+ Add Team",
       titleModalRename: "Rename Team",
       saveButton: "Save",
-      miniModeOn: "Full mode",
-      miniModeOff: "Mini mode",
+      miniModeOn: "Switch to mini mode",
+      miniModeOff: "Switch to full mode",
     },
     ChooseCompanion: {
       addButton: "Add Companion",

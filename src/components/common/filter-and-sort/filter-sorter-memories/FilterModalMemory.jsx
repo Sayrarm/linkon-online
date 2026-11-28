@@ -114,17 +114,24 @@ const FilterModalMemory = forwardRef(
         ];
 
         const optionsObtain = [
-            {value: "xspace-echo", label: "Xspace Echo"},
-            {value: "limited-banner", label: "Limited Banner"},
-            {value: "wishing-well", label: "Wishing Well"},
-            {value: "galaxy-explorer", label: "Galaxy Explorer"},
-            {value: "promise", label: "Promise"},
-            {value: "oracle-of-stars", label: "Oracle Of Stars"},
-            {value: "fondness-treasure", label: "Fondness Treasure"},
-            {value: "illusia-locus", label: "Illusia Locus"},
-            {value: "birthday-event", label: "Birthday Event"},
-            {value: "10-days-with-you", label: "10 Days With You"},
-            {value: "heartfelt-gift", label: "Heartfelt Gift"},
+          { value: "xspace-echo", label: "Xspace Echo" },
+          { value: "limited-banner", label: "Limited Banner" },
+          { value: "wishing-well", label: "Wishing Well" },
+          { value: "galaxy-explorer", label: "Galaxy Explorer" },
+          { value: "promise", label: "Promise" },
+          { value: "oracle-of-stars", label: "Oracle Of Stars" },
+          { value: "fondness-treasure", label: "Fondness Treasure" },
+          { value: "illusia-locus", label: "Illusia Locus" },
+          { value: "birthday-event", label: "Birthday Event" },
+          { value: "10-days-with-you", label: "10 Days With You" },
+          { value: "heartfelt-gift", label: "Heartfelt Gift" },
+          { value: "festive-blessing", label: "Festive Blessing" },
+          { value: "sweetie-silk", label: "Sweetie Silk" },
+          { value: "touring-in-love", label: "Touring In Love" },
+          { value: "birthday-event", label: "Birthday Event" },
+          { value: "branch-event", label: "Branch Event" },
+          { value: "myth-event", label: "Myth Event" },
+          { value: "companion-rehearsal", label: "Companion Rehearsal" },
         ];
 
         const optionsAvailability = [

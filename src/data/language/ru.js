@@ -471,8 +471,8 @@ export const ru = {
       addTeamButton: "+ Добавить команду",
       titleModalRename: "Переименовать команду",
       saveButton: "Сохранить",
-      miniModeOn: "Стандарт режим",
-      miniModeOff: "Мини режим",
+      miniModeOn: "Сменить на мини режим",
+      miniModeOff: "Сменить на фулл режим",
     },
     ChooseCompanion: {
       addButton: "Добавить Компаньона",
