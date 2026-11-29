@@ -1,4 +1,4 @@
-import {getFixedBannerColor, getHashedColor} from "@components";
+import {getFixedBannerColor, getHashedColor} from "@data";
 
 export const getBannerColorMap = (banners) => {
     const result = new Map();

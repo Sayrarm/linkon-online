@@ -10,4 +10,6 @@ export { sortTableData } from "./tableSort.js";
 export { useTableSort } from "./useTableSort.js";
 export { useExcludedCards } from "./useExcludedCards.jsx";
 export { notifyActiveAccountChanged, useActiveAccount, notifySlotUpdated } from "./useActiveAccount.js";
-export { getBannerColorMap } from "./useBannerColorMap.js";
+export { getBannerColorMap } from "./banners-hooks/useBannerColorMap.js";
+export { useCalendarNavigation } from "./banners-hooks/useCalendarNavigation.js";
+export { usePredictEditing } from "./banners-hooks/usePredictEditing.js";

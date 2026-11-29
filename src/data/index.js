@@ -149,10 +149,8 @@ export {
 //about-data
 export { aboutData } from "./about-data.js";
 
-//banners data
+//common
 export { bannersDataFull } from "./banners-data-full.js";
-
-//banners data
 export { eventsData } from "./events-data.js";
 
 //my resources data
@@ -193,4 +191,33 @@ export { en } from "./language/en.js";
 export { ru } from "./language/ru.js";
 
 //banners data
-export { BANNER_TYPE_GROUPS, ALL_BANNER_TYPE_GROUPS, SPECIAL_GROUPS } from "./banners-data/banner-type-groups.js";
+export {
+  BANNER_TYPE_GROUPS,
+  ALL_BANNER_TYPE_GROUPS,
+  SPECIAL_GROUPS
+} from "./banners-data/banner-type-groups.js";
+export {
+  LONG_PRESS_MS,
+  TAP_MOVE_THRESHOLD,
+  WEEK_DAY_KEYS,
+  MINI_BAR_TOP,
+  MINI_LANE_STEP,
+  LANE_STEP,
+  BAR_BASE_TOP,
+  BAR_HEIGHT,
+  MIN_ROW_HEIGHT,
+} from "./banners-data/constants.js";
+export {
+  getFixedBannerColor,
+  getHashedColor,
+  getBannerTypeLabel,
+  getBannerColor,
+  getBannerCharacters,
+} from "./banners-data/bannerColors.js";
+export {
+  getMonthDays,
+  startOfDay,
+  applyTimezone,
+} from "./banners-data/dates.js";
+export { buildBannerSegments } from "./banners-data/bannerRange.js";
+export { getSpecialDayClass } from "./banners-data/specialDays.js";
