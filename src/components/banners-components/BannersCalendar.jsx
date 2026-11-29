@@ -10,6 +10,8 @@ import YearView from "./YearView";
 import MonthView from "./MonthView";
 import CustomBannerModal from "./CustomBannerModal.jsx";
 
+const getNow = () => new Date();
+
 function BannersCalendar({
   banners,
   initialDate = new Date(),
@@ -51,6 +53,11 @@ function BannersCalendar({
   const memoriesModalRef = useRef();
   const predictModalRef = useRef();
 
+  const todayTime = useMemo(
+    () => applyTimezone(getNow(), timezone)?.getTime() ?? getNow().getTime(),
+    [timezone],
+  );
+
   useEffect(() => {
     saveShowPredicts(showPredicts);
   }, [showPredicts]);
@@ -63,12 +70,6 @@ function BannersCalendar({
   const bannerColorMap = useMemo(
     () => getBannerColorMap(calendarBanners),
     [calendarBanners],
-  );
-
-  // Сегодняшняя дата с поправкой на часовой пояс сервера (считаем один раз)
-  const todayTime = useMemo(
-    () => applyTimezone(new Date(), timezone)?.getTime() ?? Date.now(),
-    [timezone],
   );
 
   // Баннеры для режима "месяц"
