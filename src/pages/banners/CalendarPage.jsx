@@ -16,16 +16,23 @@ import {
 } from "@components";
 import { useTranslation } from "react-i18next";
 import {
-    getBannerVisibleTypes,
-    getShowSpecialDays,
-    saveBannerVisibleTypes,
-    saveShowSpecialDays,
+  addPredict,
+  clearPredicts,
+  getBannerVisibleTypes,
+  getPredicts,
+  getShowPredicts,
+  getShowSpecialDays,
+  removePredict,
+  saveBannerVisibleTypes,
+  saveShowSpecialDays,
 } from "@localstorage";
 
 function CalendarPage() {
   const filterModalRef = useRef();
   const [editMode, setEditMode] = useState(false); // Режим редактирования
   const DEFAULT_VISIBLE_TYPES = ["banner"];
+  const [predicts, setPredicts] = useState(() => getPredicts());
+  const [showPredicts, setShowPredicts] = useState(getShowPredicts);
   const [visibleTypes, setVisibleTypes] = useState(
     () => getBannerVisibleTypes("banners"), // initial — из storage
   );
@@ -47,6 +54,12 @@ function CalendarPage() {
   } = useBannersFilter("banners");
 
   const { searchQuery, onSearch, clearSearch } = useBannersSearch("banners");
+
+  // Перечитываем предикты при монтировании/возврате на страницу,
+  // если их меняют где-то ещё (не обязательно, если только здесь)
+  useEffect(() => {
+    setPredicts(getPredicts());
+  }, []);
 
   // сохраняем при каждом изменении
   useEffect(() => {
@@ -91,14 +104,17 @@ function CalendarPage() {
     [],
   );
 
-  const allBanners = useMemo(
-    () => [
+  const allBanners = useMemo(() => {
+    const base = [
       ...bannersDataFull.map((b) => ({ ...b, source: "banners" })),
       ...battlePassAsBanners,
       ...eventsAsBanners,
-    ],
-    [battlePassAsBanners, eventsAsBanners],
-  );
+    ];
+    if (showPredicts) {
+      return [...base, ...predicts];
+    }
+    return base;
+  }, [battlePassAsBanners, eventsAsBanners, predicts, showPredicts]);
 
   // 3. Применяем только фильтры и поиск
   const processedBanners = useMemo(() => {
@@ -169,6 +185,19 @@ function CalendarPage() {
     },
   ];
 
+  const handleAddPredict = (predict) => {
+    const updated = addPredict(predict);
+    setPredicts(updated);
+  };
+  const handleRemovePredict = (id) => {
+    const updated = removePredict(id);
+    setPredicts(updated);
+  };
+  const handleClearPredicts = () => {
+    clearPredicts();
+    setPredicts([]);
+  };
+
   return (
     <section className={styles.calendarContainer}>
       <nav className={styles.navigationContainer}>
@@ -207,6 +236,12 @@ function CalendarPage() {
         setEditMode={setEditMode}
         showSpecialDays={showSpecialDays}
         bannersForPredict={bannersDataFull}
+        predicts={predicts}
+        showPredicts={showPredicts}
+        setShowPredicts={setShowPredicts}
+        onAddPredict={handleAddPredict}
+        onRemovePredict={handleRemovePredict}
+        onClearPredicts={handleClearPredicts}
       />
     </section>
   );

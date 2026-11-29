@@ -43,14 +43,15 @@ function CustomBannerModal({ open, onClose, onSave }) {
         const imagePath = character ? `../assets/icons/${imageName}_color.png` : "";
 
         const customBanner = {
-            id: `custom-${Date.now()}`,
-            name: name,
-            type: type,
-            customChar: character, // Сохраняем выбранного персонажа
-            image: imagePath, // Автоматическая картинка
-            cardIds: [],
-            rerun: false,
-            isCustom: true, // Флаг кастомного баннера
+          id: `custom-${Date.now()}`,
+          name: name,
+          type: type,
+          customChar: character, // Сохраняем выбранного персонажа
+          char: character || null,
+          image: imagePath, // Автоматическая картинка
+          cardIds: [],
+          rerun: false,
+          isCustom: true, // Флаг кастомного баннера
         };
 
         onSave(customBanner);

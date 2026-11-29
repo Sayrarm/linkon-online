@@ -11,14 +11,28 @@ import { memoriesData } from "@data";
 
 // Вспомогательная функция: получить уникальных персонажей баннера
 const getBannerCharacters = (banner) => {
-    const chars = new Set();
-    banner.cardIds?.forEach((cardId) => {
-        const memory = memoriesData.find((m) => m.id === cardId);
-        if (memory) {
-            chars.add(memory.char);
-        }
-    });
-    return Array.from(chars);
+  const chars = new Set();
+
+  // 1. Персонаж из cardIds (как было)
+  banner.cardIds?.forEach((cardId) => {
+    const memory = memoriesData.find((m) => m.id === cardId);
+    if (memory) {
+      chars.add(memory.char);
+    }
+  });
+
+  // 2. Кастомный/предикт-баннер: персонаж лежит в customChar
+  if (banner.customChar) {
+    chars.add(banner.customChar);
+  }
+
+  // 3. На всякий случай — если где-то уже есть готовое поле
+  if (banner.char) chars.add(banner.char);
+  if (Array.isArray(banner.characters)) {
+    banner.characters.forEach((c) => c && chars.add(c));
+  }
+
+  return Array.from(chars);
 };
 
 export const useBannersFilter = (prefix = "") => {

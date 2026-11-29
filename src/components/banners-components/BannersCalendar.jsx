@@ -6,24 +6,14 @@ import {
     getBannerTypeLabel,
 } from "./bannerColors.js";
 import {getBannerColorMap, getImageUrl} from "@hooks";
-import { memoriesData } from "@data";
 import {
-  CardList,
   ModalWindow,
   useTimezone,
-  BannerPeriod,
   BannerList,
   BannerDetails,
 } from "@components";
 import { useTranslation } from "react-i18next";
-import {
-    getPredicts,
-    addPredict,
-    clearPredicts,
-    removePredict,
-    getShowPredicts,
-    saveShowPredicts
-} from "@localstorage";
+import { saveShowPredicts } from "@localstorage";
 import CustomBannerModal from "./CustomBannerModal.jsx";
 import { useScreenshot } from "@hooks";
 import {useSearchParams} from "react-router-dom";
@@ -362,6 +352,12 @@ function BannersCalendar({
   setEditMode,
   showSpecialDays = true,
   bannersForPredict,
+  predicts,
+  showPredicts,
+  setShowPredicts,
+  onAddPredict,
+  onRemovePredict,
+  onClearPredicts,
 }) {
   const { timezone } = useTimezone();
   const { t, i18n } = useTranslation();
@@ -403,9 +399,6 @@ function BannersCalendar({
   const LONG_PRESS_MS = 100;
   const TAP_MOVE_THRESHOLD = 8;
 
-  // СТЕЙТ ДЛЯ ПОКАЗА/СКРЫТИЯ ПРЕДИКТОВ
-  const [showPredicts, setShowPredicts] = useState(getShowPredicts);
-
   // НОВЫЙ СТЕЙТ: выбранный предикт для удаления
   const [selectedPredictId, setSelectedPredictId] = useState(null);
 
@@ -416,7 +409,6 @@ function BannersCalendar({
   const memoriesModalRef = useRef();
 
   const [selectedDays, setSelectedDays] = useState([]);
-  const [predicts, setPredicts] = useState(() => getPredicts());
   const predictModalRef = useRef();
 
   // ===== СОСТОЯНИЕ ДЛЯ КАСТОМНОГО БАННЕРА =====
@@ -443,12 +435,14 @@ function BannersCalendar({
   }, [viewMode, selectedYear, selectedMonth]);
 
   // Сброс выбранных дней при выходе из режима
-  useEffect(() => {
-    if (!editMode) {
+  const handleToggleEditMode = () => {
+    const next = !editMode;
+    setEditMode(next);
+    if (!next) {
       setSelectedDays([]);
       setSelectedPredictId(null);
     }
-  }, [editMode]);
+  };
 
   // Очистка таймера при размонтировании
   useEffect(() => {
@@ -460,16 +454,10 @@ function BannersCalendar({
     };
   }, []);
 
-  const allBanners = useMemo(() => {
-    if (showPredicts) {
-      return [...banners, ...predicts];
-    }
-    return banners;
-  }, [banners, predicts, showPredicts]);
-
-  const calendarBanners = useMemo(() => {
-    return allBanners.filter((b) => b.endDate !== "permanently");
-  }, [allBanners]);
+  const calendarBanners = useMemo(
+    () => banners.filter((b) => b.endDate !== "permanently"),
+    [banners],
+  );
 
   const bannerColorMap = useMemo(
     () => getBannerColorMap(calendarBanners),
@@ -730,8 +718,7 @@ function BannersCalendar({
       isPredict: true,
     };
 
-    const updatedPredicts = addPredict(predict);
-    setPredicts(updatedPredicts);
+    onAddPredict(predict);
 
     setSelectedDays([]);
     // Закрываем модалку
@@ -761,8 +748,7 @@ function BannersCalendar({
       isCustom: true,
     };
 
-    const updatedPredicts = addPredict(predict);
-    setPredicts(updatedPredicts);
+    onAddPredict(predict);
 
     setSelectedDays([]);
     setIsCustomModalOpen(false);
@@ -771,8 +757,7 @@ function BannersCalendar({
   // ===== УДАЛЕНИЕ ВСЕХ ПРЕДИКТОВ =====
   const handleClearAllPredicts = () => {
     if (window.confirm("Вы уверены, что хотите удалить все предикты?")) {
-      clearPredicts();
-      setPredicts([]);
+      onClearPredicts();
       setSelectedPredictId(null);
     }
   };
@@ -780,8 +765,7 @@ function BannersCalendar({
   // ===== УДАЛЕНИЕ ОДНОГО ВЫБРАННОГО ПРЕДИКТА =====
   const handleRemoveSelectedPredict = () => {
     if (!selectedPredictId) return;
-    const updatedPredicts = removePredict(selectedPredictId);
-    setPredicts(updatedPredicts);
+    onRemovePredict(selectedPredictId);
     setSelectedPredictId(null);
   };
 
@@ -1045,7 +1029,7 @@ function BannersCalendar({
         <div className={styles.predictContainer}>
           {/* Кнопка входа/выхода из режима редактирования - ТОЛЬКО В РЕЖИМЕ МЕСЯЦА */}
           <button
-            onClick={() => setEditMode(!editMode)}
+            onClick={handleToggleEditMode}
             className={`${styles.addPredictButton} ${editMode ? styles.exitEditModeButton : styles.editModeButton}`}
           >
             {editMode
