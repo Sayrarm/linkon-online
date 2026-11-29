@@ -748,6 +748,7 @@ export const en = {
       hidePredicts: "Prediction On",
       showPredicts: "Prediction Off",
       linkWiki: "More info about event on Wiki",
+      clearPredictsConfirm: "Are you sure you want to delete all predictions?",
     },
     CustomBannerModal: {
       alertName: "Enter the name of the banner",

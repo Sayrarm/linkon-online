@@ -1,10 +1,18 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import {useTimezone} from "@components";
-import { useScreenshot, getBannerColorMap } from "@hooks";
-import { ModalWindow, BannerList, BannerDetails } from "@components";
+import {
+  useScreenshot,
+  getBannerColorMap,
+  useCalendarNavigation,
+  usePredictEditing,
+} from "@hooks";
+import {
+  ModalWindow,
+  BannerList,
+  BannerDetails,
+  useTimezone,
+} from "@components";
 import { saveShowPredicts } from "@localstorage";
-import { useCalendarNavigation, usePredictEditing } from "@hooks";
 import { buildBannerSegments, getMonthDays, applyTimezone } from "@data";
 import YearView from "./YearView";
 import MonthView from "./MonthView";
@@ -154,7 +162,7 @@ function BannersCalendar({
   };
 
   const handleClearAllPredicts = () => {
-    if (window.confirm("Вы уверены, что хотите удалить все предикты?")) {
+    if (window.confirm(t("BannersCalendar.clearPredictsConfirm"))) {
       onClearPredicts();
       setSelectedPredictId(null);
     }

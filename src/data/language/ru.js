@@ -752,6 +752,7 @@ export const ru = {
       hidePredicts: "С предиктами",
       showPredicts: "Без предиктов",
       linkWiki: "Больше инфо об Эвенте на Вики",
+      clearPredictsConfirm: "Вы уверены, что хотите удалить все предикты?",
     },
     CustomBannerModal: {
       alertName: "Введите название баннера",
