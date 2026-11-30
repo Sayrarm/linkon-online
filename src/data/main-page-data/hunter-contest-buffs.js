@@ -200,21 +200,20 @@ export const hunterContestBuffs = [
     teamAStella2: "../assets/icons/amber.png",
     teamAStella2Count: 1,
     teamA:
-        "Charged ATK Boost: After a Charged Attack hits an enemy, Active Skill DMG taken by all enemies is increased by 8% for 15s, up to 48%. This can trigger at most once per attack.",
+      "Charged ATK Boost: After a Charged Attack hits an enemy, Active Skill DMG taken by all enemies is increased by 8% for 15s, up to 48%. This can trigger at most once per attack.",
 
     teamBStella1: "../assets/icons/sapphire.png",
     teamBStella1Count: 4,
     teamBStella2: "../assets/icons/emerald.png",
     teamBStella2Count: 1,
     teamB:
-        "Collaborative Fusion: Enemies hit by Support Skills take 80% more Basic Attack DMG for 5s.",
+      "Collaborative Fusion: Enemies hit by Support Skills take 80% more Basic Attack DMG for 5s.",
 
     teamCStella1: "../assets/icons/emerald.png",
     teamCStella1Count: 3,
     teamCStella2: "../assets/icons/pearl.png",
     teamCStella2Count: 1,
-    teamC:
-        "Empowerment: Increases ATK of all allied units.",
+    teamC: "Empowerment: Increases ATK of all allied units.",
 
     active: false,
   },
@@ -225,21 +224,20 @@ export const hunterContestBuffs = [
     teamAStella2: "../assets/icons/amber.png",
     teamAStella2Count: 1,
     teamA:
-        "Press On Stacks: After an Active Skill is used, Support Skill damage increases by 35% for 4s. This effect can stack up to 3 time(s).",
+      "Press On Stacks: After an Active Skill is used, Support Skill damage increases by 35% for 4s. This effect can stack up to 3 time(s).",
 
     teamBStella1: "../assets/icons/pearl.png",
     teamBStella1Count: 4,
     teamBStella2: "../assets/icons/ruby.png",
     teamBStella2Count: 1,
     teamB:
-        "Weakness Anchorage: Weakened enemies take 100% more Charged Attack DMG.",
+      "Weakness Anchorage: Weakened enemies take 100% more Charged Attack DMG.",
 
     teamCStella1: "../assets/icons/amber.png",
     teamCStella1Count: 3,
     teamCStella2: "../assets/icons/pearl.png",
     teamCStella2Count: 1,
-    teamC:
-        "Overload: Increases CRIT rate of all allied units.",
+    teamC: "Overload: Increases CRIT rate of all allied units.",
 
     active: false,
   },
@@ -250,21 +248,21 @@ export const hunterContestBuffs = [
     teamAStella2: "../assets/icons/ruby.png",
     teamAStella2Count: 1,
     teamA:
-        "Oath Amplification: After using the Ardent Oath, DMG dealt by you and Companion increases by 100% for 10s.",
+      "Oath Amplification: After using the Ardent Oath, DMG dealt by you and Companion increases by 100% for 10s.",
 
     teamBStella1: "../assets/icons/pearl.png",
     teamBStella1Count: 4,
     teamBStella2: "../assets/icons/violet.png",
     teamBStella2Count: 1,
     teamB:
-        "Press On: After using an Active or Support Skills, all allied units can deal up to 40% more DMG with their basic attacks for 10 seconds. The DMG boost effect depends on the number of allied units.",
+      "Press On: After using an Active or Support Skills, all allied units can deal up to 40% more DMG with their basic attacks for 10 seconds. The DMG boost effect depends on the number of allied units.",
 
     teamCStella1: "../assets/icons/emerald.png",
     teamCStella1Count: 3,
     teamCStella2: "../assets/icons/amber.png",
     teamCStella2Count: 1,
     teamC:
-        "DMG increase: Increases DMG against vulnerable Boss for all allied units.",
+      "DMG increase: Increases DMG against vulnerable Boss for all allied units.",
 
     active: false,
   },
@@ -275,21 +273,20 @@ export const hunterContestBuffs = [
     teamAStella2: "../assets/icons/emerald.png",
     teamAStella2Count: 1,
     teamA:
-        "Restrained: Deal 30% more DMG to Wanderers that are restrained from moving.",
+      "Restrained: Deal 30% more DMG to Wanderers that are restrained from moving.",
 
     teamBStella1: "../assets/icons/ruby.png",
     teamBStella1Count: 4,
     teamBStella2: "../assets/icons/sapphire.png",
     teamBStella2Count: 1,
     teamB:
-        "Weakened Boost: Resonance Skill's damage dealt to Wanderers under the weakened state will be increased by 80%.",
+      "Weakened Boost: Resonance Skill's damage dealt to Wanderers under the weakened state will be increased by 80%.",
 
     teamCStella1: "../assets/icons/sapphire.png",
     teamCStella1Count: 3,
     teamCStella2: "../assets/icons/ruby.png",
     teamCStella2Count: 1,
-    teamC:
-        "Advancement: Increases CRIT DMG of all allied units.",
+    teamC: "Advancement: Increases CRIT DMG of all allied units.",
 
     active: false,
   },
@@ -300,21 +297,20 @@ export const hunterContestBuffs = [
     teamAStella2: "../assets/icons/emerald.png",
     teamAStella2Count: 1,
     teamA:
-        "Collaborative Fusion: Enemies hit by Support Skills take 80% more Basic Attack DMG for 5s.",
+      "Collaborative Fusion: Enemies hit by Support Skills take 80% more Basic Attack DMG for 5s.",
 
     teamBStella1: "../assets/icons/emerald.png",
     teamBStella1Count: 4,
     teamBStella2: "../assets/icons/violet.png",
     teamBStella2Count: 1,
     teamB:
-        "Press On Coupling: After using the Support Skill, enemies take 30% increased damage from non-Basic Attacks for 3s",
+      "Press On Coupling: After using the Support Skill, enemies take 30% increased damage from non-Basic Attacks for 3s",
 
     teamCStella1: "../assets/icons/pearl.png",
     teamCStella1Count: 3,
     teamCStella2: "../assets/icons/emerald.png",
     teamCStella2Count: 1,
-    teamC:
-        "Empowerment: Increases ATK of all allied units.",
+    teamC: "Empowerment: Increases ATK of all allied units.",
 
     active: false,
   },
@@ -325,21 +321,44 @@ export const hunterContestBuffs = [
     teamAStella2: "../assets/icons/ruby.png",
     teamAStella2Count: 1,
     teamA:
-        "Weakness Anchorage: Weakened enemies take 100% more Charged Attack DMG.",
+      "Weakness Anchorage: Weakened enemies take 100% more Charged Attack DMG.",
 
     teamBStella1: "../assets/icons/ruby.png",
     teamBStella1Count: 4,
     teamBStella2: "../assets/icons/amber.png",
     teamBStella2Count: 1,
     teamB:
-        "Press On Stacks: After an Active Skill is used, Support Skill damage increases by 35% for 4s. This effect can stack up to 3 time(s).",
+      "Press On Stacks: After an Active Skill is used, Support Skill damage increases by 35% for 4s. This effect can stack up to 3 time(s).",
 
     teamCStella1: "../assets/icons/violet.png",
     teamCStella1Count: 3,
     teamCStella2: "../assets/icons/pearl.png",
     teamCStella2Count: 1,
-    teamC:
-        "Overload: Increases CRIT rate of all allied units.",
+    teamC: "Overload: Increases CRIT rate of all allied units.",
+
+    active: false,
+  },
+  {
+    id: 14,
+    teamAStella1: "../assets/icons/amber.png",
+    teamAStella1Count: 5,
+    teamAStella2: "../assets/icons/pearl.png",
+    teamAStella2Count: 1,
+    teamA:
+      "Stress Anchorage: Increases Active Skill by 60%. Within 3s after using an Active Skill, your next Charged Attack DMG increases by 120%.",
+
+    teamBStella1: "../assets/icons/pearl.png",
+    teamBStella1Count: 4,
+    teamBStella2: "../assets/icons/emerald.png",
+    teamBStella2Count: 1,
+    teamB:
+      "Deterrent: When your Companion takes DMG, your and his ATK increases by 10% for 10s, and a stack of Vulnerability will be applied to the Wanderers near your Companion. Each Vulnerability stack makes Wanderers take 6% more DMG for 12s. This can stack up to 3 times.",
+
+    teamCStella1: "../assets/icons/ruby.png",
+    teamCStella1Count: 3,
+    teamCStella2: "../assets/icons/violet.png",
+    teamCStella2Count: 1,
+    teamC: "DMG increase: Increases DMG against vulnerable Boss for all allied units.",
 
     active: true,
   },
