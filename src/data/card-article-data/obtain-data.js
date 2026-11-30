@@ -38,7 +38,7 @@ export const obtainData = [
       290, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 313, 314,
       315, 316, 317, 318, 320, 321, 323, 325, 326, 327, 328, 329, 330, 331, 332,
       333, 334, 335, 348, 349, 350, 351, 358, 359, 361, 385, 386, 412, 413, 420,
-      423, 424, 425, 426, 427, 429, 433, 434, 435, 436, 437, 438,
+      423, 424, 425, 426, 427, 429, 433, 434, 435, 436, 437, 438, 444, 445,
     ],
     description: "Can be obtain for 'Deepspace Wish' (Event Banner).",
     image: "../assets/main-page/modal-window/limited-banner.png",
@@ -129,7 +129,7 @@ export const obtainData = [
     obtain: "10 Days With You",
     memories: [
       224, 319, 133, 61, 241, 337, 147, 11, 67, 153, 247, 343, 15, 70, 346, 399,
-      401, 419, 428, 440
+      401, 419, 428, 440,
     ],
     description:
       "Log In Event. After the end of the event, the Memory ends up in Galaxy Explorer",
@@ -154,7 +154,7 @@ export const obtainData = [
   },
   {
     obtain: "Companion Rehearsal",
-    memories: [415, 8, 77, 262, 167, 357, 9, 75],
+    memories: [415, 8, 77, 262, 167, 357, 9, 75, 442],
     description:
       "Battle Event. After the end of the event, the Memory ends up in Galaxy Explorer",
     image: "../assets/main-page/modal-window/events.png",
@@ -164,7 +164,7 @@ export const obtainData = [
     obtain: "Myth Event",
     memories: [
       414, 416, 20, 7, 54, 78, 217, 261, 121, 166, 311, 356, 22, 17, 52, 76,
-      213, 259, 260, 118, 164, 165, 307, 354, 355,
+      213, 259, 260, 118, 164, 165, 307, 354, 355, 441, 443,
     ],
     description:
       "Event during the myth banner. After the end of the event, the Memory ends up in Galaxy Explorer",
@@ -203,6 +203,7 @@ export const obtainData = [
     image: "../assets/main-page/modal-window/events.png",
     bannerType: "touring-in-love",
   },
+  //не удаляй Limited Event и Standart Memories ниже, это для фильтра
   {
     obtain: "Limited Event",
     memories: [
@@ -223,7 +224,8 @@ export const obtainData = [
       352, 353, 224, 354, 355, 319, 164, 165, 259, 260, 133, 61, 241, 337, 147,
       75, 76, 64, 148, 243, 339, 11, 12, 66, 151, 246, 341, 9, 17, 67, 153, 356,
       357, 247, 166, 167, 343, 15, 261, 262, 70, 77, 78, 346, 8, 7, 399, 401,
-      414, 415, 419, 428, 422, 411, 384, 191, 39, 89, 277, 181, 371, 274, 367,
+      414, 415, 419, 428, 422, 411, 384, 191, 39, 89, 277, 181, 371, 274, 367, 439,
+      440, 444, 445, 441, 443, 442
     ],
     description: "Memory from 'Events'.",
     image: "../assets/main-page/modal-window/events.png",

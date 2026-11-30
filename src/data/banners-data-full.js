@@ -1125,4 +1125,15 @@ export const bannersDataFull = [
     active: true,
     type: "multi",
   },
+  {
+    id: 102,
+    name: "Immortal's Lullaby",
+    image: "../assets/banners/immortals-lullaby.png",
+    cardIds: [444, 445],
+    startDate: "2026-12-03T05:00:00",
+    endDate: "2026-12-17T04:59:59",
+    rerun: false,
+    active: true,
+    type: "myth",
+  },
 ];
