@@ -3,11 +3,9 @@ import { Link } from "react-router-dom";
 import styles from "./Memories.module.css";
 import {
   Card,
-  useSearch,
-  useSort,
-  useFilter,
   FilterSortBarMemories,
 } from "@components";
+import { useSearch, useSort, useFilter } from "@hooks";
 import { memoriesData as initialMemoriesData } from "@data";
 import {
   getCardSize,

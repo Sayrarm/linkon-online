@@ -14,3 +14,18 @@ export { getBannerColorMap } from "./banners-hooks/useBannerColorMap.js";
 export { useCalendarNavigation } from "./banners-hooks/useCalendarNavigation.js";
 export { usePredictEditing } from "./banners-hooks/usePredictEditing.js";
 export { useCalculatorState } from "./calculators-hooks/useCalculatorState.js";
+
+//filter banners
+export { useBannersFilter } from "./filter-banners/useBannersFilter.js";
+export { useBannersSearch } from "./filter-banners/useBannersSearch.js";
+export { useBannersSort } from "./filter-banners/useBannersSort.js";
+
+//filter memories
+export { useFilter } from "./filter-memories/useFilter.js";
+export { useSearch } from "./filter-memories/useSearch.js";
+export { useSort } from "./filter-memories/useSort.js";
+
+//filter protocores
+export { useProtocoreFilter } from "./filter-protocores/useProtocoreFilter.js";
+export { useProtocoreSearch } from "./filter-protocores/useProtocoreSearch.js";
+export { useProtocoreSort } from "./filter-protocores/useProtocoreSort.js";

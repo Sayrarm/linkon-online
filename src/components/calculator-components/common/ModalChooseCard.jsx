@@ -2,16 +2,14 @@ import {
   FilterSortBarMemories,
   ModalWindow,
   Card,
-  useFilter,
-  useSearch,
-  useSort,
 } from "@components";
+import { useSearch, useSort, useFilter } from "@hooks";
 import { forwardRef, useImperativeHandle, useRef, useState } from "react";
 import { enhanceMemoriesWithAvailability } from "@localstorage";
 import { memoriesData } from "@data";
 import styles from "./ModalChooseCard.module.css";
 import { useTranslation } from "react-i18next";
-import {NavLink} from "react-router-dom";
+import { NavLink } from "react-router-dom";
 
 const ModalChooseCard = forwardRef(({ onSelectCard }, ref) => {
   const [modalPlacement, setModalPlacement] = useState(null);
@@ -56,9 +54,9 @@ const ModalChooseCard = forwardRef(({ onSelectCard }, ref) => {
   const getAvailableCards = (placement) => {
     // Сначала получаем все доступные карточки
     const available = enhanceMemoriesWithAvailability(memoriesData).filter(
-        (card) =>
-            card.isAvailable === true &&
-            (placement === "any" || card.placementName === placement),
+      (card) =>
+        card.isAvailable === true &&
+        (placement === "any" || card.placementName === placement),
     );
 
     // Применяем фильтры
@@ -78,16 +76,16 @@ const ModalChooseCard = forwardRef(({ onSelectCard }, ref) => {
 
   // Все карточки пользователя (без учёта плейсмента и фильтров)
   const allUserCards = enhanceMemoriesWithAvailability(memoriesData).filter(
-      (card) => card.isAvailable === true
+    (card) => card.isAvailable === true,
   );
 
-// Карточки для текущего плейсмента (до фильтров/поиска/сортировки)
+  // Карточки для текущего плейсмента (до фильтров/поиска/сортировки)
   const cardsForPlacement =
-      modalPlacement === "any" || !modalPlacement
-          ? allUserCards
-          : allUserCards.filter((card) => card.placementName === modalPlacement);
+    modalPlacement === "any" || !modalPlacement
+      ? allUserCards
+      : allUserCards.filter((card) => card.placementName === modalPlacement);
 
-// Итоговый список после фильтров/поиска/сортировки
+  // Итоговый список после фильтров/поиска/сортировки
   const availableCards = getAvailableCards(modalPlacement);
 
   const resetAllSettings = () => {
@@ -101,9 +99,9 @@ const ModalChooseCard = forwardRef(({ onSelectCard }, ref) => {
   };
 
   const placementPart =
-      modalPlacement === "any" || !modalPlacement
-          ? ""
-          : modalPlacement.toUpperCase() + " ";
+    modalPlacement === "any" || !modalPlacement
+      ? ""
+      : modalPlacement.toUpperCase() + " ";
 
   return (
     <>
@@ -111,8 +109,8 @@ const ModalChooseCard = forwardRef(({ onSelectCard }, ref) => {
         ref={cardModalRef}
         title={
           placementPart
-              ? t('ModalChooseCard.selectCard', { placement: placementPart })
-              : t('ModalChooseCard.selectCardNoPlacement')
+            ? t("ModalChooseCard.selectCard", { placement: placementPart })
+            : t("ModalChooseCard.selectCardNoPlacement")
         }
         width={950}
         tag={
@@ -136,31 +134,30 @@ const ModalChooseCard = forwardRef(({ onSelectCard }, ref) => {
 
             <div className={styles.cardGrid}>
               {availableCards.map((card) => (
-                  <button
-                      key={card.id}
-                      className={styles.cardItem}
-                      onClick={() => handleSelectCard(card)}
-                  >
-                    <Card data={card} isSmall={true} showUserInfo={true} />
-                  </button>
+                <button
+                  key={card.id}
+                  className={styles.cardItem}
+                  onClick={() => handleSelectCard(card)}
+                >
+                  <Card data={card} isSmall={true} showUserInfo={true} />
+                </button>
               ))}
               {availableCards.length === 0 && (
-                  <div className={styles.emptyCards}>
-                    {allUserCards.length === 0 ? (
-                        <>
-                          {t('ModalChooseCard.zeroMessage1')}{" "}
-                          <NavLink
-                              className={styles.link}
-                              to="/memories"
-                          >
-                            {t('ModalChooseCard.zeroMessage2')}
-                          </NavLink>{" "}
-                          {t('ModalChooseCard.zeroMessage3')}
-                        </>
-                    ) : (
-                        t('ModalChooseCard.noCardsText', { modalPlacement: modalPlacement })
-                    )}
-                  </div>
+                <div className={styles.emptyCards}>
+                  {allUserCards.length === 0 ? (
+                    <>
+                      {t("ModalChooseCard.zeroMessage1")}{" "}
+                      <NavLink className={styles.link} to="/memories">
+                        {t("ModalChooseCard.zeroMessage2")}
+                      </NavLink>{" "}
+                      {t("ModalChooseCard.zeroMessage3")}
+                    </>
+                  ) : (
+                    t("ModalChooseCard.noCardsText", {
+                      modalPlacement: modalPlacement,
+                    })
+                  )}
+                </div>
               )}
             </div>
           </div>

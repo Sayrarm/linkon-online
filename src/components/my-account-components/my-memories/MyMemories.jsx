@@ -1,12 +1,10 @@
 import React, {useState, useEffect, useRef, useMemo, useCallback} from "react";
 import styles from "./MyMemories.module.css";
 import {
-    useSearch,
-    useSort,
-    useFilter,
-    FilterSortBarMemories,
-    MemoriesTable,
+  FilterSortBarMemories,
+  MemoriesTable,
 } from "@components";
+import { useSearch, useSort, useFilter } from "@hooks";
 import {
     memoriesData,
     getStatsWithRank,

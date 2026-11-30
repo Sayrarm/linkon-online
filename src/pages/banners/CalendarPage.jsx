@@ -11,9 +11,8 @@ import {
     AsideList,
     BannersCalendar,
     FilterSortBarBanners,
-    useBannersFilter,
-    useBannersSearch,
 } from "@components";
+import { useBannersFilter, useBannersSearch } from "@hooks";
 import { useTranslation } from "react-i18next";
 import {
   addPredict,

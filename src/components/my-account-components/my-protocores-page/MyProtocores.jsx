@@ -2,13 +2,15 @@ import React, { useState, useEffect, useRef } from "react";
 import styles from "./MyProtocores.module.css";
 import {
   ProtocoreBlock,
-  useProtocoreSearch,
-  useProtocoreFilter,
-  useProtocoreSort,
   FilterSortBarProtocores,
   OcrReader,
   ModalWindow
 } from "@components";
+import {
+  useProtocoreSearch,
+  useProtocoreFilter,
+  useProtocoreSort,
+} from "@hooks";
 import ModalWindowProtocore from "./ModalWindowProtocore.jsx";
 import {
   getProtocores,
