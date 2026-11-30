@@ -270,3 +270,33 @@ export const capsules = [
     img: "../assets/icons/energy-capsule-powerful.png",
   },
 ];
+
+// Список ресурсов для текста подтверждения при очистке.
+// Меняешь здесь — меняется и в confirm(), и в любом другом месте.
+export const CLEAR_ITEMS = [
+  "Bottles of Wishes",
+  "Core Energy",
+  "Credits",
+  "Crystals",
+  "Memory Heartsand",
+  "Ascension Crystal Boxes",
+  "Awakening Hearts",
+  "Diamonds",
+  "Wishes",
+  "Energy Capsules",
+];
+
+/**
+ * Собирает текст подтверждения для window.confirm.
+ * @param {(key: string) => string} t — функция перевода из react-i18next
+ * @returns {string}
+ */
+export function buildClearMessage(t) {
+  return (
+    t("resources.warning1") +
+    t("resources.warning2") +
+    CLEAR_ITEMS.map((name) => `• ${name}`).join("\n") +
+    "\n\n" +
+    t("resources.warning3")
+  );
+}
