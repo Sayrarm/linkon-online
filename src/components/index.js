@@ -25,8 +25,8 @@ export { default as TeamOptimizer } from "./calculator-components/optimizer/Team
 export { default as StatsComparisonTable } from "./calculator-components/optimizer/StatsComparisonTable.jsx";
 export { default as MemoryOptimizer } from "./calculator-components/optimizer/MemoryOptimizer.jsx";
 
-export { default as MemoryUpCalculator } from "./calculator-components/MemoryUpCalculator.jsx";
-export { default as ProtocoreCalculator } from "./calculator-components/ProtocoreCalculator.jsx";
+export { default as MemoryUpCalculator } from "./calculator-components/calculators/MemoryUpCalculator.jsx";
+export { default as ProtocoreCalculator } from "./calculator-components/calculators/ProtocoreCalculator.jsx";
 
 //card-article-components
 export { default as ButtonNavigationBlock } from "./card-article-components/ButtonNavigationBlock.jsx";

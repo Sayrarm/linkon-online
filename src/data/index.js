@@ -144,6 +144,7 @@ export {
   getRequiredStamina,
   getCreditDungeonRuns,
   getStaminaForCredits,
+  calcCreditRuns,
 } from "./calculator-data/protocore-functions.js";
 
 //about-data

@@ -574,6 +574,9 @@ export const ru = {
       equipButtonActive: "Экипировка...",
       progressText: "Поиск лучших протокоров, пожалуйста ожидайте...",
     },
+    CalculatorCommon: {
+      run: "забег(ов)",
+    },
     ProtocoreCalculator: {
       titleContainer: "Калькулятор Протокора",
       type: "Тип Протокора",
@@ -592,7 +595,6 @@ export const ru = {
       expPoint: "EXP",
       coreHuntRuns: '"Core Hunt" забегов:',
       perRun: "за забег",
-      run: "забег(ов)",
       stamina: "Stamina:",
       staminaPoint: "stamina",
       credits: "Credits:",
@@ -623,7 +625,6 @@ export const ru = {
       hearbreakerRuns: "Hearbreaker забегов:",
       crystalsRuns: '"{{crystalDungeonName}}" забегов:',
       perRun: "за забег",
-      run: "забег(ов)",
       beanieRuns: '"Mr. Beanie" забегов:',
       specialItem: "Спец. Предмет:",
       totalStamina: "Всего Stamina:",

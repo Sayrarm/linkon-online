@@ -570,6 +570,9 @@ export const en = {
       equipButtonActive: "Equipping...",
       progressText: "Calculating best protocores, please wait...",
     },
+    CalculatorCommon: {
+      run: "run(s)",
+    },
     ProtocoreCalculator: {
       titleContainer: "Protocore Calculator",
       type: "Protocore Type",
@@ -588,7 +591,6 @@ export const en = {
       expPoint: "EXP",
       coreHuntRuns: '"Core Hunt" runs:',
       perRun: "per run",
-      run: "run(s)",
       stamina: "Stamina:",
       staminaPoint: "stamina",
       credits: "Credits:",
@@ -619,7 +621,6 @@ export const en = {
       hearbreakerRuns: "Hearbreaker runs:",
       crystalsRuns: '"{{crystalDungeonName}}" runs:',
       perRun: "per run",
-      run: "run(s)",
       beanieRuns: '"Mr. Beanie" runs:',
       specialItem: "Special Item:",
       totalStamina: "Total Stamina:",

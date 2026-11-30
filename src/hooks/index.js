@@ -13,3 +13,4 @@ export { notifyActiveAccountChanged, useActiveAccount, notifySlotUpdated } from 
 export { getBannerColorMap } from "./banners-hooks/useBannerColorMap.js";
 export { useCalendarNavigation } from "./banners-hooks/useCalendarNavigation.js";
 export { usePredictEditing } from "./banners-hooks/usePredictEditing.js";
+export { useCalculatorState } from "./calculators-hooks/useCalculatorState.js";

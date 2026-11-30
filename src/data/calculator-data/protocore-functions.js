@@ -103,3 +103,12 @@ export const getStaminaForCredits = (creditsNeeded, dungeonLevel) => {
   const runs = getCreditDungeonRuns(creditsNeeded, dungeonLevel);
   return runs * CREDIT_DUNGEON_COST;
 };
+
+// Общий расчёт по кредитам (используется в обоих калькуляторах)
+export function calcCreditRuns(creditsNeeded, creditDungeonLevel) {
+  return {
+    runs: getCreditDungeonRuns(creditsNeeded, creditDungeonLevel),
+    stamina: getStaminaForCredits(creditsNeeded, creditDungeonLevel),
+  };
+}
+
