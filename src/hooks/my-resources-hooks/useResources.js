@@ -83,6 +83,20 @@ export function useResources() {
     saveCapsule(capsules);
   }, [capsules]);
 
+  // ===== СБРОС ВСЕГО =====
+  const resetAll = useCallback(() => {
+    setBottles({});
+    setHeartsand({});
+    setCrystals({});
+    setCrystalBoxes({});
+    setHearts({});
+    setCoreEnergy({});
+    setCredits("0");
+    setDiamonds("0");
+    setWish({});
+    setCapsules({});
+  }, []);
+
   // ===== ВОЗВРАЩАЕМ ВСЁ, ЧТО НУЖНО КОМПОНЕНТУ =====
   return {
     // Данные
@@ -113,5 +127,6 @@ export function useResources() {
 
     // Утилиты
     updateCount,
+    resetAll,
   };
 }

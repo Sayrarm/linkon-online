@@ -7,7 +7,7 @@ import {
   protocoreTypes,
   SUBSTAT_LEVELS,
 } from "@data";
-import { useTranslation } from "react-i18next"; //не удаляй, импорт работает лол
+
 
 // Получить значение мейн стата для указанного уровня
 export const getMainStatValue = (protocoreType, statName, level) => {
@@ -103,3 +103,12 @@ export const getStaminaForCredits = (creditsNeeded, dungeonLevel) => {
   const runs = getCreditDungeonRuns(creditsNeeded, dungeonLevel);
   return runs * CREDIT_DUNGEON_COST;
 };
+
+// Общий расчёт по кредитам (используется в обоих калькуляторах)
+export function calcCreditRuns(creditsNeeded, creditDungeonLevel) {
+  return {
+    runs: getCreditDungeonRuns(creditsNeeded, creditDungeonLevel),
+    stamina: getStaminaForCredits(creditsNeeded, creditDungeonLevel),
+  };
+}
+

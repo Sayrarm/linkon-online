@@ -2,17 +2,16 @@ import { useRef, useState, useMemo } from "react";
 import styles from "./BannerList.module.css";
 import {
   FlexibleTimer,
-  CardList,
   ModalWindow,
   FilterSortBarBanners,
+  BannerDetails,
+} from "@components";
+import {
+  getImageUrl,
   useBannersFilter,
   useBannersSearch,
   useBannersSort,
-  BannerDetails,
-} from "@components";
-import { memoriesData } from "@data";
-import { getImageUrl } from "@hooks";
-import BannerPeriod from "./BannerPeriod.jsx";
+} from "@hooks";
 import { useTranslation } from "react-i18next";
 
 function BannerList({ banners, showFilters = false, onSelect = null }) {

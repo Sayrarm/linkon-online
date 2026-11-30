@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo } from "react";
+import { useState, useMemo } from "react";
 import { Modal, Input, Select, Button } from "antd";
 import { useTranslation } from "react-i18next";
 
@@ -20,11 +20,12 @@ function CustomBannerModal({ open, onClose, onSave }) {
     ], [t]);
 
     // Сбрасываем персонажа, если выбран тип, где он не нужен
-    useEffect(() => {
-        if (type === "multi" || type === "standard") {
-            setCharacter("");
-        }
-    }, [type]);
+  const handleTypeChange = (nextType) => {
+    setType(nextType);
+    if (nextType === "multi" || nextType === "standard") {
+      setCharacter("");
+    }
+  };
 
     const showCharacterSelect = type === "solo" || type === "myth" || type === "birthday";
 
@@ -64,54 +65,70 @@ function CustomBannerModal({ open, onClose, onSave }) {
     };
 
     return (
-        <Modal
-            title={t('CustomBannerModal.titleModalOwnBanner')}
-            open={open}
-            onCancel={onClose}
-            footer={[
-                <Button key="back" onClick={onClose}>
-                    {t('CustomBannerModal.cancel')}
-                </Button>,
-                <Button key="submit" type="primary" onClick={handleSave}>
-                    {t('CustomBannerModal.save')}
-                </Button>,
-            ]}
+      <Modal
+        title={t("CustomBannerModal.titleModalOwnBanner")}
+        open={open}
+        onCancel={onClose}
+        footer={[
+          <Button key="back" onClick={onClose}>
+            {t("CustomBannerModal.cancel")}
+          </Button>,
+          <Button key="submit" type="primary" onClick={handleSave}>
+            {t("CustomBannerModal.save")}
+          </Button>,
+        ]}
+      >
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: "16px",
+            marginTop: "16px",
+          }}
         >
-            <div style={{ display: "flex", flexDirection: "column", gap: "16px", marginTop: "16px" }}>
-                <div>
-                    <label style={{ display: "block", marginBottom: "4px" }}>{t('CustomBannerModal.bannerName')}</label>
-                    <Input
-                        value={name}
-                        onChange={(e) => setName(e.target.value)}
-                        placeholder={t('CustomBannerModal.enterName')}
-                    />
-                </div>
+          <div>
+            <label style={{ display: "block", marginBottom: "4px" }}>
+              {t("CustomBannerModal.bannerName")}
+            </label>
+            <Input
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              placeholder={t("CustomBannerModal.enterName")}
+            />
+          </div>
 
-                <div>
-                    <label style={{ display: "block", marginBottom: "4px" }}>{t('CustomBannerModal.type')}</label>
-                    <Select
-                        style={{ width: "100%" }}
-                        value={type}
-                        onChange={setType}
-                        options={customTypes}
-                    />
-                </div>
+          <div>
+            <label style={{ display: "block", marginBottom: "4px" }}>
+              {t("CustomBannerModal.type")}
+            </label>
+            <Select
+              style={{ width: "100%" }}
+              value={type}
+              onChange={handleTypeChange}
+              options={customTypes}
+            />
+          </div>
 
-                {/* Показываем выбор персонажа только для Solo / Myth / Birthday */}
-                {showCharacterSelect && (
-                    <div>
-                        <label style={{ display: "block", marginBottom: "4px" }}>{t('CustomBannerModal.char')}</label>
-                        <Select
-                            style={{ width: "100%" }}
-                            value={character}
-                            onChange={setCharacter}
-                            placeholder={t('CustomBannerModal.chooseChar')}
-                            options={CHARACTERS.map((char) => ({ label: char, value: char }))}
-                        />
-                    </div>
-                )}
+          {/* Показываем выбор персонажа только для Solo / Myth / Birthday */}
+          {showCharacterSelect && (
+            <div>
+              <label style={{ display: "block", marginBottom: "4px" }}>
+                {t("CustomBannerModal.char")}
+              </label>
+              <Select
+                style={{ width: "100%" }}
+                value={character}
+                onChange={setCharacter}
+                placeholder={t("CustomBannerModal.chooseChar")}
+                options={CHARACTERS.map((char) => ({
+                  label: char,
+                  value: char,
+                }))}
+              />
             </div>
-        </Modal>
+          )}
+        </div>
+      </Modal>
     );
 }
 

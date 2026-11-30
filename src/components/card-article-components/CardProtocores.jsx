@@ -7,14 +7,16 @@ import React, {
 } from "react";
 import styles from "./CardProtocores.module.css";
 import {
-    ProtocoreBlock,
-    ModalWindow,
-    FilterSortBarProtocores,
-    ModalWindowProtocore,
-    useProtocoreSearch,
-    useProtocoreFilter,
-    useProtocoreSort,
+  ProtocoreBlock,
+  ModalWindow,
+  FilterSortBarProtocores,
+  ModalWindowProtocore,
 } from "@components";
+import {
+  useProtocoreSearch,
+  useProtocoreFilter,
+  useProtocoreSort,
+} from "@hooks";
 import {
     getProtocores,
     getCardProtocores,

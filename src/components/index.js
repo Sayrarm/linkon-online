@@ -1,6 +1,5 @@
 //banners-components
 export { default as BannersCalendar } from "./banners-components/BannersCalendar.jsx";
-export { getFixedBannerColor, getHashedColor } from "./banners-components/bannerColors.js";
 
 // battle-components
 export { default as AsideCompanionList } from "./battle-components/AsideCompanionList.jsx";
@@ -26,8 +25,8 @@ export { default as TeamOptimizer } from "./calculator-components/optimizer/Team
 export { default as StatsComparisonTable } from "./calculator-components/optimizer/StatsComparisonTable.jsx";
 export { default as MemoryOptimizer } from "./calculator-components/optimizer/MemoryOptimizer.jsx";
 
-export { default as MemoryUpCalculator } from "./calculator-components/MemoryUpCalculator.jsx";
-export { default as ProtocoreCalculator } from "./calculator-components/ProtocoreCalculator.jsx";
+export { default as MemoryUpCalculator } from "./calculator-components/calculators/MemoryUpCalculator.jsx";
+export { default as ProtocoreCalculator } from "./calculator-components/calculators/ProtocoreCalculator.jsx";
 
 //card-article-components
 export { default as ButtonNavigationBlock } from "./card-article-components/ButtonNavigationBlock.jsx";
@@ -46,19 +45,8 @@ export { default as BannerPeriod } from "./common/banners-components/BannerPerio
 export { default as BannerDetails } from "./common/banners-components/BannerDetails.jsx";
 
 export { default as FilterSortBarProtocores } from "./common/filter-and-sort/filter-sorter-protocores/FilterSortBarProtocores.jsx";
-export { useProtocoreFilter } from "./common/filter-and-sort/filter-sorter-protocores/useProtocoreFilter.js";
-export { useProtocoreSearch } from "./common/filter-and-sort/filter-sorter-protocores/useProtocoreSearch.js";
-export { useProtocoreSort } from "./common/filter-and-sort/filter-sorter-protocores/useProtocoreSort.js";
-
 export { default as FilterSortBarBanners } from "./common/filter-and-sort/filter-sorter-banners/FilterSortBarBanners.jsx";
-export { useBannersFilter } from "./common/filter-and-sort/filter-sorter-banners/useBannersFilter.js";
-export { useBannersSearch } from "./common/filter-and-sort/filter-sorter-banners/useBannersSearch.js";
-export { useBannersSort } from "./common/filter-and-sort/filter-sorter-banners/useBannersSort.js";
-
 export { default as FilterSortBarMemories } from "./common/filter-and-sort/filter-sorter-memories/FilterSortBarMemories.jsx";
-export { useFilter } from "./common/filter-and-sort/filter-sorter-memories/useFilter.js";
-export { useSearch } from "./common/filter-and-sort/filter-sorter-memories/useSearch.js";
-export { useSort } from "./common/filter-and-sort/filter-sorter-memories/useSort.js";
 
 export { default as Card } from "./common/Card.jsx";
 export { default as CardList } from "./common/CardList.jsx";
