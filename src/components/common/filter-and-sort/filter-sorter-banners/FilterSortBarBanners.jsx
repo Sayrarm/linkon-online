@@ -33,7 +33,33 @@ function FilterSortBarBanners({
     const typeOptions = [
       { value: "banner", label: t("FilterSortBarBanners.types.banner") },
       { value: "promise", label: t("FilterSortBarBanners.types.promise") },
-       {
+      {
+        value: "events-cards",
+        label: t("FilterSortBarBanners.types.events-cards"),
+      },
+      { value: "event", label: t("FilterSortBarBanners.types.event") },
+      {
+        value: "10-days-with-you",
+        label: t("FilterSortBarBanners.types.tenDaysWithYou"),
+      },
+      {
+        value: "heartfelt-gift",
+        label: t("FilterSortBarBanners.types.heartfeltGift"),
+      },
+      { value: "bd-event", label: t("FilterSortBarBanners.types.bd-event") },
+      {
+        value: "branch-event",
+        label: t("FilterSortBarBanners.types.branch-event"),
+      },
+      {
+        value: "myth-event",
+        label: t("FilterSortBarBanners.types.myth-event"),
+      },
+      {
+        value: "companion-rehearsal",
+        label: t("FilterSortBarBanners.types.companion-rehearsal"),
+      },
+      {
         value: "festive-blessing",
         label: t("FilterSortBarBanners.types.festive-blessing"),
       },
@@ -58,14 +84,6 @@ function FilterSortBarBanners({
         label: t("FilterSortBarBanners.types.touring-in-love"),
       },
       {
-        value: "10-days-with-you",
-        label: t("FilterSortBarBanners.types.tenDaysWithYou"),
-      },
-      {
-        value: "heartfelt-gift",
-        label: t("FilterSortBarBanners.types.heartfeltGift"),
-      },
-      {
         value: "kitty-tokens",
         label: t("FilterSortBarBanners.types.kittyTokens"),
       },
@@ -82,25 +100,6 @@ function FilterSortBarBanners({
       {
         value: "memory-growth",
         label: t("FilterSortBarBanners.types.memory-growth"),
-      },
-      {
-        value: "companion-rehearsal",
-        label: t("FilterSortBarBanners.types.companion-rehearsal"),
-      },
-      { value: "bd-event", label: t("FilterSortBarBanners.types.bd-event") },
-      {
-        value: "branch-event",
-        label: t("FilterSortBarBanners.types.branch-event"),
-      },
-      {
-        value: "myth-event",
-        label: t("FilterSortBarBanners.types.myth-event"),
-      },
-      
-      { value: "event", label: t("FilterSortBarBanners.types.event") },
-      {
-        value: "events-cards",
-        label: t("FilterSortBarBanners.types.events-cards"),
       },
     ];
     const characters = ["Xavier", "Zayne", "Rafayel", "Sylus", "Caleb"];
