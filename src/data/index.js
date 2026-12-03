@@ -27,6 +27,7 @@ export { storyCardInfo, mythTitle } from "./card-article-data/story-card-info.js
 //companion-battle-data
 export { asideComp } from "./companion-battle-data/aside-comp.js";
 export { compData } from "./companion-battle-data/comp-data-en.js";
+export { compDataRu } from "./companion-battle-data/comp-data-ru.js";
 export { default as glossary } from "./companion-battle-data/glossary.js";
 
 //lore-data
@@ -203,7 +204,7 @@ export {
   runOcr,
   canSaveOcrProtocore,
   saveOcrProtocore,
-  runOcrBatch
+  runOcrBatch,
 } from "./ocr-reader-data/ocr-protocore-utils.js";
 
 //language

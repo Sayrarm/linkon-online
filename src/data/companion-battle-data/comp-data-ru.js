@@ -3,38 +3,38 @@ export const compDataRu = [
     id: 66,
     cardIds: [444, 445],
     link: "koe",
-    img: "../assets/companions/rafayel-vmg.png",
-    imgWeapon: "../assets/companions/twilight-end.png",
-    imgSync: "../assets/companions/rafayel-sync-skills.png",
+    img: "../assets/companions/xavier-koe.png",
+    imgWeapon: "../assets/companions/astrashade.png",
+    imgSync: "../assets/companions/xavier-sync-skills.png",
     companionName: "Xavier: King of Elvenlume",
     speciality: "DPS | Burst | Buff",
     weaponName: "Astrashade",
     specialityMC: "DPS | Burst | Buff",
     supportSkill: "Hymns",
     supportSkillCooldown: "10 cек.",
-    supportSkillImg: "../assets/battle-icons/a2_skill_ry_2508_02.png",
+    supportSkillImg: "../assets/battle-icons/a2_skill_st_2107_02.png",
     supportSkillText: `
 Ксавье приходит вам на помощь и наделяет вас [Stellar Power] на 10 секунд.
 Пока действует [Stellar Power], вас невозможно остановить, а получаемый урон снижается на 40%. Последний удар вашей базовой атаки дополнительно активирует [Bloom] и конденсирует 1 [Amber Droplet]. [Bloom] наносит 270 + 144% от АТК + 571% от защиты урон по площади и создает 2 [Glimmering Stars] при попадании. Каждый из этих эффектов может активироваться не более одного раза за применение умения.
 [Empowered] Hymns: наделяя вас [Stellar Power], Ксавье также призывает эльфийскую волю, которая помогает вам атаковать, нанося 152 + 80% от АТК + 316% от защиты.    
         `,
     resonanceSkill: "Elvenlume's Return",
-    resonanceSkillCooldown: "15 sec.",
+    resonanceSkillCooldown: "15 сек.",
     resonanceSkillCost: "2 заряда энергии",
-    resonanceSkillImg: "../assets/battle-icons/a2_skill_ry_2508_03.png",
+    resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2107_03.png",
     resonanceSkillText: `
 [Astrashade] проходит между вашими руками и руками Ксавье, притягивая к себе как лучи света, так и врагов. Когда поток света рассеивается, [Astrashade] опускается, притягивая ближайших врагов и нанося урон в размере 1308 + 698 % от АТК + 2766 % от защиты плюс 1 [Protocore DMG].    
         `,
     ardentOath: "Embrace of Stars",
     ardentOathCost: "100% энергии Клятвы",
-    ardentOathImg: "../assets/battle-icons/a2_skill_ry_2508_04.png",
+    ardentOathImg: "../assets/battle-icons/a2_skill_st_2107_04.png",
     ardentOathText: `
 Вы резонируете с Ксавье, пробуждая бесчисленные крупицы звёздной пыли и превращая их в бесконечную реку.
 Мерцающее сияние возвращает всё в объятия звёзд, нанося огромный урон, равный 1800 + 960% от АТК + 3820% от защиты.
 В начале игры у вас 15% энергии Клятвы.
         `,
     passiveSkill: "Luminous Focus",
-    passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2508_01.png",
+    passiveSkillImg: "../assets/battle-icons/a2_skill_st_2107_01.png",
     passiveSkillText: `
 Когда второй или последний удар вашей обычной или заряженной атаки попадает по врагу, вы конденсируете 2 [Glimmering Stars], при этом эффект срабатывает не более одного раза за применение навыка. [Glimmering Stars] притягиваются к вам, каждая из них дает вам 5 единиц [Erelor's Blessing]. 
 [Erelor's Blessing] может быть заряжено максимум на 90 единиц.  Когда Благословение полностью заряжено, ваш активный навык заменяется на [Darkling Dominion].  При использовании [Darkling Dominion] расходуется все [Erelor's Blessing]. Вы поднимаетесь в воздух под эльфийским руководством, и [Astrashade] обрушивается на врага, нанося урон в размере 795 + 424% от АТК + 1681% от защиты, накладывая на пораженных врагов 1 стак [Suppression] и нанося дополнительный урон от [Suppression Weakness DMG] в размере 150 + 80% от АТК + 317% от защиты. Ксавье вместе с вами применяет активный навык [Endless Radiance], собирая силы эльфов для уничтожения врага и нанося урон в размере 725 + 389% от АТК + 1535% от защиты. 
@@ -45,7 +45,7 @@ export const compDataRu = [
 Во время [Royal Proxy] становятся доступны новые боевые способности и умения, а некоторые эффекты на вас не распространяются.
         `,
     basicAttackSync: "Dewleaf",
-    basicAttackSyncImg: "../assets/battle-icons/a2_skill_ry_2508_07.png",
+    basicAttackSyncImg: "../assets/battle-icons/a2_skill_st_2107_08.png",
     basicAttackSyncText: `
 Используйте Королевский скипетр, чтобы нанести до 4 ударов подряд.
 Первый удар: 143 + 76% к атаке + 303% к защите
@@ -55,8 +55,8 @@ export const compDataRu = [
 Заряженная атака создает глиф, наполненный сияющим светом, который наносит урон в размере 417 + 222% к атаке + 882% к защите.
         `,
     activeSkillSync_I: "Skybound Verdance",
-    activeSkillSyncCooldown_I: "5 sec.",
-    activeSkillSyncImg_I: "../assets/battle-icons/a2_skill_ry_2508_08.png",
+    activeSkillSyncCooldown_I: "5 сек.",
+    activeSkillSyncImg_I: "../assets/battle-icons/a2_skill_st_2107_09.png",
     activeSkillSyncText_I: `
 Ксавье сжимает в руке Королевский скипетр, позволяя свету и листьям рассеять весь хаос, нанося урон по одной цели в размере 316 + 168 % от АТК + 672 % от защиты.
 [Empowered] Skybound Verdance: листья и свет растут в тандеме, расцветая все больше и прорываясь сквозь пустоту, увеличивая наносимый урон еще на 100 %. Он становится неостановимым на 3 секунды. Использование этого навыка расходует [Starry Prayer] и уничтожает все [Stellashade Leaves].
@@ -64,14 +64,14 @@ export const compDataRu = [
         `,
     activeSkillSync_II: "Radiant Chorus",
     activeSkillSyncCooldown_II: "5 сек.",
-    activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_ry_2508_09.png",
+    activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_st_2107_11.png",
     activeSkillSyncText_II: `
 Тень Жизни подчиняется приказу Короля, пробуждая жизненную силу во всем сущем и нанося урон по области в размере 242 + 129% от АТК + 511% от защиты.
 [Empowered] Radiant Chorus: Тень Жизни расширяет радиус атаки и притягивает ближайших врагов, увеличивая наносимый урон еще на 100%. Он становится неостановимым на 3 секунды. Использование этого умения расходует [Starry Prayer] и уничтожает все [Stellashade Leaves].
 [Radiant Chorus] и [Skybound Verdance] имеют общее время восстановления. Использование [Empowered] (усиленного) активного навыка сокращает время восстановления.
         `,
     activeSkillSync_III: "Radiant Union",
-    activeSkillSyncImg_III: "../assets/battle-icons/a2_skill_ry_2508_10.png",
+    activeSkillSyncImg_III: "../assets/battle-icons/a2_skill_st_2107_13.png",
     activeSkillSyncText_III: `
 Янтарная душа подчиняется воле двух правителей и с радостью встречает их прибытие. Вы с Ксавье объединяете усилия, чтобы создать Высший глиф. Пока глиф активен, он наносит 5 ударов по врагам в радиусе действия, каждый из которых наносит урон в размере 32 + 17% от АТК + 67% от защиты. Когда действие глифа заканчивается, сияние обоих правителей расцветает, нанося урон в размере 630 + 336% от АТК + 1332% от защиты.
 Во время [Royal Proxy] некоторые атаки Ксавье при попадании конденсируют [Glimmering Stars] в количестве до 36 штук.
@@ -80,7 +80,7 @@ export const compDataRu = [
 По окончании действия навыка вы и Ксавье выходите из состояния [Royal Proxy], убирая с поля все [Amber Droplets], [Stellashade Leaves] и [Elven Breath], а также все [Glimmering Stars].
         `,
     passiveSkillSync: "Endless Renewal",
-    passiveSkillSyncImg: "../assets/battle-icons/a2_skill_ry_2508_06.png",
+    passiveSkillSyncImg: "../assets/battle-icons/a2_skill_st_2107_07.png",
     passiveSkillSyncText: `
 Во время [Royal Proxy] Ксавье будет конденсировать [Stellashade Leaves], подпитывая [Elven Breath].
 Максимальное количество [Stellashade Leaves] — 4. При каждой базовой или заряженной атаке Ксавье конденсирует [Stellashade Leaves], а при третьем и четвертом ударах базовой атаки может конденсировать дополнительные [Stellashade Leaves]; каждый из этих эффектов может срабатывать не более одного раза за применение навыка.
@@ -90,7 +90,7 @@ export const compDataRu = [
 Когда Ксавье применяет [Empowered] (усиленный) активный навык, каждое [Elven Breath] призывает эльфийскую волю, которая помогает в атаке, нанося 75 + 40% от АТК + 159% от защиты.
         `,
     basicAttack: "Starhold",
-    basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_01_ry_2508.png",
+    basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_01_st_2107.png",
     basicAttackText: `
 Используйте [Astrashade], чтобы выполнить комбо из 4 ударов.
 Первый удар: 105 + 56% АТК + 223% от защиты.
@@ -100,16 +100,16 @@ export const compDataRu = [
 Заряженная атака наносит врагам на своем пути урон в размере 292 + 156% АТК + 617% от защиты.
         `,
     activeSkill: "Severed Grace",
-    activeSkillCooldown: "10 sec.",
-    activeSkillCost: "1 energy charge",
-    activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_03_ry_2508.png",
+    activeSkillCooldown: "10 сек.",
+    activeSkillCost: "1 заряд энергии",
+    activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_02_st_2107.png",
     activeSkillText: `
 Янтарная душа сгущается, излучая яркий свет и нанося урон по области в размере 367 + 196% от АТК + 776% от защиты, накладывая 1 заряд [Suppression] на пораженных врагов и нанося дополнительный [Suppression Weakness DMG] в размере 150 + 80% от АТК + 317% от защиты.
 При ударе этот навык конденсирует 4 [Glimmering Stars]. Этот эффект может срабатывать только один раз за применение навыка.
 Пока у вас есть [Fluorescence], вы можете сразу после применения этого навыка нанести третий удар базовой атакой в течение короткого времени после применения навыка.
         `,
     passiveMCSkill: "Lingering Haze",
-    passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_04_ry_2508.png",
+    passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_03_st_2107.png",
     passiveMCText: `
 Поглощение [Glimmering Stars] восстанавливает ваш заряд энергии. При активации [Bloom] время восстановления активного навыка сокращается на 3 секунды.
         `,

@@ -2,16 +2,20 @@ import { useParams } from "react-router-dom";
 import styles from "./CompanionArticlePage.module.css";
 import SkillBlock from "./SkillBlock.jsx";
 import { getImageUrl } from "@hooks";
+import { useTranslation } from "react-i18next";
 
 function CompanionArticlePage({ data, linkField = "link" }) {
   const { articleLink } = useParams();
+  const { t } = useTranslation();
 
   // Находим нужного компаньона
   const companion = data.find((item) => item[linkField] === articleLink);
 
   if (!companion) {
     return (
-      <div className={styles.notFound}>No companions found ¯\_(ツ)_/¯</div>
+      <div className={styles.notFound}>
+        {t("CompanionArticlePage.noCompanions")}
+      </div>
     );
   }
 
@@ -43,9 +47,9 @@ function CompanionArticlePage({ data, linkField = "link" }) {
               <SkillBlock
                 skillImg={companion.resonanceSkillImg}
                 skillName={companion.resonanceSkill}
-                skillTitle="Resonance Skill"
-                cooldown={`Cooldown: ${companion.resonanceSkillCooldown}`}
-                cost={`Cost: ${companion.resonanceSkillCost}`}
+                skillTitle={t("CompanionArticlePage.resonanceSkill")}
+                cooldown={`${t("CompanionArticlePage.cooldown")} ${companion.resonanceSkillCooldown}`}
+                cost={`${t("CompanionArticlePage.cost")} ${companion.resonanceSkillCost}`}
                 skillText={companion.resonanceSkillText}
               />
 
@@ -53,8 +57,8 @@ function CompanionArticlePage({ data, linkField = "link" }) {
               <SkillBlock
                 skillImg={companion.supportSkillImg}
                 skillName={companion.supportSkill}
-                skillTitle="Support Skill"
-                cooldown={`Cooldown: ${companion.supportSkillCooldown}`}
+                skillTitle={t("CompanionArticlePage.supportSkill")}
+                cooldown={`${t("CompanionArticlePage.cooldown")} ${companion.supportSkillCooldown}`}
                 skillText={companion.supportSkillText}
               />
 
@@ -62,7 +66,7 @@ function CompanionArticlePage({ data, linkField = "link" }) {
               <SkillBlock
                 skillImg={companion.passiveSkillImg}
                 skillName={companion.passiveSkill}
-                skillTitle="Passive Skill"
+                skillTitle={t("CompanionArticlePage.passiveSkill")}
                 skillText={companion.passiveSkillText}
               />
 
@@ -70,8 +74,8 @@ function CompanionArticlePage({ data, linkField = "link" }) {
               <SkillBlock
                 skillImg={companion.ardentOathImg}
                 skillName={companion.ardentOath}
-                skillTitle="Ardent Oath"
-                cost={`Cost: ${companion.ardentOathCost}`}
+                skillTitle={t("CompanionArticlePage.ardentOath")}
+                cost={`${t("CompanionArticlePage.cost")} ${companion.ardentOathCost}`}
                 skillText={companion.ardentOathText}
               />
             </section>
@@ -103,7 +107,7 @@ function CompanionArticlePage({ data, linkField = "link" }) {
               <SkillBlock
                 skillImg={companion.basicAttackSyncImg}
                 skillName={companion.basicAttackSync}
-                skillTitle="Basic Attack"
+                skillTitle={t("CompanionArticlePage.basicAttack")}
                 skillText={companion.basicAttackSyncText}
               />
 
@@ -111,23 +115,23 @@ function CompanionArticlePage({ data, linkField = "link" }) {
               <SkillBlock
                 skillImg={companion.activeSkillSyncImg_I}
                 skillName={companion.activeSkillSync_I}
-                skillTitle="Active Skill I"
-                cooldown={`Cooldown: ${companion.activeSkillSyncCooldown_I}`}
+                skillTitle={t("CompanionArticlePage.activeSkill_I")}
+                cooldown={`${t("CompanionArticlePage.cooldown")} ${companion.activeSkillSyncCooldown_I}`}
                 skillText={companion.activeSkillSyncText_I}
               />
               <SkillBlock
                 skillImg={companion.activeSkillSyncImg_II}
                 skillName={companion.activeSkillSync_II}
-                skillTitle="Active Skill II"
-                cooldown={`Cooldown: ${companion.activeSkillSyncCooldown_II}`}
-                cost={`Cost: ${companion.activeSkillSyncCost_II}`}
+                skillTitle={t("CompanionArticlePage.activeSkill_II")}
+                cooldown={`${t("CompanionArticlePage.cooldown")} ${companion.activeSkillSyncCooldown_II}`}
+                cost={`${t("CompanionArticlePage.cost")} ${companion.activeSkillSyncCost_II}`}
                 skillText={companion.activeSkillSyncText_II}
               />
               <SkillBlock
                 skillImg={companion.activeSkillSyncImg_III}
                 skillName={companion.activeSkillSync_III}
-                skillTitle="Active Skill III"
-                cooldown={`Cooldown: ${companion.activeSkillSyncCooldown_III}`}
+                skillTitle={t("CompanionArticlePage.activeSkill_II")}
+                cooldown={`${t("CompanionArticlePage.cooldown")} ${companion.activeSkillSyncCooldown_III}`}
                 skillText={companion.activeSkillSyncText_III}
               />
 
@@ -135,7 +139,7 @@ function CompanionArticlePage({ data, linkField = "link" }) {
               <SkillBlock
                 skillImg={companion.passiveSkillSyncImg}
                 skillName={companion.passiveSkillSync}
-                skillTitle="Passive Skill"
+                skillTitle={t("CompanionArticlePage.passiveSkill")}
                 skillText={companion.passiveSkillSyncText}
               />
             </section>
@@ -168,7 +172,7 @@ function CompanionArticlePage({ data, linkField = "link" }) {
               <SkillBlock
                 skillImg={companion.basicAttackImg}
                 skillName={companion.basicAttack}
-                skillTitle="Basic Attack"
+                skillTitle={t("CompanionArticlePage.basicAttack")}
                 skillText={companion.basicAttackText}
               />
 
@@ -176,9 +180,9 @@ function CompanionArticlePage({ data, linkField = "link" }) {
               <SkillBlock
                 skillImg={companion.activeSkillImg}
                 skillName={companion.activeSkill}
-                skillTitle="Active Skill"
-                cooldown={`Cooldown: ${companion.activeSkillCooldown}`}
-                cost={`Cost: ${companion.activeSkillCost}`}
+                skillTitle={t("CompanionArticlePage.activeSkill")}
+                cooldown={`${t("CompanionArticlePage.cooldown")} ${companion.activeSkillCooldown}`}
+                cost={`${t("CompanionArticlePage.cost")} ${companion.activeSkillCost}`}
                 skillText={companion.activeSkillText}
               />
 
@@ -186,7 +190,7 @@ function CompanionArticlePage({ data, linkField = "link" }) {
               <SkillBlock
                 skillImg={companion.passiveMCSkillImg}
                 skillName={companion.passiveMCSkill}
-                skillTitle="Passive Skill"
+                skillTitle={t("CompanionArticlePage.passiveSkill")}
                 skillText={companion.passiveMCText}
               />
             </section>
@@ -204,9 +208,9 @@ function CompanionArticlePage({ data, linkField = "link" }) {
 
           {/*R0*/}
           <SkillBlock
-            skillName="Starring Effect"
+            skillName={t("CompanionArticlePage.starringEffect")}
             skillTitle="I"
-            cooldown="All Solar Memories are Rank 0"
+            cooldown={t("CompanionArticlePage.duoRankDesc_0")}
             cost={
               <img
                 src={getImageUrl("../assets/icons/rank-0.png")}
@@ -220,9 +224,9 @@ function CompanionArticlePage({ data, linkField = "link" }) {
 
           {/*R1*/}
           <SkillBlock
-            skillName="Duo Rank 1"
+            skillName={t("CompanionArticlePage.duoRank_1")}
             skillTitle="II"
-            cooldown="All Solar Memories are Rank 1"
+            cooldown={t("CompanionArticlePage.duoRankDesc_1")}
             cost={
               <img
                 src={getImageUrl("../assets/icons/rank-1.png")}
@@ -236,9 +240,9 @@ function CompanionArticlePage({ data, linkField = "link" }) {
 
           {/*R2*/}
           <SkillBlock
-            skillName="Duo Rank 2"
+            skillName={t("CompanionArticlePage.duoRank_2")}
             skillTitle="III"
-            cooldown="All Solar Memories are Rank 2"
+            cooldown={t("CompanionArticlePage.duoRankDesc_2")}
             cost={
               <img
                 src={getImageUrl("../assets/icons/rank-2.png")}
@@ -252,9 +256,9 @@ function CompanionArticlePage({ data, linkField = "link" }) {
 
           {/*R3*/}
           <SkillBlock
-            skillName="Duo Rank 3"
+            skillName={t("CompanionArticlePage.duoRank_3")}
             skillTitle="IV"
-            cooldown="All Solar Memories are Rank 3"
+            cooldown={t("CompanionArticlePage.duoRankDesc_3")}
             cost={
               <img
                 src={getImageUrl("../assets/icons/rank-3.png")}

@@ -1,6 +1,7 @@
 import styles from "./SkillBlock.module.css";
 import TipText from "./TipText.jsx";
 import { getImageUrl } from "@hooks";
+import { useTranslation } from "react-i18next";
 
 function SkillBlock({
   skillImg,
@@ -11,6 +12,7 @@ function SkillBlock({
   cost = "Cost: none",
   skillText = "",
 }) {
+  const { t } = useTranslation();
   return (
     <section className={styles.skillsSection}>
       <div className={styles.sectionTitle}>

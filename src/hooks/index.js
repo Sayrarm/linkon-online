@@ -13,6 +13,7 @@ export { getBannerColorMap } from "./banners-hooks/useBannerColorMap.js";
 export { useCalendarNavigation } from "./banners-hooks/useCalendarNavigation.js";
 export { usePredictEditing } from "./banners-hooks/usePredictEditing.js";
 export { useCalculatorState } from "./calculators-hooks/useCalculatorState.js";
+export { useCompanionData } from "./useLocalizedData.js";
 
 //filter banners
 export { useBannersFilter } from "./filter-banners/useBannersFilter.js";

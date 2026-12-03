@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 import { Link, useParams } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import styles from "./CompanionBattleInfo.module.css";
 import {
   CompanionArticlePage,
@@ -7,13 +8,17 @@ import {
   CardList,
   AsideList,
 } from "@components";
-import { compData, memoriesData } from "@data";
+import { memoriesData } from "@data";
+import { useCompanionData } from "@hooks";
 
 function CompanionBattleInfo() {
+  const { t } = useTranslation(); // UI-переводы: en / ru
+  const compDataLocalized = useCompanionData(); // данные на текущем языке
   const { articleLink } = useParams();
 
-  // Находим текущую категорию
-  const currentCategory = compData.find((cat) => cat.link === articleLink);
+  const currentCategory = compDataLocalized.find(
+    (cat) => cat.link === articleLink,
+  );
 
   // берём cardIds у найденного компаньона
   const cards = memoriesData.filter((card) =>
@@ -28,7 +33,7 @@ function CompanionBattleInfo() {
         <nav className={styles.nav}>
           <Fragment>
             <Link className={styles.link} to="/battle">
-              Battle
+              {t("Battles.title")} {/* ← из en/ru */}
             </Link>
             <span> &gt; </span>
             {currentCategory && (
@@ -39,14 +44,14 @@ function CompanionBattleInfo() {
           </Fragment>
         </nav>
 
-        {cards && cards.length > 0 && (
+        {cards.length > 0 && (
           <AsideList
             className={styles.memoriesInfoBlock}
-            title="To unlock this Companion you need:"
+            title={t("Battles.requiredMemories")} // ← из en/ru
             items={[
               {
                 key: "1",
-                label: "Required Memories",
+                label: t("Battles.requiredMemoriesLabel"),
                 children: <CardList cards={cards} />,
               },
             ]}
@@ -54,7 +59,7 @@ function CompanionBattleInfo() {
         )}
       </aside>
 
-      <CompanionArticlePage data={compData} linkField="link" />
+      <CompanionArticlePage data={compDataLocalized} linkField="link" />
     </section>
   );
 }
