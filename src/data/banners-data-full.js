@@ -1122,7 +1122,7 @@ export const bannersDataFull = [
     startDate: "2026-11-25T05:00:00",
     endDate: "2026-12-03T04:59:00",
     rerun: true,
-    active: true,
+    active: false,
     type: "multi",
   },
   {

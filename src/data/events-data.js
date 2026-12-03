@@ -3384,7 +3384,7 @@ export const eventsData = [
     startDate: "2026-11-25T05:00:00",
     endDate: "2026-12-03T04:59:59",
     rerun: false,
-    active: true,
+    active: false,
     type: "event",
     link: "https://loveanddeepspace.wiki.gg/wiki/Warmth_Entwined",
     text: "New clothes in the store",
