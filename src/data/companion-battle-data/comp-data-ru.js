@@ -1,5 +1,265 @@
 export const compDataRu = [
   {
+    id: 66,
+    cardIds: [444, 445],
+    link: "koe",
+    img: "../assets/companions/rafayel-vmg.png",
+    imgWeapon: "../assets/companions/twilight-end.png",
+    imgSync: "../assets/companions/rafayel-sync-skills.png",
+    companionName: "Xavier: King of Elvenlume",
+    speciality: "DPS | Burst | Buff",
+    weaponName: "Astrashade",
+    specialityMC: "DPS | Burst | Buff",
+    supportSkill: "Hymns",
+    supportSkillCooldown: "10 sec.",
+    supportSkillImg: "../assets/battle-icons/a2_skill_ry_2508_02.png",
+    supportSkillText: `
+Xavier comes to your side, granting you [Stellar Power] for 10s.
+While [Stellar Power] is active,you become unstoppable, and DMG taken is reduced by 40%. The final hit of your Basic Attack additionally triggers [Bloom] and condenses 1 [Amber Droplet]. [Bloom] deals 270+144% ATK+571% DEF AoE DMG, generating 2 [Glimmering Stars] on hit. The above effects can each trigger at most once per skill cast.
+[Empowered] Hymns: While granting you [Stellar Power], Xavier also summons Elven Will to assist in attacking, dealing 152+80% ATK+316% DEF DMG.
+        `,
+    resonanceSkill: "Elvenlume's Return",
+    resonanceSkillCooldown: "15 sec.",
+    resonanceSkillCost: "2 energy charges",
+    resonanceSkillImg: "../assets/battle-icons/a2_skill_ry_2508_03.png",
+    resonanceSkillText: `
+[Astrashade] passes between your hands and Xavier's, drawing in radiant light and enemies alike. When the streaming light blooms, Astrashade descends,drawing in nearby enemies and dealing DMG equal to 1308+698% ATK+2766% DEF,plus 1 [Protocore DMG].
+        `,
+    ardentOath: "Embrace of Stars",
+    ardentOathCost: "100% Oath Energy",
+    ardentOathImg: "../assets/battle-icons/a2_skill_ry_2508_04.png",
+    ardentOathText: `
+You resonate with Xavier, awakening countless motes of stardust and forging them into an endless river.
+Glimmering radiance carries everything back into the embrace of the stars, dealing massive DMG equal to 1800+960% ATK+3820% DEF. 
+You start with 15% Oath Energy.
+        `,
+    passiveSkill: "Luminous Focus",
+    passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2508_01.png",
+    passiveSkillText: `
+When the second or final hit of your Basic Attack or a Charged Attack hits an enemy, you condense 2 [Glimmering Stars], with this effect triggering at most once per skill cast. [Glimmering Stars] will come to you, each granting you 5 points of [Erelor's Blessing].
+[Erelor's Blessing] has a cap of 90 points. When the Blessing is fully charged, your Active Skill is replaced with the Active Skill [Darkling Dominion]. Casting [Darkling Dominion] consumes all [Erelor's Blessing], lifting you into the air under the elven guidance as Astrashade slashes at the enemy, dealing DMG equal to 795+424% ATK+1681% DEF, applying 1 stack of [Suppression] to enemies hit and dealing additional [Suppression Weakness DMG] equal to 150+80% ATK+317% DEF. Xavier casts the Active Skill [Endless Radiance] with you, gathering elven forces to cleanse the enemy, dealing 725+389% ATK+1535% DEF DMG.
+While casting [Darkling Dominion] and [Endless Radiance] you and Xavier each gain invincibility.
+While fighting alongside Xavier,you can condense your shared [Amber Droplets], up to 4. Attacking with [Darkling Dominion] condenses 2 [Amber Droplets]. This effect can only trigger once per skill cast.
+Once all [Amber Droplets] are condensed, you can cast [King's Aegis]. At that moment, Soul Amber shines in harmony, breath and power resonating as one. You act in the King's stead, wielding his power as your own. Under the King's protection, you fight with his resolve.
+Upon entering [Royal Proxy], all [Glimmering Stars] and [Erelor's Blessing] are cleared, and Xavier fully restores his HP.
+During [Royal Proxy], new combat abilities and skills become available, and some effects do not apply to you.
+        `,
+    basicAttackSync: "Dewleaf",
+    basicAttackSyncImg: "../assets/battle-icons/a2_skill_ry_2508_07.png",
+    basicAttackSyncText: `
+Wield the King's Scepter to perform a combo of up to 4 hits.
+First Strike: 143 + 76% ATK + 303% DEF
+Second Strike: 143 + 76% ATK + 303% DEF 
+Third Strike: 213 + 114% ATK + 451% DEF 
+Fourth Strike: 399 + 213% ATK + 844% DEF
+Charged Attack conjures a glyph infused with radiant light dealing DMG equal to 417 + 222% ATK + 882% DEF.
+        `,
+    activeSkillSync_I: "Skybound Verdance",
+    activeSkillSyncCooldown_I: "5 sec.",
+    activeSkillSyncImg_I: "../assets/battle-icons/a2_skill_ry_2508_08.png",
+    activeSkillSyncText_I: `
+Xavier wields the King's Scepter, letting leaf and light break through all chaos, dealing Single-target DMG equal to 316+168% ATK+672% DEF.
+[Empowered] Skybound Verdance: Leaf and light grow in tandem, flourishing ever more, bursting forth through the void, increasing DMG dealt by an additional 100%. He becomes unstoppable for 3s. Casting this will consume [Starry Prayer] and clear all [Stellashade Leaves].
+[Skybound Verdance] and [Radiant Chorus] share a cooldown. Casting the Empowered Active Skill will reduce the cooldown.
+        `,
+    activeSkillSync_II: "Radiant Chorus",
+    activeSkillSyncCooldown_II: "5 sec.",
+    activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_ry_2508_09.png",
+    activeSkillSyncText_II: `
+The Shadow of Life heeds the King's command, awakening vitality in all things, dealing AoE DMG equal to 242+129% ATK+511% DEF.
+[Empowered] Radiant Chorus: The Shadow of Life expands its attack range and draws in nearby enemies, increasing DMG dealt by an additional 100%. He becomes unstoppable for 3s. Casting this will consume [Starry Prayer] and clear all [Stellashade Leaves].
+[Radiant Chorus] and [Skybound Verdance] share a cooldown. Casting the Empowered Active Skill will reduce the cooldown.
+        `,
+    activeSkillSync_III: "Radiant Union",
+    activeSkillSyncImg_III: "../assets/battle-icons/a2_skill_ry_2508_10.png",
+    activeSkillSyncText_III: `
+Soul Amber heeds the will of the two rulers and is fortunate to witness their arrival. You and Xavier join forces to forge the Supreme Glyph. While the glyph is active, it attacks enemies within range 5 times, each dealing DMG equal to 32+17% ATK+67% DEF. When the glyph ends, the radiance of both rulers blooms, dealing DMG equal to 630+336% ATK+1332% DEF.
+During [Royal Proxy], some of Xavier's attacks condense [Glimmering Stars] on hit, up to a maximum of 36.
+The Supreme Glyph draws on [Glimmering Stars] on the field. Each [Glimmering Star] increases the glyph's final DMG by 2%. In addition, for every 12 [Glimmering Stars] used, the glyph attacks 5 additional times while active. When the [Glimmering Stars] used by the Supreme Glyph reach the maximum count, [Radiant Union] gains increased attack range and deals DMG that ignores 36% of the enemy's DEF.
+Casting this skill pauses the stage timer and enemies Weakness duration, each for a set period of time. You and Xavier are invincible for the duration of the skill.
+When the skill ends, you and Xavier exit the [Royal Proxy] state, clearing all [Amber Droplets], [Stellashade Leaves] and [Elven Breath], and removing all [Glimmering Stars] from the field.
+        `,
+    passiveSkillSync: "Endless Renewal",
+    passiveSkillSyncImg: "../assets/battle-icons/a2_skill_ry_2508_06.png",
+    passiveSkillSyncText: `
+During [Royal Proxy], Xavier will condense [Stellashade Leaves], nurturing [Elven Breath].
+The cap for [Stellashade Leaves] is 4. Xavier's Basic Attack or Charged Attack condenses [Stellashade Leaves] on hit, with the third and fourth hits of Basic Attack able to condense additional [Stellashade Leaves]; the above effects can each trigger at most once per skill cast.
+When 4 [Stellashade Leaves] have been condensed,Xavier will bask in [Starry Prayer] for 3s.
+During [Starry Prayer], the Active Skills [Skybound Verdance] and [Radiant Chorus] are empowered, boosting their attack effects and DMG. When [Starry Prayer] ends, all [Stellashade Leaves] are cleared.
+[Elven Breath] has a cap of 3. When [Stellashade Leaves] reach their cap, 1 [Elven Breath] will be nurtured.
+When Xavier casts an [Empowered] Active Skill, each [Elven Breath] summons one Elven Will to assist in attacking, with each EIven Will dealing 75+40% ATK+159% DEF DMG.
+        `,
+    basicAttack: "Starhold",
+    basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_01_ry_2508.png",
+    basicAttackText: `
+Wield [Astrashade] to perform a combo up to 4 hits.
+First Strike: 105+56% ATK+223% DEF 
+Second Strike: 142+76% ATK+301% DEF 
+Third Strike: 111+60% ATK+234% DEF 
+Fourth Strike: 216+115% ATK+457% DEF
+Swing [Astrashade] with a Charged Attack, dealing DMG equal to 292+156% ATK+617% DEF to enemies in its path.
+        `,
+    activeSkill: "Severed Grace",
+    activeSkillCooldown: "10 sec.",
+    activeSkillCost: "1 energy charge",
+    activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_03_ry_2508.png",
+    activeSkillText: `
+Soul Amber condenses, radiant light swirling, dealing AoE DMG equal to 367+196% ATK+776% DEF, applying 1 stack of [Suppression] to enemies hit and dealing additional [Suppression Weakness DMG] equal to 150+80% ATK+317% DEF.
+This skill condenses 4 [Glimmering Stars] on hit. This effect can only trigger once per skill cast.
+While you have [Fluorescence], you can directly follow this skill with the third hit of your Basic Attack for a short time after casting.
+        `,
+    passiveMCSkill: "Lingering Haze",
+    passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_04_ry_2508.png",
+    passiveMCText: `
+Absorbing [Glimmering Stars] restores your Energy Charge. When you trigger [Bloom], Active Skill cooldown is reduced by 3s.
+        `,
+    eidolon0: `
+The team deals 8% more DMG and takes 8% less DMG.
+When the King of Elvenlume casts [Endless Radiance], it additionally draws in nearby enemies. When the King of Elvenlume casts an Empowered Active Skill, he gains 20% DMG Reduction for 5s.
+        `,
+    eidolon1: `
+Increases Ardent Oath charge by 20%
+Casting an Active Skill grants you [Fluorescence] for 4s. While [Fluorescence] is active, DMG dealt by [Bloom] increases by 100%, and [Bloom] applies 1 stack of [Suppression] to enemies hit and deals additional [Suppression Weakness DMG] equal to 150+80% ATK+317% DEF.
+During [Royal Proxy], the King of Elvenlume's [Elven Breath] cap increases by 1, and when [Stellashade Leaves] reach their cap, an additional [Elven Breath] will be gained.
+When the [Glimmering stars] used by [Radiant Union] reach the maximum count, the skill additionally draws in nearby enemies.
+        `,
+    eidolon2: `
+Energy Charge limit israisedby 1.
+While [Stellar Power] is active, your DMG is increased by 8%.
+During [Royal Proxy], the King of Elvenlume's DMG is increased by 8%.
+        `,
+    eidolon3: `
+The team deals 8% more DMG.
+While fighting alongside the King of Elvenlume, enemies' Weakness duration is extended by 1.5s.
+When the King of Elvenlume casts an Empowered Active Skill, it refreshes the cooldown of the corresponding skill, and he gains 4 additional [Stellashade Leaves].Empowered Active Skills cast this way will not trigger this effect again.
+When casting [Radiant Union] the King of Elvenlume will additionally condense elven power to form a glyph, dealing DMG equal to 900+480% ATK+1903% DEF. Each [Glimmering Star] increases this DMG by 2%.
+        `,
+  },
+  {
+    id: 65,
+    cardIds: [412, 413],
+    link: "vmg",
+    img: "../assets/companions/rafayel-vmg.png",
+    imgWeapon: "../assets/companions/twilight-end.png",
+    imgSync: "../assets/companions/rafayel-sync-skills.png",
+    companionName: "Rafayel: Vermilion Martial God",
+    speciality: "DPS | Single-target | Empower",
+    weaponName: "Twilight's End",
+    specialityMC: "DPS | Single-target | Empower",
+    supportSkill: "Sweeping Clouds",
+    supportSkillCooldown: "14 sec.",
+    supportSkillImg: "../assets/battle-icons/a2_skill_ry_2508_02.png",
+    supportSkillText: `
+Rafayel swiftly moves to the target and slashes, dealing 300 + 400% ATK DMG. Casting it charges up [Vermilion Visage].
+[Empowered] Sweeping Clouds: Increases DMG, dealing 360 + 480% ATK DMG. Applies 1 stack(s) of [Suppression] to enemies on hit and deals an extra [Suppression Weakness DMG] equal to 150+200% ATK. This skill cannot be triggered by Perfect Dodge. It is triggered when your Active Skill empowered by [Martial Intent] hits an enemy.
+        `,
+    resonanceSkill: "Skyfire Sweep",
+    resonanceSkillCooldown: "15 sec.",
+    resonanceSkillCost: "2 energy charges",
+    resonanceSkillImg: "../assets/battle-icons/a2_skill_ry_2508_03.png",
+    resonanceSkillText: `
+You wield [Twilight Haze] while Rafayel wields his blades. The two of you leap into the air in tandem, unleashing blazing torrents toward the enemy, drawing in enemies within range and dealing a total of 852 + 1136% ATK DMG and 1 point(s) of [Protocore DMG].
+        `,
+    ardentOath: "Ashen Tempest",
+    ardentOathCost: "100% Oath Energy",
+    ardentOathImg: "../assets/battle-icons/a2_skill_ry_2508_04.png",
+    ardentOathText: `
+You resonate with Rafayel. A mid the clash of blades, Rafayel seizes the momentum to soar skyward as [Ashen Pair] cleaves through the setting sun. The vermilion light transforms into countless blade tips that rain down upon the earth, dealing 1800 + 2400% ATK DMG.
+You start with 15% Oath Energy.
+        `,
+    passiveSkill: "Rally Drum",
+    passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2508_01.png",
+    passiveSkillText: `
+Charged Attacks accumulate [Martial Intent] on hit. This effect can only trigger once per Charged Attack. When you cast an Active Skill while [Martial Intent] is full, all [Martial Intent] is consumed to empower the Active Skill, increasing its DMG by 50%.
+When fighting alongside the Vermilion Martial God, you gain [Vermilion Visage]. Using your Active Skill charges up the [Vermilion Visage].
+Once the [Vermilion Visage] is fully charged, [Martial God's Descent] becomes available. Upon activation, you place [Vermilion Visage] on Rafayel, merging your souls and channeling the [Martial Soul], with all [Martial Intent] cleared. You command him while under his protection - his hands become yours, his body an extension of your will. While [Martial Soul] is active, a new combat style and new skills become available.
+When [Martial Soul] is activated, Rafayel recovers all HP.
+While [Martial Soul] is active, some effects will not apply to you.
+        `,
+    basicAttackSync: "Rimefall Dance",
+    basicAttackSyncImg: "../assets/battle-icons/a2_skill_ry_2508_07.png",
+    basicAttackSyncText: `
+While [Martial Soul] is active, Rafayel's Basic Attacks and Charged Attacks are empowered with increased DMG. Basic Attack: Wield [Ashen Pair] to perform up to four consecutive strikes, dealing DMG. 
+First Strike: 113 + 150% ATK DMG 
+Second Strike: 222 + 297% ATK DMG 
+Third Strike: 235 + 313% ATK DMG 
+Fourth Strike: 253 + 337% ATK DMG
+Charged Attack: Leap forward to strike, dealing 356 + 475% ATK DMG.
+        `,
+    activeSkillSync_I: "Sundering Thrust",
+    activeSkillSyncCooldown_I: "5 sec.",
+    activeSkillSyncImg_I: "../assets/battle-icons/a2_skill_ry_2508_08.png",
+    activeSkillSyncText_I: `
+Thrust forward with [Ashen Pair], dealing 471 + 628% ATK DMG. When casting this skill, Rafayel becomes unstoppable for 4s and accumulates [Vermilion Flare].
+        `,
+    activeSkillSync_II: "Warflame Cleave",
+    activeSkillSyncCost_II: "3 special points",
+    activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_ry_2508_09.png",
+    activeSkillSyncText_II: `
+Casting this skill consumes 3 points of [Vermilion Flare]. Leap into the air and charge up, then land with a slashing attack, dealing a total of 488 + 650% ATK DMG. When the landing strike hits an enemy, [Martial Fall] descends, dealing Single-target DMG equal to 281+375% ATK. This effect can only trigger once per skill cast. He becomes unstoppable for the duration.
+        `,
+    activeSkillSync_III: "Crushing Descent",
+    activeSkillSyncCooldown_III: "3 sec.",
+    activeSkillSyncImg_III: "../assets/battle-icons/a2_skill_ry_2508_10.png",
+    activeSkillSyncText_III: `
+Rafayel swiftly moves to the target and throws [Ashen Pair] gathering enemies within range before slamming [Twilight Haze] into the ground, dealing 632 + 840% ATK DMG. [Martial Soul] then dissipates.
+When the ground slam hits an enemy, [Martial Fall] descends upon them. This effect can only trigger once per skill cast. If [Vermilion Visage] still has energy, [Martial Fall] is replaced with [Ashen Duskfall], dealing 505 + 675% ATK AoE DMG. When enemies take multiple hits from [Ashen Duskfall], the first hit deals full DMG while the rest are reduced to 30%.
+Casting this skill pauses the stage timer and enemy Weakness duration for a period of time. During the skill Rafayel is invincible and [Vermilion Visage] energy does not decrease.
+When [Martial Soul] is activated, this skill starts with a 3s cooldown.
+        `,
+    passiveSkillSync: "Song of Rout",
+    passiveSkillSyncImg: "../assets/battle-icons/a2_skill_ry_2508_06.png",
+    passiveSkillSyncText: `
+Activating [Martial Soul] fully restores [Vermilion Visage]. After you and Rafayel merge souls and channel [Martial Soul], [Vermilion Visage] energy is continuously consumed, increasing DMG by 25%. When [Vermilion Visage] runs out of energy, no DMG Boost is granted.
+When [Martial Soul] is activated, Rafayel gains full [Vermilion Flare]. [Vermilion Flare] is a special combat resource capped at 3 points. Rafayel's Basic Attacks or Charged Attacks that hit enemies accumulate [Vermilion Flare]. The third and fourth strikes of Basic Attacks accumulate additional [Vermilion Flare]. These effects can only trigger once per Basic Attack or Charged Attack. [Warflame Cleave] consumes [Vermilion Flare] to cast. When [Martial Soul] dissipates, all [Vermilion Flare] and [Vermilion Visage] energy are cleared.
+        `,
+    basicAttack: "Twilight's End",
+    basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_01_ry_2508.png",
+    basicAttackText: `
+You swing [Twilight Haze] to perform up to three consecutive strikes. For a short time after your Basic Attack, you can continue your Basic Attack combo. 
+First Strike: 140 + 186% ATK DMG 
+Second Strike: 181 + 241% ATK DMG 
+Third Strike: 295 + 394% ATK DMG
+Each strike can be charged by holding. Upon reaching full charge, Dusk Energy is fired forward to perform a Ranged Attack and you become unstoppable, taking 40% less damage. Charged strikes are considered Charged Attacks and deal 50% increased DMG. When [Martial Soul] is activated, Dusk Energy dissipates immediately.
+Hitting an enemy with a Charged Attack restores 0.3 Energy Charge(s). This effect triggers once per Charged Attack.
+        `,
+    activeSkill: "Severed Grace",
+    activeSkillCooldown: "7 sec.",
+    activeSkillCost: "1 energy charge",
+    activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_03_ry_2508.png",
+    activeSkillText: `
+You swing [Twilight Haze] to slash forward, dealing 415 + 553% ATK DMG.
+When [Martial Intent] is full, your Active Skill is empowered into a powerful leap slash, dealing 662 + 883% ATK DMG. You become unstoppable throughout the cast.
+        `,
+    passiveMCSkill: "Lingering Haze",
+    passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_04_ry_2508.png",
+    passiveMCText: `
+Casting an Active Skill causes the next 3 Charged Attack(s) on hit to accumulate additional [Martial Intent]. Casting another Active Skill resets this count. Any remaining count is cleared when [Martial Soul] is activated.
+When the third Charged Strike hits an enemy, it applies 1 stack(s) of [Suppression] and deals additional Suppression Weakness DMG equal to 150 + 200% of ATK. Each of the above effects can trigger at most once per attack per enemy.
+        `,
+    eidolon0: `
+The team deals 8% more DMG and takes 8% less DMG.
+When [Warflame Cleave]'s landing strike hits an enemy, it additionally calls down [Martial Fall] on up to 2 enemies on the field.
+If [Vermilion Visage] still has energy when [Sundering Thrust] is cast, [Vermilion Visage] will be charged.
+        `,
+    eidolon1: `
+Increases Ardent Oath charge by 20%.
+[Martial Intent] is fully charged at the start of combat or when [Martial Soul] dissipates.
+[Martial Fall] DMG is increased by 60%.
+On hit, [Sundering Thrust] gathers enemies within range and calls down another [Martial Fall] on them. These effects trigger only once per skill cast.
+        `,
+    eidolon2: `
+Energy Charge limit is raised by 1.
+When fighting alongside Vermilion Martial God, enemy Weakness duration is extended by 1s.
+Each time you cast an Active Skill empowered by [Martial Intent], [Vermilion Visage]'s DMG increase effect during your next [Martial Soul] activation is increased by 5%, up to 10%.
+        `,
+    eidolon3: `
+The team deals 8% more DMG.
+The cooldown of [Sundering Thrust] is reduced by 2s. For 1.5s after casting [Sundering Thrust] Rafayel accumulates [Vermilion Flare] over time, and tapping Basic Attack directly performs the third strike of Basic Attack.
+[Ashen Duskfall] DMG is increased by 10%. While [Vermilion Visage] has energy, [Martial Fall] generated by [Sundering Thrust] or [Warflame Cleave] is replaced with [Ashen Duskfall].
+        `,
+  },
+  {
     id: 11,
     cardIds: [199, 200],
     link: "kod",
