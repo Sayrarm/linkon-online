@@ -23,7 +23,7 @@ While [Stellar Power] is active,you become unstoppable, and DMG taken is reduced
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2107_03.png",
     resonanceSkillText: `
-[Astrashade] passes between your hands and Xavier's, drawing in radiant light and enemies alike. When the streaming light blooms, Astrashade descends,drawing in nearby enemies and dealing DMG equal to 1308+698% ATK+2766% DEF,plus 1 [Protocore DMG].
+[Astrashade] passes between your hands and Xavier's, drawing in radiant light and enemies alike. When the streaming light blooms, [Astrashade] descends, drawing in nearby enemies and dealing DMG equal to 1308+698% ATK+2766% DEF,plus 1 [Protocore DMG].
         `,
     ardentOath: "Embrace of Stars",
     ardentOathCost: "100% Oath Energy",
@@ -37,7 +37,7 @@ You start with 15% Oath Energy.
     passiveSkillImg: "../assets/battle-icons/a2_skill_st_2107_01.png",
     passiveSkillText: `
 When the second or final hit of your Basic Attack or a Charged Attack hits an enemy, you condense 2 [Glimmering Stars], with this effect triggering at most once per skill cast. [Glimmering Stars] will come to you, each granting you 5 points of [Erelor's Blessing].
-[Erelor's Blessing] has a cap of 90 points. When the Blessing is fully charged, your Active Skill is replaced with the Active Skill [Darkling Dominion]. Casting [Darkling Dominion] consumes all [Erelor's Blessing], lifting you into the air under the elven guidance as Astrashade slashes at the enemy, dealing DMG equal to 795+424% ATK+1681% DEF, applying 1 stack of [Suppression] to enemies hit and dealing additional [Suppression] Weakness DMG equal to 150+80% ATK+317% DEF. Xavier casts the Active Skill [Endless Radiance] with you, gathering elven forces to cleanse the enemy, dealing 725+389% ATK+1535% DEF DMG.
+[Erelor's Blessing] has a cap of 90 points. When the Blessing is fully charged, your Active Skill is replaced with the Active Skill [Darkling Dominion]. Casting [Darkling Dominion] consumes all [Erelor's Blessing], lifting you into the air under the elven guidance as [Astrashade] slashes at the enemy, dealing DMG equal to 795+424% ATK+1681% DEF, applying 1 stack of [Suppression] to enemies hit and dealing additional [Suppression] Weakness DMG equal to 150+80% ATK+317% DEF. Xavier casts the Active Skill [Endless Radiance] with you, gathering elven forces to cleanse the enemy, dealing 725+389% ATK+1535% DEF DMG.
 While casting [Darkling Dominion] and [Endless Radiance] you and Xavier each gain invincibility.
 While fighting alongside Xavier,you can condense your shared [Amber Droplets], up to 4. Attacking with [Darkling Dominion] condenses 2 [Amber Droplets]. This effect can only trigger once per skill cast.
 Once all [Amber Droplets] are condensed, you can cast [King's Aegis]. At that moment, Soul Amber shines in harmony, breath and power resonating as one. You act in the King's stead, wielding his power as your own. Under the King's protection, you fight with his resolve.
@@ -115,7 +115,7 @@ Absorbing [Glimmering Stars] restores your Energy Charge. When you trigger [Bloo
         `,
     eidolon0: `
 The team deals 8% more DMG and takes 8% less DMG.
-When the King of Elvenlume casts [Endless Radiance], it additionally draws in nearby enemies. When the King of Elvenlume casts an Empowered Active Skill, he gains 20% DMG Reduction for 5s.
+When the King of Elvenlume casts [Endless Radiance], it additionally draws in nearby enemies. When the King of Elvenlume casts an [Empowered] Active Skill, he gains 20% DMG Reduction for 5s.
         `,
     eidolon1: `
 Increases Ardent Oath charge by 20%
