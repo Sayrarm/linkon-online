@@ -1,8 +1,8 @@
 const glossary = {
   Empowered: {
-    title: "Empowered Support Skill",
+    title: "Empowered",
     description:
-      "When dodge is successful, Support Skill can be instantly restored and additional improvements can be added according to the description of the Support Skill.",
+      "When dodge is successful, Skill can be instantly restored and additional improvements can be added according to the description of the Skill.",
   },
   "Protocore DMG": {
     title: "Protocore DMG",
@@ -720,6 +720,76 @@ const glossary = {
     title: "Suppression",
     description: `Marks an enemy's Protocore Shield. When that shield breaks, the enemy enters the [Suppression Weakness] state. While in this state, DMG taken has a chance to become Suppression Weakness DMG.
 Targets immune to [Protocore DMG] cannot be inflicted with [Suppression].
+`,
+  },
+  "Endless Radiance": {
+    title: "Endless Radiance",
+    description: `Xavier uses this  skill to follow up your [Darkling Dominion].
+`,
+  },
+  Fluorescence: {
+    title: "Fluorescence",
+    description: `Obtained by casting an Active Skill under certain conditions this increases the DMG dealt by [Bloom].
+`,
+  },
+  Bloom: {
+    title: "Bloom",
+    description: `An extra attack effect triggered by the final hit of your Basic Attack while [Stellar Power] is active.
+`,
+  },
+  "Royal Proxy": {
+    title: "Royal Proxy",
+    description: `A special state entered after casting [King's Aegis].
+`,
+  },
+  "Elven Breath": {
+    title: "Elven Breath",
+    description: `A resource accumulated by Xavier during combat while [Royal Proxy] is active.
+`,
+  },
+  "Stellashade Leaves": {
+    title: "Stellashade Leaves",
+    description: `A resource Xavier gains in combat during [Royal Proxy]. Collecting 4 allows him to bask in the [Starry Prayer].
+`,
+  },
+  "Glimmering Stars": {
+    title: "Glimmering Stars",
+    description: `During [Royal Proxy], [Glimmering Stars] will enhance the effect of [Radiant Union].
+`,
+  },
+  "Radiant Union": {
+    title: "Radiant Union",
+    description: `Xavier's Active Skill III while [Royal Proxy] is active.
+`,
+  },
+  "Stellar Power": {
+    title: "Stellar Power",
+    description: `An effect Xavier grants you when he uses his Support Skill.
+`,
+  },
+  "Amber Droplets": {
+    title: "Amber Droplets",
+    description: `Soul Amber droplets nurtured by you and Xavier, which can be condensed during battle.
+`,
+  },
+  "Starry Prayer": {
+    title: "Starry Prayer",
+    description: `During [Starry Prayer] the effects of Xavier's [Skybound Verdance] and [Radiant Chorus] are empowered.
+`,
+  },
+  "Skybound Verdance": {
+    title: "Skybound Verdance",
+    description: `Xavier's Active Skill I while [Royal Proxy] is active.
+`,
+  },
+  "Radiant Chorus": {
+    title: "Radiant Chorus",
+    description: `Xavier's Active Skill Il while [Royal Proxy] is active.
+`,
+  },
+  Astrashade: {
+    title: "Astrashade",
+    description: `Your weapon
 `,
   },
 };
