@@ -10,21 +10,21 @@ export const compDataRu = [
     weaponName: "Final Resound",
     specialityMC: "DPS | AoE | Empower",
     supportSkill: "Royal Seal",
-    supportSkillCooldown: "15 sec.",
+    supportSkillCooldown: "15 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2102_02.png",
     supportSkillText: `
 Ксавье пронзает врагов мечом, нанося урон в размере 364 + 194% от АТК + 17% от макс. здоровья и даруя вам 1 стак [Last Words]. Ксавье становится неостановимым на все время действия способности. Когда вы переходите в состояние [Darknight Reign] или когда [Darknight Reign] заканчивается, время восстановления [Royal Seal] сокращается до 5 секунд.
 [Empowered] (Усиленный) Royal Seal: Ксавье наносит удар мечом, высвобождая сияющий свет и сметая окружающие лепестки Люменфлоры, нанося дополнительный урон в размере 216 + 115% от АТК + 10% от макс. здоровья [Empowered] (Усиленные) навыки поддержки не срабатывают во время [Darknight Reign].
         `,
     resonanceSkill: "Lumenflora Grace",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2102_03.png",
     resonanceSkillText: `
 Ксавье взмывает в воздух вместе с вами, собирая врагов в сияющем ореоле, а затем обрушивает на землю свой меч, создавая море Люменфлоры, которое наносит урон в размере 1767 + 942% от АТК + 84% от макс. здоровья и 1 очко [Protocore DMG].
         `,
     ardentOath: "Royal Decree",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2102_04.png",
     ardentOathText: `
 Ксавье вонзает меч в Синдерс, призывая море Люменфлоры и миражи Синдерсфелла.  Вы наделяете его резонансом, и он обрушивает на врагов удары гигантским мечом, нанося урон в размере 1800 + 960 % от АТК + 86 % от макс. здоровья.
@@ -51,7 +51,7 @@ export const compDataRu = [
         `,
     activeSkill: "Final Elegy",
     activeSkillCooldown: "12 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1903_02_ST_2102.png",
     activeSkillText: `
 Используйте [Final Resound] и спойте элегию, нанося врагам урон по площади в размере 351 + 187% от АТК + 16,8% от макс. здоровья. В течение 2,7 сек. после применения активного навыка, если у вас есть хотя бы 1 заряд [Last Words], вы можете снова применить активный навык с усиленным уроном по площади в размере 376 + 200% от АТК + 18% от макс. здоровья.
@@ -59,7 +59,7 @@ export const compDataRu = [
     passiveMCSkill: "Procession",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1903_03_ST_2102.png",
     passiveMCText: `
-При первом применении активного навыка по врагу восстанавливается 0,45 энергетического заряда. Во время применения активного навыка вы становитесь неостановимы, а получаемый вами урон снижается на 10%. Во время [Darknight Reign] наносимый урон увеличивается на 8% и наносимый урон по ослабленным противникам увеличивается на 8%.
+При первом применении активного навыка по врагу восстанавливается 0,45 заряда энергии. Во время применения активного навыка вы становитесь неостановимы, а получаемый вами урон снижается на 10%. Во время [Darknight Reign] наносимый урон увеличивается на 8% и наносимый урон по ослабленным противникам увеличивается на 8%.
         `,
     eidolon0: `
 Команда наносит на 8% больше урона и получает на 8% меньше урона.
@@ -91,72 +91,71 @@ export const compDataRu = [
     weaponName: "Moonchaser",
     specialityMC: "DPS | Sustained | Single-target",
     supportSkill: "Lunar Vortex",
-    supportSkillCooldown: "20 sec.",
+    supportSkillCooldown: "20 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2106_02.png",
     supportSkillText: `
-Xavier summons moonlight into his sword and stabs it into the ground, drawing enemies to the center of the moonlight, dealing DoT damage while reducing their ATK by 30% and speed by 50% for 5 second(s).
-After the moonlight disperses, the ATK and SPD reduction last for 2.5 more second(s).
-[Empowered] Lunar Vortex: Several beams of [Moonlight] will randomly descend within the area, dealing DMG to enemies.
+Ксавьер превращает лунный свет в свой меч и вонзает его в землю, привлекая врагов в центр лунного света, нанося точечный урон и снижая их АТК на 30% и скорость на 50% на 5 секунд.
+После того, как лунный свет рассеивается, снижение ATK и скорости продолжается еще 2,5 секунды.
+[Empowered] Лунный вихрь: Несколько лучей [Moonlight] будут случайным образом падать в пределах области, нанося урон врагам.
         `,
     resonanceSkill: "Lunar Radiance",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2106_03.png",
     resonanceSkillText: `
-Xavier teleports to the target enemy for multiple flash attacks, dealing DMG equal to 631+336% ATK+1333% DEF and leaving a Lunar Arclight. You fire two shots at the target before detonating the Arclight, causing all enemies in the blast zone to take 1 point [Protocore DMG] and enter [Moonstruck] for 5 seconds. In total, you deal 686 + 366% ATK +1450% DEF as damage.
-[Moonstruck]: Reduces ATK by 45%.
+Ксавье телепортируется к выбранному противнику и наносит несколько молниеносных ударов, наносящих урон в размере 631 + 336% от АТК + 1333% от защиты и оставляющих после себя Лунный луч. Вы делаете два выстрела по цели, после чего луч взрывается, нанося всем врагам в зоне поражения 1 очко [Protocore DMG] и накладывая на них [Moonstruck] на 5 секунд. В общей сложности вы наносите 686 + 366% от АТК + 1450% от защиты. 
+[Лунное оцепенение]: снижает АТК на 45%.
         `,
     ardentOath: "Moonlit Heart",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2106_04.png",
     ardentOathText: `
-You resonate with Xavier's Evol and jointly attack the enemy, tearing apart time and space, shooting countless rays of light at the enemy, and dealing 1440+780% ATK +3060% DEF DMG.
-The shining moonlight of those sealed memories is the light that always leads him to you.
+Вы резонируете с Эволом Ксавье и вместе атакуете врага, разрывая пространство и время, обрушивая на противника бесчисленные лучи света и нанося урон в размере 1440 + 780% от АТК + 3060% от зашиты.
         `,
     passiveSkill: "Moonfall",
     passiveSkillImg: "../assets/battle-icons/a2_skill_st_2106_01.png",
     passiveSkillText: `
-When you and Xavier release basic attacks and skills, a stack of [Phasing Moon] is added upon hitting the enemy. In particular, 1 stack of [Phasing Moon] is added every time Xavier scores a hit. After reaching 4 stacks of [Phasing Moon], a beam of Moonlight will fall on the enemy, dealing 92+49% ATK+194% DEF DMG within a small area, and reducing the movement speed of enemies within the area by 25%.
+Когда вы с Ксавье применяете базовые атаки и навыки, при попадании по врагу накапливается заряд [Phasing Moon]. В частности, при каждом попадании Ксавье накапливается 1 заряд [Phasing Moon]. После накопления 4 зарядов [Phasing Moon] на врага обрушивается луч лунного света, наносящий 92 + 49% урона от АТК + 194% урона от защиты в небольшой области и снижающий скорость передвижения врагов в этой области на 25%.
         `,
     basicAttack: "Moonburn",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1901_02_ST_2106.png",
     basicAttackText: `
-Wield dual guns for a combo up to 5 hits. The final Basic Attack inflicts multiple instances of DMG. 
-First Strike: 55+29% ATK+117% DEF.
-Second Strike: 50+26% ATK+105% DEF 
-Third Strike: 66+35% ATK+140% DEF 
-Fourth Strike: 72+38% ATK+152% DEF 
-Fifth Strike: 77+41% ATK+163% DEF
+Используйте двойное оружие для комбинации до 5 ударов. Заключительная базовая атака наносит множество единиц урона. 
+Первый удар: 55 + 29% АТК + 117% от защиты.
+Второй удар: 50 + 26% АТК + 105% от защиты.
+Третий удар: 66 + 35% АТК + 140% от защиты.
+Четвертый удар: 72 + 38% АТК + 152% от защиты.
+Пятый удар: 77 + 41% ATK + 163% от защиты.
 
-Charged Attack will knock back nearby enemies, dealing AoE DMG equal to 150+80% ATK+317% DEF.
+Заряженная атака отбрасывает ближайших врагов назад, нанося урон по области, равный 150 + 80% ATK + 317% от защиты.
         `,
     activeSkill: "Moontide",
-    activeSkillCooldown: "10 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "10 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1901_03_ST_2106.png",
     activeSkillText: `
-Attack the target with a 4-hit combo, dealing DMG equal to 403+215% ATK +852% DEF.
+Атакует цель комбо из 4 ударов, нанося урон в размере 403 + 215 % от АТК + 852 % от защиты.   
         `,
     passiveMCSkill: "Moonbeam",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1901_01_ST_2106.png",
     passiveMCText: `
-[Moontide] triggers [Moonfall] with each successful hit.
+[Moontide] активирует [Moonfall] при каждом успешном ударе.
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG. 
-The enemy's [Moonstruck] state duration is extended by 3s.        
+Команда наносит на 8% больше урона и получает на 8% меньше урона. 
+Продолжительность действия состояния [Moonstruck] у противника увеличена на 3 секунды.     
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%. 
-[Moonlight] deals 25% more DMG and applies 1 stack of [Phasing Moon] to the target.
+Увеличивает заряд Пламенной клятвы на 20%. 
+[Moonlight] наносит на 25% больше урона и накладывает на цель 1 стак [Phasing Moon].    
         `,
     eidolon2: `
-Energy Charge limit is raised by 1. 
-When [Moonlight] is triggered, your Active Skill cooldown is reduced by 0.5s and a small amount of Energy Charge is restored.
+Лимит заряда энергии увеличен на 1. 
+При срабатывании [Moonlight] время восстановления активного навыка сокращается на 0,5 секунды и восстанавливается небольшое количество энергии.
         `,
     eidolon3: `
-The team deals 8% more DMG. 
-When your Active Skills and Charged Attacks hit the first target inflicted with [Moonstruck], directly trigger [Moonlight]. When Moonlight scores a critical hit, it deals an additional 30% CRIT DMG.
+Команда наносит на 8% больше урона. 
+Когда ваши активные навыки и заряженные атаки поражают первую цель, пораженную [Moonstruck], активируется [Moonlight]. При критическом ударе Лунный свет наносит дополнительно 30% критического урона.
         `,
   },
   {
