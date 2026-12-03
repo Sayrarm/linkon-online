@@ -13,71 +13,71 @@ export const compDataRu = [
     supportSkillCooldown: "15 sec.",
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2102_02.png",
     supportSkillText: `
-Xavier pierces enemies with his sword, dealing DMG equal to 364+194% ATK+17% of Max HP in total and granting you 1 stack of [Last Words]. Xavier becomes unstoppable for the entire duration. When you enter the [Darknight Reign] state or when [Darknight Reign] ends, [Royal Seal]'s cooldown will end in 5s.
-[Empowered] Royal Seal: Xavier strikes with his sword while detonating radiant light, sweeping up surrounding Lumenflora petals to deal additional DMG equal to 216+115% ATK+10% of Max HP. [Empowered] Support Skills cannot be triggered during [Darknight Reign].
+Ксавье пронзает врагов мечом, нанося урон в размере 364 + 194% от АТК + 17% от макс. здоровья и даруя вам 1 стак [Last Words]. Ксавье становится неостановимым на все время действия способности. Когда вы переходите в состояние [Darknight Reign] или когда [Darknight Reign] заканчивается, время восстановления [Royal Seal] сокращается до 5 секунд.
+[Empowered] (Усиленный) Royal Seal: Ксавье наносит удар мечом, высвобождая сияющий свет и сметая окружающие лепестки Люменфлоры, нанося дополнительный урон в размере 216 + 115% от АТК + 10% от макс. здоровья [Empowered] (Усиленные) навыки поддержки не срабатывают во время [Darknight Reign].
         `,
     resonanceSkill: "Lumenflora Grace",
     resonanceSkillCooldown: "15 sec.",
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2102_03.png",
     resonanceSkillText: `
-Xavier leaps into the air with you, gathering enemies within the radiant light, then strikes down toward the ground with his sword, blooming a sea of Lumenflora that deals DMG equal to 1767+942% ATK+84% of Max HP in total and 1 point of [Protocore DMG].
+Ксавье взмывает в воздух вместе с вами, собирая врагов в сияющем ореоле, а затем обрушивает на землю свой меч, создавая море Люменфлоры, которое наносит урон в размере 1767 + 942% от АТК + 84% от макс. здоровья и 1 очко [Protocore DMG].
         `,
     ardentOath: "Royal Decree",
     ardentOathCost: "100% Oath Energy",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2102_04.png",
     ardentOathText: `
-Xavier thrusts his sword into the Sinders, summoning a sea of Lumenflora and mirages of Sindersfell. You bless him with resonance as he wields a giant sword to strike enemies, dealing DMG equal to 1800+960% ATK+86% of Max HP in total.
-        `,
+Ксавье вонзает меч в Синдерс, призывая море Люменфлоры и миражи Синдерсфелла.  Вы наделяете его резонансом, и он обрушивает на врагов удары гигантским мечом, нанося урон в размере 1800 + 960 % от АТК + 86 % от макс. здоровья.
+       `,
     passiveSkill: "Coronation",
     passiveSkillImg: "../assets/battle-icons/a2_skill_st_2102_01.png",
     passiveSkillText: `
-Upon entering battle, you gain an additional skill [Darknight Coronation]. After casting it, you and Xavier enter the [Darknight Reign] state for 9s. [Darknight Coronation] has a(n) 30s cooldown.
-When not in the [Darknight Reign] state, you accumulate [Last Words] over time, up to 3 stacks. Casting your Active Skill consumes 1 stack of [Last Words], reducing [Darknight Coronation] cooldown by 4s and granting 1 [Lumenflora Stamen]. [Lumenflora Stamens] provide special effects during [Darknight Reign]. You can hold up to 3 at once.
-During [Darknight Reign], Xavier's attacks are empowered, and his Support Skill [Royal Seal] will bloom additional [Lumenflora], dealing AoE DMG equal to 720+384% ATK+35% of Max HP.
-During [Darknight Reign], your Active Skill is replaced with Active Skill [The Chosen One's Blessing]. Casting [The Chosen One's Blessing] creates [Radiant Ripples] beneath your feet, dealing AoE DMG equal to 520+277% ATK+25% of Max HP. You're invincible while using [The Chosen One's Blessing].
-[The Chosen One's Blessing] has an initial 13s cooldown and can be cast up to 3 times during the duration of [Darknight Reign]. Upon entering the [Darknight Reign] state, each [Lumenflora Stamen] you possess reduces [The Chosen One's Blessing]'s initial cooldown by 3.4s.
+Вступая в бой, вы получаете дополнительный навык [Darknight Coronation]. После его применения вы с Ксавье переходите в состояние [Darknight Reign] на 9 секунд. Время восстановления [Darknight Coronation] составляет 30 секунд.
+Когда вы не в состоянии [Darknight Reign], со временем вы накапливаете [Last Words] до 3 стаков. При использовании вашего активного навыка расходуется 1 стак [Last Words], что сокращает время восстановления [Darknight Coronation] на 4 секунды и дает 1 [Lumenflora Stamen]. [Lumenflora Stamen] дают специальные эффекты во время [Darknight Reign]. Вы можете иметь их до 3х одновременно.
+Во время [Darknight Reign] атаки Ксавье усиливаются, а его вспомогательный навык [Royal Seal] расцветает дополнительным [Lumenflora], нанося урон по области, равный 720 + 384% к АТК + 35% от макс. здоровья.
+Во время [Darknight Reign] ваш активный навык заменяется на Активный навык [The Chosen One's Blessing]. При использовании [The Chosen One's Blessing] под вашими ногами возникает [Radiant Ripples], наносящая урон по площади в размере 520 + 277% от АТК + 25% от макс. здоровья. Вы неуязвимы во время использования [The Chosen One's Blessing].
+[The Chosen One's Blessing] перезаряжается 13 секунд и может быть применен до 3 раз за время действия [Darknight Reign]. При переходе в состояние [Darknight Reign] каждая [Lumenflora Stamen], которой вы владеете, сокращает время перезарядки [The Chosen One's Blessing] на 3,4 сек.
         `,
     basicAttack: "Prayer",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1903_01_ST_2102.png",
     basicAttackText: `
-Wield Final Resound to perform up to four consecutive attacks.
-First Strike: 98+52% ATK+4.7% of Max HP
-Second Strike: 88+46% ATK+4.2% of Max HP 
-Third Strike:122+65% ATK+5.9% of Max HP 
-Fourth Strike:147+78% ATK+7.1% of Max HP
+Используйте [Final Resound], чтобы нанести до четырех последовательных атак.
+Первый удар: 98 + 52% от АТК + 4,7% от макс. здоровья.
+Второй удар: 88 + 46% от АТК + 4,2% от макс. здоровья.
+Третий удар: 122 + 65% от АТК + 5,9% от макс. здоровья.
+Четвертый удар: 147 + 78% от АТК + 7,1% от макс. здоровья.
 
-Charged Attack shoots forth a ray of radiant light, dealing DMG equal to 165+88% ATK+7.9% of Max HP.
+Заряженная атака выпускает луч ослепительного света, наносящий урон в размере 165 + 88% от АТК + 7,9% от макс. здоровья.
         `,
     activeSkill: "Final Elegy",
     activeSkillCooldown: "12 sec.",
     activeSkillCost: "1 energy charge",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1903_02_ST_2102.png",
     activeSkillText: `
-Wield Final Resound and sing an elegy, dealing AoE DMG equal to 351+187% ATK+16.8% of Max HP to enemies. Within 2.7s of casting your Active Skill, if you have at least 1 stack of [Last Words], you may cast your Active Skill again with enhanced damage, dealing AoE DMG equal to 376+200% ATK+18% of Max HP.
+Используйте [Final Resound] и спойте элегию, нанося врагам урон по площади в размере 351 + 187% от АТК + 16,8% от макс. здоровья. В течение 2,7 сек. после применения активного навыка, если у вас есть хотя бы 1 заряд [Last Words], вы можете снова применить активный навык с усиленным уроном по площади в размере 376 + 200% от АТК + 18% от макс. здоровья.
         `,
     passiveMCSkill: "Procession",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1903_03_ST_2102.png",
     passiveMCText: `
-Hitting an enemy with the Active Skill for the first time recovers 0.45 Energy Charges. While casting your Active Skill, you become unstoppable and your damage taken is reduced by 10%. During [Darknight Reign], damage dealt is increased by 8%, and DMG Boost to Weakened is increased by 8%.
+При первом применении активного навыка по врагу восстанавливается 0,45 энергетического заряда. Во время применения активного навыка вы становитесь неостановимы, а получаемый вами урон снижается на 10%. Во время [Darknight Reign] наносимый урон увеличивается на 8% и наносимый урон по ослабленным противникам увеличивается на 8%.
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG.
-The first hit of each Active Skill reduces Support Skill cooldown by 5s.
-When not in [Darknight Reign] hitting enemies with Charged Attacks grants [Pilgrim's Prayer], increasing the accumulation rate of [Last Words] for 10s. Gaining it again refreshes duration.
+Команда наносит на 8% больше урона и получает на 8% меньше урона.
+Первый удар каждого активного навыка сокращает время восстановления навыка поддержки на 5 секунд.
+Если вы не находитесь в режиме [Darknight Reign], то при нанесении врагам заряженных ударов вы получаете [Pilgrim's Prayer], что увеличивает скорость накопления [Last Words] на 10 секунд. Повторное получение навыка продлевает его действие.
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%.
-When you create [Radiant Ripples], Support Skill cooldown is refreshed; [Radiant Ripples] damage increases by 40% When not in the [Darknight Reign] state, casting Resonance Skills grants you [Pilgrim's Prayer]. While [Darknight Reign] is active, you become unstoppable.
+Увеличивает заряд «Пламенной клятвы» на 20%.
+При создании [Radiant Ripples] время восстановления навыка поддержки обновляется; урон от [Radiant Ripples] увеличивается на 40%. Когда вы не находитесь в состоянии [[Darknight Reign], использование навыка резонанса дает вам [Pilgrim's Prayer]. Пока действует [Darknight Reign], вы неостановимы.
         `,
     eidolon2: `
-Energy Charge limit is raised by 1.
-While [Darknight Reign] is active, you and Xavier ignore 12.5% of enemy DEF and restore HP equal to 2% of Max HP per second.
+Предел запаса энергии увеличен на 1.
+Пока действует [Darknight Reign], вы и Ксавье игнорируете 12,5% защиты противника и восстанавливаете 2% от макс. здоровья в секунду.
         `,
     eidolon3: `
-The team deals 8% more DMG.
-When you create [Radiant Ripples], Xavier will also create [Radiant Ripples].
-While [Darknight Reign] is active, each time [Radiant Ripples] undulate, [Lumenflora]'s damage increases by 6%, up to 36%. This damage boost effect is cleared when [Darknight Reign] ends.
+Команда наносит на 8% больше урона.
+Когда вы создаете [Radiant Ripples], Ксавье тоже создает [Radiant Ripples].
+Пока действует [Darknight Reign], каждый раз, когда [Radiant Ripples] колышется, урон [Lumenflora] увеличивается на 6%, но не более чем на 36%. Эффект увеличения урона исчезает, когда заканчивается [Darknight Reign].
         `,
   },
   {
