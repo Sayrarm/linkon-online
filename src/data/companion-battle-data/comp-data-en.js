@@ -64,6 +64,7 @@ Xavier wields the King's Scepter, letting leaf and light break through all chaos
         `,
     activeSkillSync_II: "Radiant Chorus",
     activeSkillSyncCooldown_II: "5 sec.",
+    activeSkillSyncCost_II: "none",
     activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_st_2107_11.png",
     activeSkillSyncText_II: `
 The Shadow of Life heeds the King's command, awakening vitality in all things, dealing AoE DMG equal to 242+129% ATK+511% DEF.

@@ -783,7 +783,8 @@ export const en = {
       requiredMemoriesLabel: "Required Memories",
     },
     SkillBlock: {
-      cooldown: "Cooldown:",
+      cooldownDefault: "Cooldown: none",
+      costDefault: "Cost: none",
     },
     CompanionArticlePage: {
       noCompanions: "No companions found ¯\\_(ツ)_/¯",

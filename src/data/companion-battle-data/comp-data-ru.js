@@ -64,6 +64,7 @@ export const compDataRu = [
         `,
     activeSkillSync_II: "Radiant Chorus",
     activeSkillSyncCooldown_II: "5 сек.",
+    activeSkillSyncCost_II: "нет",
     activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_st_2107_11.png",
     activeSkillSyncText_II: `
 Тень Жизни подчиняется приказу Короля, пробуждая жизненную силу во всем сущем и нанося урон по области в размере 242 + 129% от АТК + 511% от защиты.

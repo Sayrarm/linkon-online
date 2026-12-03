@@ -786,6 +786,10 @@ export const ru = {
       requiredMemories: "Чтобы разблокировать Компаньона, нужно:",
       requiredMemoriesLabel: "Требуемые Воспоминания",
     },
+    SkillBlock: {
+      cooldownDefault: "Восстановление: нет",
+      costDefault: "Стоимость: нет",
+    },
     CompanionArticlePage: {
       noCompanions: "Компаньоны не найден ¯\\_(ツ)_/¯",
       resonanceSkill: "Навык Резонанса",

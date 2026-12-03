@@ -7,12 +7,16 @@ function SkillBlock({
   skillImg,
   skillName,
   skillTitle,
-  cooldown = "Cooldown: none",
+  cooldown,
   stick = "|",
-  cost = "Cost: none",
+  cost,
   skillText = "",
 }) {
   const { t } = useTranslation();
+
+  const cooldownText = cooldown ?? t("SkillBlock.cooldownDefault");
+  const costText = cost ?? t("SkillBlock.costDefault");
+
   return (
     <section className={styles.skillsSection}>
       <div className={styles.sectionTitle}>
@@ -29,7 +33,7 @@ function SkillBlock({
           <div className={styles.skillName}>{skillName}</div>
           <div className={styles.borderHorizontalWhite}></div>
           <div className={styles.costText}>
-            {cooldown} {stick} {cost}
+            {cooldownText} {stick} {costText}
           </div>
         </div>
       </div>
