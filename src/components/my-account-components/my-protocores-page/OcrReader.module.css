@@ -9,6 +9,18 @@
     gap: 5px;
 }
 
+.exampleContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5px;
+}
+
+.exampleImg {
+    width: 30%;
+    height: 30%;
+}
+
 .chooseButton,
 .primaryButton,
 .cancelButton {

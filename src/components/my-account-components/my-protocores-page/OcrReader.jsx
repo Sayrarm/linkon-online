@@ -2,6 +2,7 @@ import React, { useState, forwardRef, useImperativeHandle, useRef } from 'react'
 import { runOcrBatch } from '@data';
 import styles from './OcrReader.module.css';
 import { useTranslation } from "react-i18next";
+import { getImageUrl } from "@hooks";
 
 // Сколько секунд в среднем уходит на 1 файл (для оценки времени).
 const SECONDS_PER_FILE = 3;
@@ -156,151 +157,161 @@ const OcrReader = forwardRef((props, ref) => {
                 : styles.messageError;
 
     return (
-        <div className={styles.container}>
-            <h2 className={styles.title}>{t('OcrReader.titleContainer')}</h2>
+      <div className={styles.container}>
+        <h2 className={styles.title}>{t("OcrReader.titleContainer")}</h2>
 
-            <div>{t('OcrReader.warningText')}</div>
+        <div>{t("OcrReader.warningText")}</div>
 
-            <div className={styles.buttonsCnotainer}>
-                <label className={styles.chooseButton}>
-                    {t('OcrReader.chooseButton')}
-                    <input
-                        type="file"
-                        accept="image/*"
-                        multiple
-                        onChange={handleFilesChange}
-                        className={styles.hiddenInput}
-                    />
-                </label>
+        <div className={styles.exampleContainer}>
+          {t("OcrReader.exampleText")}
+          <img
+            className={styles.exampleImg}
+            src={getImageUrl("../assets/other/Screenshot_2.png")}
+            alt="example"
+          />
+        </div>
 
-                {files.length > 0 && (
-                    <>
-                        <button
-                            className={styles.primaryButton}
-                            onClick={handleSaveAll}
-                            disabled={loading}
-                        >
-                            {loading
-                                ? t('OcrReader.processing', { current: currentIndex + 1, total: files.length })
-                                : t('OcrReader.saveProtocores', { count: files.length })}
-                        </button>
+        <div className={styles.buttonsCnotainer}>
+          <label className={styles.chooseButton}>
+            {t("OcrReader.chooseButton")}
+            <input
+              type="file"
+              accept="image/*"
+              multiple
+              onChange={handleFilesChange}
+              className={styles.hiddenInput}
+            />
+          </label>
 
-                        {loading && (
-                            <button className={styles.cancelButton} onClick={handleCancel}>
-                                {t('OcrReader.cancelButton')}
-                            </button>
-                        )}
-                    </>
-                )}
+          {files.length > 0 && (
+            <>
+              <button
+                className={styles.primaryButton}
+                onClick={handleSaveAll}
+                disabled={loading}
+              >
+                {loading
+                  ? t("OcrReader.processing", {
+                      current: currentIndex + 1,
+                      total: files.length,
+                    })
+                  : t("OcrReader.saveProtocores", { count: files.length })}
+              </button>
+
+              {loading && (
+                <button className={styles.cancelButton} onClick={handleCancel}>
+                  {t("OcrReader.cancelButton")}
+                </button>
+              )}
+            </>
+          )}
+        </div>
+
+        {files.length > 0 && !loading && (
+          <div className={styles.selectedInfo}>
+            {t("OcrReader.titleSelectedFiles")} <b>{files.length}</b>{" "}
+            <span className={styles.estimate}>
+              ({t("OcrReader.textEstimaied")} {estimateTime(files.length)})
+            </span>
+          </div>
+        )}
+
+        {loading && (
+          <div className={styles.progressBlock}>
+            <div className={styles.progressLabel}>
+              {t("OcrReader.textCurrent")} <b>{currentFileName}</b> —{" "}
+              {fileProgress}%
+            </div>
+            <div className={styles.progressBarTrack}>
+              <div
+                className={styles.progressBarFillFile}
+                style={{ width: `${fileProgress}%` }}
+              />
             </div>
 
-            {files.length > 0 && !loading && (
-                <div className={styles.selectedInfo}>
-                    {t('OcrReader.titleSelectedFiles')} <b>{files.length}</b>{' '}
-                    <span className={styles.estimate}>
-                        ({t('OcrReader.textEstimaied')} {estimateTime(files.length)})
-                    </span>
-                </div>
-            )}
+            <div className={styles.progressLabel}>
+              {t("OcrReader.textOverall")} {totalDone} / {totalAll} (
+              {totalProgressPercent}%)
+            </div>
+            <div className={styles.progressBarTrack}>
+              <div
+                className={styles.progressBarFillTotal}
+                style={{ width: `${totalProgressPercent}%` }}
+              />
+            </div>
+          </div>
+        )}
 
+        {message && (
+          <div className={`${styles.message} ${messageClass}`}>
+            {message.text}
+          </div>
+        )}
 
-
-            {loading && (
-                <div className={styles.progressBlock}>
-                    <div className={styles.progressLabel}>
-                        {t('OcrReader.textCurrent')} <b>{currentFileName}</b> — {fileProgress}%
-                    </div>
-                    <div className={styles.progressBarTrack}>
-                        <div
-                            className={styles.progressBarFillFile}
-                            style={{ width: `${fileProgress}%` }}
-                        />
-                    </div>
-
-                    <div className={styles.progressLabel}>
-                        {t('OcrReader.textOverall')} {totalDone} / {totalAll} ({totalProgressPercent}%)
-                    </div>
-                    <div className={styles.progressBarTrack}>
-                        <div
-                            className={styles.progressBarFillTotal}
-                            style={{ width: `${totalProgressPercent}%` }}
-                        />
-                    </div>
-                </div>
-            )}
-
-            {message && (
-                <div className={`${styles.message} ${messageClass}`}>
-                    {message.text}
-                </div>
-            )}
-
-            {results.length > 0 && (
-                <div className={styles.results}>
-                    <h3 className={styles.resultsTitle}>
-                        {t('OcrReader.textResults')}{' '}
-                        <span className={styles.resultsCount}>({results.length})</span>
-                    </h3>
-                    <div className={styles.resultsScroll}>
-                        <table className={styles.resultsTable}>
-                            <thead>
-                            <tr>
-                                <th>#</th>
-                                <th>{t('OcrReader.textFile')}</th>
-                                <th>{t('OcrReader.textStatus')}</th>
-                                <th>{t('OcrReader.textProtocore')}</th>
-                            </tr>
-                            </thead>
-                            <tbody>
-                            {results.map((r, idx) => (
-                                <tr key={idx} className={styles.resultsRow}>
-                                    <td>{idx + 1}</td>
-                                    <td className={styles.fileCell}>{r.fileName}</td>
-                                    <td>
-                                        {r.status === 'saved' && (
-                                            <span className={styles.statusSaved}>
-                                                    {t('OcrReader.statusSaved')}
-                                                </span>
-                                        )}
-                                        {r.status === 'failed' && (
-                                            <span className={styles.statusFailed}>
-                                                    {t('OcrReader.statusFailed')}
-                                                </span>
-                                        )}
-                                        {r.status === 'error' && (
-                                            <span className={styles.statusError}>
-                                                   {t('OcrReader.statusError')}
-                                                </span>
-                                        )}
-                                    </td>
-                                    <td>
-                                        {r.status === 'saved' && r.protocore && (
-                                            <>
-                                                {r.protocore.type} /{' '}
-                                                {r.protocore.stellactrum} / lvl{' '}
-                                                {r.protocore.level} /{' '}
-                                                {r.protocore.mainStat}
-                                            </>
-                                        )}
-                                        {r.status === 'failed' && (
-                                            <span className={styles.statusMuted}>
-                                                {t('OcrReader.textErrorFailed')}
-                                            </span>
-                                        )}
-                                        {r.status === 'error' && (
-                                            <span className={styles.statusMuted}>
-                                                    {r.error?.message || 'see console'}
-                                                </span>
-                                        )}
-                                    </td>
-                                </tr>
-                            ))}
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-            )}
-        </div>
+        {results.length > 0 && (
+          <div className={styles.results}>
+            <h3 className={styles.resultsTitle}>
+              {t("OcrReader.textResults")}{" "}
+              <span className={styles.resultsCount}>({results.length})</span>
+            </h3>
+            <div className={styles.resultsScroll}>
+              <table className={styles.resultsTable}>
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>{t("OcrReader.textFile")}</th>
+                    <th>{t("OcrReader.textStatus")}</th>
+                    <th>{t("OcrReader.textProtocore")}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {results.map((r, idx) => (
+                    <tr key={idx} className={styles.resultsRow}>
+                      <td>{idx + 1}</td>
+                      <td className={styles.fileCell}>{r.fileName}</td>
+                      <td>
+                        {r.status === "saved" && (
+                          <span className={styles.statusSaved}>
+                            {t("OcrReader.statusSaved")}
+                          </span>
+                        )}
+                        {r.status === "failed" && (
+                          <span className={styles.statusFailed}>
+                            {t("OcrReader.statusFailed")}
+                          </span>
+                        )}
+                        {r.status === "error" && (
+                          <span className={styles.statusError}>
+                            {t("OcrReader.statusError")}
+                          </span>
+                        )}
+                      </td>
+                      <td>
+                        {r.status === "saved" && r.protocore && (
+                          <>
+                            {r.protocore.type} / {r.protocore.stellactrum} / lvl{" "}
+                            {r.protocore.level} / {r.protocore.mainStat}
+                          </>
+                        )}
+                        {r.status === "failed" && (
+                          <span className={styles.statusMuted}>
+                            {t("OcrReader.textErrorFailed")}
+                          </span>
+                        )}
+                        {r.status === "error" && (
+                          <span className={styles.statusMuted}>
+                            {r.error?.message || "see console"}
+                          </span>
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
+      </div>
     );
 });
 

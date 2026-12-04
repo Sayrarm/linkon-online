@@ -217,6 +217,7 @@ export const en = {
       textErrorFailed: "Protocore  is unidentified",
       warningText:
         "Warning! The feature is in beta testing. Check the protocores after they are created, the characteristics may be recognized incorrectly.",
+      exampleText: "Example of a screenshot:",
     },
     ProtocoreBlock: {
       changeButton: "Change",
@@ -370,7 +371,8 @@ export const en = {
     },
     CardArticle: {
       navigation: "Memories",
-      textDescription_1: 'To add a Memory to your Collection, click "Available".',
+      textDescription_1:
+        'To add a Memory to your Collection, click "Available".',
       textDescription_2:
         "A block will appear where you can set the required Level and Rank of the card.",
       textDescription_3:
