@@ -2,24 +2,26 @@ export const glossaryRu = {
   Empowered: {
     title: "Empowered",
     description:
-      "When dodge is successful, Support Skill can be instantly restored and additional improvements can be added according to the description of the Support Skill.",
+      "При успешном уклонении Навык Поддержки может быть мгновенно восстановлен, а также могут быть добавлены дополнительные улучшения в соответствии с описанием Навыка Поддержки.",
   },
   "Protocore DMG": {
     title: "Protocore DMG",
-    description: "Deals damage to protocore shield of enemy",
+    description:
+      "Наносит урон протоядерному щиту (Protocore Shield) противника",
   },
   "Energy Charge": {
     title: "Energy Charge",
-    description: "Charge is used to apply Active Skill and Resonance Skill",
+    description:
+      "Заряд используется для применения Активного Навыка и Навыка Резонанса",
   },
   "Oath DMG": {
     title: "Oath DMG",
-    description: "Damage dealt by Ardent Oath",
+    description: "Урон, нанесенный «Пламенной клятвой»",
   },
   "Oath Energy": {
     title: "Oath Energy",
     description:
-      "This is a special energy scale that fills up during combat. When it is fully ready, you can activate the Ardent Oath",
+      "Это особая шкала энергии, которая заполняется во время боя. Когда она полностью заполнится, вы сможете активировать «Пламенную клятву».",
   },
   "Hunter's Intention": {
     title: "Hunter's Intention",
