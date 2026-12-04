@@ -46,6 +46,18 @@
   background-color: var(--bg-glass);
 }
 
+.explainForCard {
+  margin-top: 10px;
+  padding: 5px;
+  text-align: center;
+  background: var(--bg-glass);
+  box-shadow: var(--box-shadow);
+}
+
+.textDescription {
+  margin: 5px 0;
+}
+
 /*********кнопки навигации (вправо-влево)***********/
 
 .navigation {

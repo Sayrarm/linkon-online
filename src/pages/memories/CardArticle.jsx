@@ -87,6 +87,20 @@ function CardArticle() {
           />
 
           {isCardAvailable && <CardProtocores cardId={cardId} />}
+
+          {!isCardAvailable && (
+            <div className={styles.explainForCard}>
+              <p className={styles.textDescription}>
+                {t("CardArticle.textDescription_1")}
+              </p>
+              <p className={styles.textDescription}>
+                {t("CardArticle.textDescription_2")}
+              </p>
+              <p className={styles.textDescription}>
+                {t("CardArticle.textDescription_3")}
+              </p>
+            </div>
+          )}
         </div>
       </article>
 

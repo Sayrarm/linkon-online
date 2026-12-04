@@ -370,6 +370,11 @@ export const en = {
     },
     CardArticle: {
       navigation: "Memories",
+      textDescription_1: 'To add a Memory to your Collection, click "Available".',
+      textDescription_2:
+        "A block will appear where you can set the required Level and Rank of the card.",
+      textDescription_3:
+        "A block will also appear where you can equip Protocores to the Memory.",
     },
     ObtainInfo: {
       title: "Obtain:",
