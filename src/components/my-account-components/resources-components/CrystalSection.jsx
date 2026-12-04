@@ -13,9 +13,11 @@ export function CrystalSection({
   const getCrystalIcon = (color, typeId) =>
     crystalIcons?.[color]?.[typeId] ?? null;
 
+  // "" остаётся "", иначе — неотрицательное число (без "0" при пустом)
   const handleChange = (typeId, value) => {
     const key = `${selectedColor}_${typeId}`;
-    setCrystals({ ...crystalsState, [key]: Math.max(0, Number(value) || 0) });
+    const num = value === "" ? "" : Math.max(0, Number(value) || 0);
+    setCrystals({ ...crystalsState, [key]: num });
   };
 
   return (

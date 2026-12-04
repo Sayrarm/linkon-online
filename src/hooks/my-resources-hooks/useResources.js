@@ -42,8 +42,8 @@ export function useResources() {
 
   // ===== ОБНОВЛЕНИЕ КОЛИЧЕСТВА (универсальная функция) =====
   const updateCount = useCallback((state, setState, id, value) => {
-    const newState = { ...state };
-    newState[id] = Math.max(0, Number(value) || 0);
+    const num = value === "" ? "" : Math.max(0, Number(value) || 0);
+    const newState = { ...state, [id]: num };
     setState(newState);
     return newState;
   }, []);

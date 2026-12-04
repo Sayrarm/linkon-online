@@ -1,12 +1,12 @@
 import { useCallback } from "react";
 
 /**
- * Возвращает пропсы для <input type="number"> с поведением:
+ * Пропсы для <input type="number">:
  * - при фокусе на "0" поле очищается
- * - на blur пустое значение превращается в 0
- * - onChange прокидывается наружу
+ * - пустая строка остаётся пустой (никаких "0" ни на change, ни на blur)
+ * - принимаем только пустое или неотрицательное число
  */
-export function useNumberInput(onChange, { min = 0 } = {}) {
+export function useNumberInput(onChange) {
   const handleFocus = useCallback((e) => {
     if (e.target.value === "0") e.target.value = "";
   }, []);
@@ -14,20 +14,25 @@ export function useNumberInput(onChange, { min = 0 } = {}) {
   const handleChange = useCallback(
     (e) => {
       const raw = e.target.value;
-      if (raw === "" || Number(raw) >= min) onChange(raw);
+      if (raw === "") {
+        onChange("");
+        return;
+      }
+      if (Number(raw) >= 0) onChange(raw);
     },
-    [onChange, min],
+    [onChange],
   );
 
   const handleBlur = useCallback(
     (e) => {
-      if (e.target.value === "" || e.target.value === "0") {
-        onChange(String(min));
+      const raw = e.target.value;
+      if (raw === "") {
+        onChange(""); // пусто
       } else {
-        onChange(String(Number(e.target.value)));
+        onChange(String(Number(raw)));
       }
     },
-    [onChange, min],
+    [onChange],
   );
 
   return { onFocus: handleFocus, onChange: handleChange, onBlur: handleBlur };
