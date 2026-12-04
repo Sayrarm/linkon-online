@@ -70,7 +70,7 @@ function CardArticle() {
             <PairBonusBlock
               cardId={cardId}
               currentCard={card}
-              compData={compData}
+              compData={compDataEn}
               memoriesData={memoriesData}
             />
           )}
