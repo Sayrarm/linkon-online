@@ -2,7 +2,7 @@ export const glossaryRu = {
   Empowered: {
     title: "Empowered",
     description:
-      "При успешном уклонении Навык Поддержки может быть мгновенно восстановлен, а также могут быть добавлены дополнительные улучшения в соответствии с описанием Навыка Поддержки.",
+      "При успешном уклонении Навык Поддержки мгновенно восстанавливается, также могут быть добавлены дополнительные улучшения в соответствии с описанием Навыка Поддержки.",
   },
   "Protocore DMG": {
     title: "Protocore DMG",
@@ -722,78 +722,77 @@ export const glossaryRu = {
   },
   Suppression: {
     title: "Suppression",
-    description: `Marks an enemy's Protocore Shield. When that shield breaks, the enemy enters the [Suppression Weakness] state. While in this state, DMG taken has a chance to become Suppression Weakness DMG.
-Targets immune to [Protocore DMG] cannot be inflicted with [Suppression].
-`,
+    description: `Отмечает протоядерный щит (Protocore Shield) противника. Когда щит разрушается, противник переходит в состояние [Suppression Weakness]. В этом состоянии получаемый урон с некоторой вероятностью становится уроном [Suppression Weakness DMG].
+На цели, неуязвимые к [Protocore DMG], нельзя наложить [Suppression].
+  `},
+  "Suppression Weakness DMG": {
+    title: "Suppression Weakness DMG",
+    description: "Урон, наносимый врагу в состоянии [Suppression Weakness] (подавленная слабость (как обычная слабость, только круче))",
   },
   "Endless Radiance": {
     title: "Endless Radiance",
-    description: `Xavier uses this  skill to follow up your [Darkling Dominion].
-`,
+    description:
+      "Xavier uses this skill to follow up your [Darkling Dominion]. Ксавье использует этот навык, чтобы продолжить ваш [Darkling Dominion].",
   },
   Fluorescence: {
     title: "Fluorescence",
-    description: `Obtained by casting an Active Skill under certain conditions this increases the DMG dealt by [Bloom].
-`,
+    description:
+      "При определенных условиях, полученных при использовании Активного Навыка, увеличивается урон, наносимый [Bloom].",
   },
   Bloom: {
     title: "Bloom",
-    description: `An extra attack effect triggered by the final hit of your Basic Attack while [Stellar Power] is active.
-`,
+    description:
+      "Дополнительный эффект атаки, срабатывающий при последнем ударе вашей базовой атаки, пока активна [Stellar Power].",
   },
   "Royal Proxy": {
     title: "Royal Proxy",
-    description: `A special state entered after casting [King's Aegis].
-`,
+    description:
+      "A special state entered after casting [King's Aegis]. Особое состояние, в которое можно перейти после применения [King's Aegis].",
   },
   "Elven Breath": {
     title: "Elven Breath",
-    description: `A resource accumulated by Xavier during combat while [Royal Proxy] is active.
-`,
+    description:
+      "Ресурс, накопленный Ксавье во время боя, пока действует [Royal Proxy].",
   },
   "Stellashade Leaves": {
     title: "Stellashade Leaves",
-    description: `A resource Xavier gains in combat during [Royal Proxy]. Collecting 4 allows him to bask in the [Starry Prayer].
-`,
+    description:
+      "Ресурс, который Ксавье получает в бою во время [Royal Proxy]. Собрав 4 таких ресурса, он сможет воспользоваться [Starry Prayer].",
   },
   "Glimmering Stars": {
     title: "Glimmering Stars",
-    description: `During [Royal Proxy], [Glimmering Stars] will enhance the effect of [Radiant Union].
-`,
+    description:
+      "Во время [Royal Proxy], [Glimmering Stars] усиливает эффект [Radiant Union].",
   },
   "Radiant Union": {
     title: "Radiant Union",
-    description: `Xavier's Active Skill III while [Royal Proxy] is active.
-`,
+    description: "Активный Навык Ксавье III, пока активно [Royal Proxy].",
   },
   "Stellar Power": {
     title: "Stellar Power",
-    description: `An effect Xavier grants you when he uses his Support Skill.
-`,
+    description:
+      "Эффект, который Ксавье накладывает на вас, используя свой Навык Поддержки.",
   },
   "Amber Droplets": {
     title: "Amber Droplets",
-    description: `Soul Amber droplets nurtured by you and Xavier, which can be condensed during battle.
-`,
+    description:
+      "Капли янтаря души, взращенные вами и Ксавье, которые можно собрать во время битвы.",
   },
   "Starry Prayer": {
     title: "Starry Prayer",
-    description: `During [Starry Prayer] the effects of Xavier's [Skybound Verdance] and [Radiant Chorus] are empowered.
-`,
+    description:
+      "Во время [Starry Prayer] эффекты Ксавье [Skybound Verdance] и [Radiant Chorus] усиливаются.",
   },
   "Skybound Verdance": {
     title: "Skybound Verdance",
-    description: `Xavier's Active Skill I while [Royal Proxy] is active.
-`,
+    description: "Активный Навык Ксавье I, пока активно [Royal Proxy].",
   },
   "Radiant Chorus": {
     title: "Radiant Chorus",
-    description: `Xavier's Active Skill Il while [Royal Proxy] is active.
-`,
+    description: "Активный Навык Ксавье II, пока активно [Royal Proxy].",
   },
   Astrashade: {
     title: "Astrashade",
-    description: `Your weapon
-`,
+    description: "Твое оружие",
   },
 };

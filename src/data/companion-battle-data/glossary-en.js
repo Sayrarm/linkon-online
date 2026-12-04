@@ -722,6 +722,11 @@ export const glossaryEn = {
 Targets immune to [Protocore DMG] cannot be inflicted with [Suppression].
 `,
   },
+  "Suppression Weakness DMG": {
+    title: "Suppression Weakness DMG",
+    description:
+      "Damage dealt to an enemy in the [Suppression Weakness] state (like default weakness, only stronger)",
+  },
   "Endless Radiance": {
     title: "Endless Radiance",
     description: `Xavier uses this  skill to follow up your [Darkling Dominion].
