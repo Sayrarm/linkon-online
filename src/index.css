@@ -147,7 +147,7 @@ html.light {
 html.dark {
   --colorText: #d8dadf;
   --colorTextDark: #d8dadf;
-  --colorTextSpecial: #202227;
+  --colorTextSpecial: #d8dadf;
   --colorTextSuperDark: #202227;
   --colorTextBright: white;
   --forSelect: #9c2007;
