@@ -31,42 +31,44 @@ export const glossaryRu = {
   "Paired Knot: Yang": {
     title: "Paired Knot: Yang",
     description:
-      "Exit [Sword Stance] and swing the sword to the front right, dealing DMG equal to 135+72% ATK+6.5% of Max HP. You are unstoppable throughout. This attack counts as the final hit of Basic Attack. When this attack applies [Bingdi Lotus], it will always apply [Bingdi Lotus: Yang].",
+      "Выйдите из [Sword Stance] и взмахните мечом вправо перед собой, нанося урон в размере 135 + 72% от АТК + 6,5% от макс. здоровья. Вас невозможно остановить. Эта атака считается завершающим ударом базовой атаки. Если эта атака накладывает [Bingdi Lotus], то она всегда накладывает [Bingdi Lotus: Yang].",
   },
   "Paired Knot: Yin": {
     title: "Paired Knot: Yin",
     description:
-      "Exit [Sword Stance] and swing the sword to the front left, dealing DMG equal to 135+72% ATK+6.5% of Max HP. You become unstoppable throughout. This attack counts as the final hit of Basic Attack. When this attack applies [Bingdi Lotus], it will always apply [Bingdi Lotus: Yin].",
+      "Выйдите из [Sword Stance] и взмахните мечом вправо перед собой, нанося урон в размере 135 + 72% от АТК + 6,5% от макс. здоровья. Вас невозможно остановить. Эта атака считается завершающим ударом базовой атаки. Если эта атака накладывает [Bingdi Lotus], то она всегда накладывает [Bingdi Lotus: Yin].",
   },
   "Fate Unforgotten": {
     title: "Fate Unforgotten",
-    description: "Ardent Oath",
+    description: "Пламенная Клятва",
   },
   Dustbreak: {
     title: "Dustbreak",
-    description: "QTE (Quick Time Event) during Ardent Oath 'Fate Unforgotten'",
+    description:
+      "QTE (крик-тайм-ивент) во время действия Пламенной Клятвы «Fate Unforgotten»",
   },
   Dustbreaks: {
     title: "Dustbreak",
-    description: "QTE (Quick Time Event) during Ardent Oath 'Fate Unforgotten'",
+    description:
+      "QTE (крик-тайм-ивент) во время действия Пламенной Клятвы «Fate Unforgotten»",
   },
   "Azure Ballad": {
     title: "Azure Ballad",
     description:
-      "Cooldown is 3.1s. When this skill is replaced, the cooldown begins at 1s. Costs 1 Energy Charge to cast, throwing Azuregaze to deal AoE DMG equal to 671+358% ATK+32.2% of Max HP. The resonating chime of Azuregaze in the air activates [Yin-Yang Rift] throughout its duration. When [Azure Ballad] activates [Yin-Yang Rift], the next [Azure Ballad] will not cost Energy Charge. This effect lasts until the current [Yin-Yang Union] ends.",
+      "Время восстановления — 3,1 сек. При замене этого умения время восстановления начинается с 1 с. Для применения требуется 1 заряд энергии. Azuregaze наносит урон по площади, равный 671 + 358 % от АТК + 32,2 % от макс. здоровья. Звонкий перезвон Azuregaze в воздухе активирует [Yin-Yang Rift] на время своего действия. Когда [Azure Ballad] активирует [Yin-Yang Rift], следующая [Azure Ballad] не будет расходовать заряд энергии. Этот эффект действует до окончания текущего [Yin-Yang Union].",
   },
   "Netherseal Slash: Empowered": {
     title: "Netherseal Slash: Empowered",
-    description: "Caleb's Empowered Support Skill.",
+    description: "Усиленный Навык Поддержки Калеба.",
   },
   "Spectral Slash": {
     title: "Spectral Slash",
     description:
-      "Caleb wields Netherseal to slash enemies, dealing DMG equal to 296+158% ATK+14.2% of Max HP. Cooldown: 3.1s. If used while under [Yin-Yang Union] state, Netherseal tears open a [Yin-Yang Rift]. Caleb is unstoppable for the skill's duration.",
+      "Калеб использует Печать преисподней, чтобы нанести врагам урон, равный 296 + 158% от АТК + 14,2% от макс. здоровья. Перезарядка: 3,1 с. При использовании в состоянии [Yin-Yang Union] Печать преисподней открывает [Yin-Yang Rift]. Калеб неостановим на время действия навыка.",
   },
   "Soulguide Bell": {
     title: "Soulguide Bell",
-    description: "Caleb's Resonance Skill",
+    description: "Навык Резонанса Калеба",
   },
   "Bingdi Lotus": {
     title: "Bingdi Lotus",
