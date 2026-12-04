@@ -2,7 +2,7 @@ const glossary = {
   Empowered: {
     title: "Empowered",
     description:
-      "When dodge is successful, Skill can be instantly restored and additional improvements can be added according to the description of the Skill.",
+      "When dodge is successful, Support Skill can be instantly restored and additional improvements can be added according to the description of the Support Skill.",
   },
   "Protocore DMG": {
     title: "Protocore DMG",

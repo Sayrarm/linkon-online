@@ -59,7 +59,7 @@ Charged Attack conjures a glyph infused with radiant light dealing DMG equal to 
     activeSkillSyncImg_I: "../assets/battle-icons/a2_skill_st_2107_09.png",
     activeSkillSyncText_I: `
 Xavier wields the King's Scepter, letting leaf and light break through all chaos, dealing Single-target DMG equal to 316+168% ATK+672% DEF.
-[Empowered] Skybound Verdance: Leaf and light grow in tandem, flourishing ever more, bursting forth through the void, increasing DMG dealt by an additional 100%. He becomes unstoppable for 3s. Casting this will consume [Starry Prayer] and clear all [Stellashade Leaves].
+Empowered Skybound Verdance: Leaf and light grow in tandem, flourishing ever more, bursting forth through the void, increasing DMG dealt by an additional 100%. He becomes unstoppable for 3s. Casting this will consume [Starry Prayer] and clear all [Stellashade Leaves].
 [Skybound Verdance] and [Radiant Chorus] share a cooldown. Casting the Empowered Active Skill will reduce the cooldown.
         `,
     activeSkillSync_II: "Radiant Chorus",
@@ -68,10 +68,11 @@ Xavier wields the King's Scepter, letting leaf and light break through all chaos
     activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_st_2107_11.png",
     activeSkillSyncText_II: `
 The Shadow of Life heeds the King's command, awakening vitality in all things, dealing AoE DMG equal to 242+129% ATK+511% DEF.
-[Empowered] Radiant Chorus: The Shadow of Life expands its attack range and draws in nearby enemies, increasing DMG dealt by an additional 100%. He becomes unstoppable for 3s. Casting this will consume [Starry Prayer] and clear all [Stellashade Leaves].
+Empowered Radiant Chorus: The Shadow of Life expands its attack range and draws in nearby enemies, increasing DMG dealt by an additional 100%. He becomes unstoppable for 3s. Casting this will consume [Starry Prayer] and clear all [Stellashade Leaves].
 [Radiant Chorus] and [Skybound Verdance] share a cooldown. Casting the Empowered Active Skill will reduce the cooldown.
         `,
     activeSkillSync_III: "Radiant Union",
+    activeSkillSyncCooldown_III: "none",
     activeSkillSyncImg_III: "../assets/battle-icons/a2_skill_st_2107_13.png",
     activeSkillSyncText_III: `
 Soul Amber heeds the will of the two rulers and is fortunate to witness their arrival. You and Xavier join forces to forge the Supreme Glyph. While the glyph is active, it attacks enemies within range 5 times, each dealing DMG equal to 32+17% ATK+67% DEF. When the glyph ends, the radiance of both rulers blooms, dealing DMG equal to 630+336% ATK+1332% DEF.
@@ -88,7 +89,7 @@ The cap for [Stellashade Leaves] is 4. Xavier's Basic Attack or Charged Attack c
 When 4 [Stellashade Leaves] have been condensed,Xavier will bask in [Starry Prayer] for 3s.
 During [Starry Prayer], the Active Skills [Skybound Verdance] and [Radiant Chorus] are empowered, boosting their attack effects and DMG. When [Starry Prayer] ends, all [Stellashade Leaves] are cleared.
 [Elven Breath] has a cap of 3. When [Stellashade Leaves] reach their cap, 1 [Elven Breath] will be nurtured.
-When Xavier casts an [Empowered] Active Skill, each [Elven Breath] summons one Elven Will to assist in attacking, with each EIven Will dealing 75+40% ATK+159% DEF DMG.
+When Xavier casts an Empowered Active Skill, each [Elven Breath] summons one Elven Will to assist in attacking, with each EIven Will dealing 75+40% ATK+159% DEF DMG.
         `,
     basicAttack: "Starhold",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_01_st_2107.png",

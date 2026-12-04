@@ -130,7 +130,7 @@ function CompanionArticlePage({ data, linkField = "link" }) {
               <SkillBlock
                 skillImg={companion.activeSkillSyncImg_III}
                 skillName={companion.activeSkillSync_III}
-                skillTitle={t("CompanionArticlePage.activeSkill_II")}
+                skillTitle={t("CompanionArticlePage.activeSkill_III")}
                 cooldown={`${t("CompanionArticlePage.cooldown")} ${companion.activeSkillSyncCooldown_III}`}
                 skillText={companion.activeSkillSyncText_III}
               />
