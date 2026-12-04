@@ -799,6 +799,8 @@ export const en = {
       activeSkill_III: "Active Skill III",
       cooldown: "Cooldown:",
       cost: "Cost:",
+      syncSkills: "Sync Skills",
+      mcWeapon: "MC Weapon:",
       starringEffect: "Starring Effect",
       duoRank_1: "Duo Rank 1",
       duoRank_2: "Duo Rank 2",
@@ -806,6 +808,9 @@ export const en = {
       duoRankDesc_1: "All Solar Memories are Rank 1",
       duoRankDesc_2: "All Solar Memories are Rank 2",
       duoRankDesc_3: "All Solar Memories are Rank 3",
+    },
+    TipText: {
+      noDescription: "There is no description for {{term}}",
     },
   },
 };

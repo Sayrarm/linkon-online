@@ -98,7 +98,9 @@ function CompanionArticlePage({ data, linkField = "link" }) {
             companion.passiveSkillSync) && (
             <section className={styles.skillSetContainer}>
               <div className={styles.titleSection}>
-                <h1 className={styles.h1Title}>Sync Skills</h1>
+                <h1 className={styles.h1Title}>
+                  {t("CompanionArticlePage.syncSkills")}
+                </h1>
               </div>
 
               <div className={styles.borderHorizontal}></div>
@@ -161,7 +163,7 @@ function CompanionArticlePage({ data, linkField = "link" }) {
             <section className={styles.skillSetContainer}>
               <div className={styles.titleSection}>
                 <h1 className={styles.h1Title}>
-                  MC Weapon: {companion.weaponName}
+                  {t("CompanionArticlePage.mcWeapon")} {companion.weaponName}
                 </h1>
                 <p className={styles.specialty}>{companion.specialityMC}</p>
               </div>

@@ -2,7 +2,7 @@ import { useRef } from "react";
 import styles from "./Choose.module.css";
 import { getImageUrl } from "@hooks";
 import { ModalWindow } from "@components";
-import { compData } from "@data";
+import { compDataEn } from "@data";
 import { useTranslation } from "react-i18next";
 
 function ChooseWeapon({ selectedMCWeapon, onSelectMCWeapon }) {
@@ -34,18 +34,20 @@ function ChooseWeapon({ selectedMCWeapon, onSelectMCWeapon }) {
             </div>
           </div>
         ) : (
-          <div className={styles.addCompanionText}>{t('ChooseWeapon.addButton')}</div>
+          <div className={styles.addCompanionText}>
+            {t("ChooseWeapon.addButton")}
+          </div>
         )}
       </button>
 
       {/* Модалка выбора MC Weapon */}
       <ModalWindow
         ref={mcWeaponModalRef}
-        title={t('ChooseWeapon.titleModal')}
+        title={t("ChooseWeapon.titleModal")}
         width={720}
         tag={
           <div className={styles.companionGrid}>
-            {compData
+            {compDataEn
               .filter(
                 (companion) => companion.imgWeapon && companion.weaponName,
               )

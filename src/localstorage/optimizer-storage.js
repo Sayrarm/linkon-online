@@ -1,15 +1,15 @@
 import { KEYS, get, set } from "@localstorage";
-import { compData, memoriesData } from "@data";
+import { compDataEn, memoriesData } from "@data";
 
 // ===== РЕЗОЛВЕРЫ =====
 const findCompanionByName = (name) => {
   if (!name) return null;
-  return compData.find((c) => c.companionName === name) || null;
+  return compDataEn.find((c) => c.companionName === name) || null;
 };
 
 const findWeaponByName = (name) => {
   if (!name) return null;
-  return compData.find((w) => w.weaponName === name) || null;
+  return compDataEn.find((w) => w.weaponName === name) || null;
 };
 
 const findCardById = (id) => {

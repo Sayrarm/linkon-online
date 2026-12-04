@@ -13,12 +13,10 @@ import { useCompanionData } from "@hooks";
 
 function CompanionBattleInfo() {
   const { t } = useTranslation(); // UI-переводы: en / ru
-  const compDataLocalized = useCompanionData(); // данные на текущем языке
+  const { compData } = useCompanionData(); // данные на текущем языке
   const { articleLink } = useParams();
 
-  const currentCategory = compDataLocalized.find(
-    (cat) => cat.link === articleLink,
-  );
+  const currentCategory = compData.find((cat) => cat.link === articleLink);
 
   // берём cardIds у найденного компаньона
   const cards = memoriesData.filter((card) =>
@@ -59,7 +57,7 @@ function CompanionBattleInfo() {
         )}
       </aside>
 
-      <CompanionArticlePage data={compDataLocalized} linkField="link" />
+      <CompanionArticlePage data={compData} linkField="link" />
     </section>
   );
 }

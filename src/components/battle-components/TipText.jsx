@@ -1,7 +1,8 @@
 import React, { useState, useRef, useEffect } from "react";
 import { createPortal } from "react-dom";
-import { glossary } from "@data";
+import { useTranslation } from "react-i18next";
 import styles from "./TipText.module.css";
+import { useCompanionData } from "@hooks";
 
 const TipText = ({ text }) => {
   const [tooltip, setTooltip] = useState({
@@ -14,8 +15,11 @@ const TipText = ({ text }) => {
 
   const timeoutRef = useRef(null);
   const mouseMoveRef = useRef(null);
-  const activeTermRef = useRef(null); // Для отслеживания активного термина на мобилке
-  const tooltipRef = useRef(null); // Для получения DOM-элемента подсказки
+  const activeTermRef = useRef(null);
+  const tooltipRef = useRef(null);
+
+  const { t } = useTranslation(); // UI-переводы
+  const { glossary } = useCompanionData(); // ← glossary на текущем языке
 
   // Определяем мобильное устройство
   const isMobile = () => {
@@ -50,7 +54,8 @@ const TipText = ({ text }) => {
         displayText: match[0],
         title: termData?.title || termKey,
         description:
-          termData?.description || `There is no description for "${termKey}"`,
+          termData?.description ||
+          t("TipText.noDescription", { term: termKey }),
       });
 
       lastIndex = match.index + match[0].length;

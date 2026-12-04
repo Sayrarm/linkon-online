@@ -26,9 +26,10 @@ export { storyCardInfo, mythTitle } from "./card-article-data/story-card-info.js
 
 //companion-battle-data
 export { asideComp } from "./companion-battle-data/aside-comp.js";
-export { compData } from "./companion-battle-data/comp-data-en.js";
+export { compDataEn } from "./companion-battle-data/comp-data-en.js";
 export { compDataRu } from "./companion-battle-data/comp-data-ru.js";
-export { default as glossary } from "./companion-battle-data/glossary.js";
+export { glossaryEn } from "./companion-battle-data/glossary-en.js";
+export { glossaryRu } from "./companion-battle-data/glossary-ru.js";
 
 //lore-data
 export { anCategories } from "./lore-data/an-categories.js";

@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
 import styles from "./Battle.module.css";
-import { compData } from "@data";
+import { compDataEn } from "@data";
 import { getImageUrl } from "@hooks";
 
 function Battle() {
   return (
     <>
       <nav className={styles.nav}>
-        {compData.map((category) => (
+        {compDataEn.map((category) => (
           <Link
             key={category.id}
             className={styles.link}

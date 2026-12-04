@@ -13,7 +13,7 @@ import {
   StoryInfo,
 } from "@components";
 import { getImageUrl } from "@hooks";
-import { memoriesData, obtainData, solar4Stars, compData } from "@data";
+import { memoriesData, obtainData, solar4Stars, compDataEn } from "@data";
 import { useTranslation } from "react-i18next";
 
 function CardArticle() {
@@ -25,7 +25,7 @@ function CardArticle() {
   const card = memoriesData.find((c) => String(c.id) === cardId);
 
   // Находим компаньона для текущей карточки
-  const companion = compData.find((item) =>
+  const companion = compDataEn.find((item) =>
     item.cardIds?.includes(Number(cardId)),
   );
 
@@ -38,7 +38,7 @@ function CardArticle() {
       <nav className={styles.nav}>
         <Fragment>
           <Link className={styles.link} to="/memories">
-            {t('CardArticle.navigation')}
+            {t("CardArticle.navigation")}
           </Link>
           <span className={styles.span}> &gt; </span>
           <span>
@@ -59,8 +59,7 @@ function CardArticle() {
           <CopyableText
             text={`${card.char}: ${card.name}`}
             className={styles.cardTitle}
-          >
-          </CopyableText>
+          ></CopyableText>
 
           <ObtainInfo cardId={cardId} obtainData={obtainData} />
           <StoryInfo cardId={cardId} />

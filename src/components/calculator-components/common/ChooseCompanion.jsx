@@ -2,7 +2,7 @@ import { useRef } from "react";
 import styles from "./Choose.module.css";
 import { getImageUrl } from "@hooks";
 import { ModalWindow } from "@components";
-import { compData } from "@data";
+import { compDataEn } from "@data";
 import { useTranslation } from "react-i18next";
 
 function ChooseCompanion({ selectedCompanion, onSelectCompanion }) {
@@ -34,18 +34,20 @@ function ChooseCompanion({ selectedCompanion, onSelectCompanion }) {
             </div>
           </div>
         ) : (
-          <div className={styles.addCompanionText}>{t('ChooseCompanion.addButton')}</div>
+          <div className={styles.addCompanionText}>
+            {t("ChooseCompanion.addButton")}
+          </div>
         )}
       </button>
 
       {/* Модалка выбора компаньона */}
       <ModalWindow
         ref={companionModalRef}
-        title={t('ChooseCompanion.titleModal')}
+        title={t("ChooseCompanion.titleModal")}
         width={720}
         tag={
           <div className={styles.companionGrid}>
-            {compData
+            {compDataEn
               .filter((companion) => companion.img && companion.companionName)
               .map((companion) => (
                 <button

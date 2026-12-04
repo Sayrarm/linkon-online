@@ -1,4 +1,4 @@
-const glossary = {
+export const glossaryRu = {
   Empowered: {
     title: "Empowered",
     description:
@@ -793,5 +793,3 @@ Targets immune to [Protocore DMG] cannot be inflicted with [Suppression].
 `,
   },
 };
-
-export default glossary;

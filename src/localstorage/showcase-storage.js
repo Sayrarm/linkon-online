@@ -1,5 +1,5 @@
 import { KEYS, get, set } from "@localstorage";
-import { memoriesData, compData } from "@data";
+import { memoriesData, compDataEn } from "@data";
 
 // объект -> id
 const toId = (item) => (item && typeof item === "object" ? item.id : item ?? null);
@@ -21,8 +21,8 @@ const normalizeTeam = (team) => ({
 
 const hydrateTeam = (team) => ({
   ...team,
-  selectedCompanion: fromId(team.selectedCompanion, compData),
-  selectedMCWeapon: fromId(team.selectedMCWeapon, compData),
+  selectedCompanion: fromId(team.selectedCompanion, compDataEn),
+  selectedMCWeapon: fromId(team.selectedMCWeapon, compDataEn),
   solarCards: (team.solarCards || []).map((id) => fromId(id, memoriesData)),
   lunarCards: (team.lunarCards || []).map((id) => fromId(id, memoriesData)),
 });

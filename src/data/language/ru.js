@@ -803,6 +803,8 @@ export const ru = {
       activeSkill_III: "Активный Навык III",
       cooldown: "Восстановление:",
       cost: "Стоимость:",
+      syncSkills: "Синхронизированные Навыки",
+      mcWeapon: "Оружие МС:",
       starringEffect: "Начальные Эффекты",
       duoRank_1: "Дуо Ранг 1",
       duoRank_2: "Дуо Ранг 2",
@@ -811,6 +813,9 @@ export const ru = {
       duoRankDesc_1: "Все Солар Воспоминания 1 Ранга",
       duoRankDesc_2: "Все Солар Воспоминания 2 Ранга",
       duoRankDesc_3: "Все Солар Воспоминания 3 Ранга",
+    },
+    TipText: {
+      noDescription: "Для {{term}} нет описания",
     },
   },
 };

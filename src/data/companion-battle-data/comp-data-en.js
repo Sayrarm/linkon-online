@@ -1,4 +1,4 @@
-export const compData = [
+export const compDataEn = [
   {
     id: 66,
     cardIds: [444, 445],
