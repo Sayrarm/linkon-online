@@ -106,7 +106,7 @@ Swing [Astrashade] with a Charged Attack, dealing DMG equal to 292 + 156% ATK + 
     activeSkillCost: "1 energy charge",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_02_st_2107.png",
     activeSkillText: `
-Soul Amber condenses, radiant light swirling, dealing AoE DMG equal to 367 + 196% ATK + 776% DEF, applying 1 stack of [Suppression] to enemies hit and dealing additional [Suppression] Weakness DMG equal to 150 + 80% ATK + 317% DEF.
+Soul Amber condenses, radiant light swirling, dealing AoE DMG equal to 367 + 196% ATK + 776% DEF, applying 1 stack of [Suppression] to enemies hit and dealing additional [Suppression Weakness DMG] equal to 150 + 80% ATK + 317% DEF.
 This skill condenses 4 [Glimmering Stars] on hit. This effect can only trigger once per skill cast.
 While you have [Fluorescence], you can directly follow this skill with the third hit of your Basic Attack for a short time after casting.
         `,
@@ -121,7 +121,7 @@ When the King of Elvenlume casts [Endless Radiance], it additionally draws in ne
         `,
     eidolon1: `
 Increases Ardent Oath charge by 20%
-Casting an Active Skill grants you [Fluorescence] for 4s. While [Fluorescence] is active, DMG dealt by [Bloom] increases by 100%, and [Bloom] applies 1 stack of [Suppression] to enemies hit and deals additional [Suppression] Weakness DMG equal to 150+80% ATK+317% DEF.
+Casting an Active Skill grants you [Fluorescence] for 4s. While [Fluorescence] is active, DMG dealt by [Bloom] increases by 100%, and [Bloom] applies 1 stack of [Suppression] to enemies hit and deals additional [Suppression Weakness DMG] equal to 150+80% ATK+317% DEF.
 During [Royal Proxy], the King of Elvenlume's [Elven Breath] cap increases by 1, and when [Stellashade Leaves] reach their cap, an additional [Elven Breath] will be gained.
 When the [Glimmering stars] used by [Radiant Union] reach the maximum count, the skill additionally draws in nearby enemies.
         `,
@@ -836,7 +836,7 @@ When attacking Frozen enemies with Zayne, deal 20% more DMG.
     supportSkillImg: "../assets/battle-icons/a2_skill_ry_2508_02.png",
     supportSkillText: `
 Rafayel swiftly moves to the target and slashes, dealing 300 + 400% ATK DMG. Casting it charges up [Vermilion Visage].
-[Empowered] Sweeping Clouds: Increases DMG, dealing 360 + 480% ATK DMG. Applies 1 stack(s) of [Suppression] to enemies on hit and deals an extra [Suppression] Weakness DMG equal to 150+200% ATK. This skill cannot be triggered by Perfect Dodge. It is triggered when your Active Skill empowered by [Martial Intent] hits an enemy.
+[Empowered] Sweeping Clouds: Increases DMG, dealing 360 + 480% ATK DMG. Applies 1 stack(s) of [Suppression] to enemies on hit and deals an extra [Suppression Weakness DMG] equal to 150+200% ATK. This skill cannot be triggered by Perfect Dodge. It is triggered when your Active Skill empowered by [Martial Intent] hits an enemy.
         `,
     resonanceSkill: "Skyfire Sweep",
     resonanceSkillCooldown: "15 sec.",
@@ -920,7 +920,7 @@ When [Martial Intent] is full, your Active Skill is empowered into a powerful le
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_04_ry_2508.png",
     passiveMCText: `
 Casting an Active Skill causes the next 3 Charged Attack(s) on hit to accumulate additional [Martial Intent]. Casting another Active Skill resets this count. Any remaining count is cleared when [Martial Soul] is activated.
-When the third Charged Strike hits an enemy, it applies 1 stack(s) of [Suppression] and deals additional [Suppression] Weakness DMG equal to 150 + 200% of ATK. Each of the above effects can trigger at most once per attack per enemy.
+When the third Charged Strike hits an enemy, it applies 1 stack(s) of [Suppression] and deals additional [Suppression Weakness DMG] equal to 150 + 200% of ATK. Each of the above effects can trigger at most once per attack per enemy.
         `,
     eidolon0: `
 The team deals 8% more DMG and takes 8% less DMG.

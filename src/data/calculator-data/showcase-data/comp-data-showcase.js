@@ -147,7 +147,7 @@ export const compDataShowcaseSpecific = [
       hp: 0,
       def: 159,
     },
-    suppressionWeaknessDMG: `150 + 80% ATK + 317% DEF`,
+    suppressionWeaknessDMGFormula: `150 + 80% ATK + 317% DEF`,
     suppressionWeaknessDMGStats: {
       base: 150,
       atk: 80,
@@ -778,7 +778,7 @@ This effect can trigger only once per use of Piercing Rain.`,
       hp: 0,
       def: 0,
     },
-    suppressionWeaknessDMG: `150 + 200% ATK`,
+    suppressionWeaknessDMGFormula: `150 + 200% ATK`,
     suppressionWeaknessDMGStats: {
       base: 150,
       atk: 200,

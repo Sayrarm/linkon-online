@@ -57,6 +57,14 @@ export const findFullCompanionData = (companionData, weaponData) => {
 };
 
 /**
+ * Общие тексты для скиллов, у которых нет полей в compDataEn
+ * (одинаковы для всех компаньонов и оружия).
+ */
+const STATIC_SKILL_DETAILS = {
+  suppression: `This damage can be inflicted on an enemy whose shield has not yet been broken, in addition under certain circumstances (check out the skill set of this Companion).`,
+};
+
+/**
  * Маппинг rowKey → поле текста в compData.
  * Если поле отсутствует — вернёт undefined, и компонент покажет fallback.
  */
@@ -78,19 +86,21 @@ const SKILL_TEXT_FIELD_BY_KEY = {
   passive4: "passiveSkillText",
   passive5: "passiveSkillText",
 
+  suppression: STATIC_SKILL_DETAILS,
+
   // Sync Skill — в compData отдельных полей нет; при появлении — добавить сюда
-  sync1: "syncSkillText",
-  sync2: "syncSkillText",
-  sync3: "syncSkillText",
-  sync4: "syncSkillText",
-  syncCharged: "syncSkillText",
+  basicSync1: "basicAttackSyncText",
+  basicSync2: "basicAttackSyncText",
+  basicSync3: "basicAttackSyncText",
+  basicSync4: "basicAttackSyncText",
+  basicSyncCharged: "basicAttackSyncText",
 
   // Sync Active Skill — аналогично
-  activeI: "syncActiveSkillText",
-  activeII: "syncActiveSkillText",
-  activeII2: "syncActiveSkillText",
-  activeIII: "syncActiveSkillText",
-  activeIII2: "syncActiveSkillText",
+  activeI: "activeSkillSyncText_I",
+  activeII: "activeSkillSyncText_II",
+  activeII2: "activeSkillSyncText_II",
+  activeIII: "activeSkillSyncText_III",
+  activeIII2: "activeSkillSyncText_III",
 
   // Weapon (MC)
   basic1: "basicAttackText",
@@ -115,10 +125,18 @@ const SKILL_TEXT_FIELD_BY_KEY = {
  * @returns {string}
  */
 export const getSkillDetails = (rowKey, fullCompanion, fallbacks = {}) => {
+  // 1. Общий статический текст (если есть)
+  if (STATIC_SKILL_DETAILS[rowKey]) {
+    return STATIC_SKILL_DETAILS[rowKey];
+  }
+
+  // 2. Поле из compDataEn
   const field = SKILL_TEXT_FIELD_BY_KEY[rowKey];
   if (field && fullCompanion?.[field]) {
     return fullCompanion[field];
   }
+
+  // 3. Fallback из компонента
   return fallbacks[rowKey] || "Нет описания";
 };
 
@@ -182,6 +200,9 @@ const computeRawDamage = (companionData, weaponData, s) => {
       : 0,
     passive5: companionData.passiveSkillStats5
       ? calc(companionData.passiveSkillStats5)(s)
+      : 0,
+    suppression: companionData.suppressionWeaknessDMGStats
+      ? calc(companionData.suppressionWeaknessDMGStats)(s)
       : 0,
     basicSync1: companionData.basicSyncFirstStrikeStats
       ? calc(companionData.basicSyncFirstStrikeStats)(s)

@@ -295,17 +295,29 @@ function KitCombatTable({
               formula: companionData.passiveSkillFormula5,
             })}
 
+          {/* Suppression Weakness DMG */}
+          {(baseDamage.suppression > 0 ||
+            companionData.suppressionWeaknessDMGFormula) &&
+            renderExpandableRow({
+              rowKey: "suppression",
+              label: "Suppression Weakness DMG",
+              base: baseDamage.suppression,
+              weak: weakenedDamage.suppression,
+              crit: critDamage.suppression,
+              formula: companionData.suppressionWeaknessDMGFormula,
+            })}
+
           {/* Sync Skill */}
           {companionData.syncSkill && (
             <>
               <tr>
-                <th className={styles.titleSkill}>Sync Skill:</th>
+                <th className={styles.titleSkill}>(Sync) Basic Attacks:</th>
               </tr>
 
               {(baseDamage.basicSync1 > 0 ||
                 companionData.basicSyncFirstStrike) &&
                 renderExpandableRow({
-                  rowKey: "sync1",
+                  rowKey: "basicSync1",
                   label: "First Strike",
                   base: baseDamage.basicSync1,
                   weak: weakenedDamage.basicSync1,
@@ -316,7 +328,7 @@ function KitCombatTable({
               {(baseDamage.basicSync2 > 0 ||
                 companionData.basicSyncSecondStrike) &&
                 renderExpandableRow({
-                  rowKey: "sync2",
+                  rowKey: "basicSync2",
                   label: "Second Strike",
                   base: baseDamage.basicSync2,
                   weak: weakenedDamage.basicSync2,
@@ -327,7 +339,7 @@ function KitCombatTable({
               {(baseDamage.basicSync3 > 0 ||
                 companionData.basicSyncThirdStrike) &&
                 renderExpandableRow({
-                  rowKey: "sync3",
+                  rowKey: "basicSync3",
                   label: "Third Strike",
                   base: baseDamage.basicSync3,
                   weak: weakenedDamage.basicSync3,
@@ -338,7 +350,7 @@ function KitCombatTable({
               {(baseDamage.basicSync4 > 0 ||
                 companionData.basicSyncFourthStrike) &&
                 renderExpandableRow({
-                  rowKey: "sync4",
+                  rowKey: "basicSync4",
                   label: "Fourth Strike",
                   base: baseDamage.basicSync4,
                   weak: weakenedDamage.basicSync4,
@@ -349,7 +361,7 @@ function KitCombatTable({
               {(baseDamage.basicSyncCharged > 0 ||
                 companionData.basicSyncChargedAttack) &&
                 renderExpandableRow({
-                  rowKey: "syncCharged",
+                  rowKey: "basicSyncCharged",
                   label: "Charged Attack",
                   base: baseDamage.basicSyncCharged,
                   weak: weakenedDamage.basicSyncCharged,
@@ -358,7 +370,7 @@ function KitCombatTable({
                 })}
 
               <tr>
-                <th className={styles.titleSkill}>Sync Active Skill:</th>
+                <th className={styles.titleSkill}>(Sync) Active Skill:</th>
               </tr>
 
               {(baseDamage.activeI > 0 || companionData.activeSkill_IFormula) &&
@@ -421,7 +433,9 @@ function KitCombatTable({
           {selectedMCWeapon && (
             <>
               <tr>
-                <th className={styles.titleSkill}>Basic Attack:</th>
+                <th className={styles.titleSkill}>
+                  (MC Weapon) Basic Attacks:
+                </th>
               </tr>
 
               {(baseDamage.basic1 > 0 || weaponData.basicFirstStrike) &&
@@ -506,7 +520,7 @@ function KitCombatTable({
                 })}
 
               <tr>
-                <th className={styles.titleSkill}>Active Skill:</th>
+                <th className={styles.titleSkill}>(MC Weapon) Active Skill:</th>
               </tr>
 
               {(baseDamage.active1 > 0 || weaponData.activeSkillFormula) &&
