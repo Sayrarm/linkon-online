@@ -80,67 +80,97 @@ function RenderCardSlot({
             };
 
         return (
-            <div className={c.container}>
-                {/* Ряд 1: HP, ATK, DEF */}
-                <div className={c.row}>
-                    <div className={`${c.cell} ${highlightedStat === "hp" ? styles.highlight : ""}`}>
-                        <div className={c.iconWrap}>{statIcon("hp")}</div>
-                        <div className={c.value}>{statsToShow.hp}</div>
-                    </div>
-                    <div className={`${c.cell} ${highlightedStat === "atk" ? styles.highlight : ""}`}>
-                        <div className={c.iconWrap}>{statIcon("atk")}</div>
-                        <div className={c.value}>{statsToShow.atk}</div>
-                    </div>
-                    <div className={`${c.cell} ${highlightedStat === "def" ? styles.highlight : ""}`}>
-                        <div className={c.iconWrap}>{statIcon("def")}</div>
-                        <div className={c.value}>{statsToShow.def}</div>
-                    </div>
-                </div>
-
-                {/* Ряд 2: CR, CD, DMG Boost */}
-                <div className={c.row}>
-                    {statsToShow.critRate > 0 && (
-                        <div className={`${c.cell} ${highlightedStat === "critRate" ? styles.highlight : ""}`}>
-                            <div className={c.iconWrap}>{statIcon("critRate")}</div>
-                            <div className={c.value}>{statsToShow.critRate.toFixed(2)}%</div>
-                        </div>
-                    )}
-                    {statsToShow.critDmg > 0 && (
-                        <div className={`${c.cell} ${highlightedStat === "critDmg" ? styles.highlight : ""}`}>
-                            <div className={c.iconWrap}>{statIcon("critDmg")}</div>
-                            <div className={c.value}>{statsToShow.critDmg.toFixed(2)}%</div>
-                        </div>
-                    )}
-                    <div className={`${c.cell} ${highlightedStat === "dmgBoost" ? styles.highlight : ""}`}>
-                        <div className={c.iconWrap}>{statIcon("dmgBoost")}</div>
-                        <div className={c.value}>
-                            {isFinal
-                                ? `${statsToShow.dmgBoost.toFixed(2)}%`
-                                : `${baseStats.dmgBoost.toFixed(2)}%${dmgBoostGrowth > 0.01 ? ` + ${dmgBoostGrowth.toFixed(2)}%` : ""}`
-                            }
-                        </div>
-                    </div>
-
-                    {/* Ряд 3: Oath Strength, Oath Recovery Boost, Expedited Energy Boost (ТОЛЬКО В MINI) */}
-                    {variant === "mini" && (
-                        <>
-                            <div className={`${c.cell} ${highlightedStat === "oathStrength" ? styles.highlight : ""}`}>
-                                <div className={c.iconWrap}>{statIcon("oathStrength")}</div>
-                                <div className={c.value}>{statsToShow.oathStrength.toFixed(2)}%</div>
-                            </div>
-                            <div className={`${c.cell} ${highlightedStat === "oathRecoveryBoost" ? styles.highlight : ""}`}>
-                                <div className={c.iconWrap}>{statIcon("oathRecoveryBoost")}</div>
-                                <div className={c.value}>{statsToShow.oathRecoveryBoost.toFixed(2)}%</div>
-                            </div>
-                            <div className={`${c.cell} ${highlightedStat === "expeditedEnergyBoost" ? styles.highlight : ""}`}>
-                                <div className={c.iconWrap}>{statIcon("expeditedEnergyBoost")}</div>
-                                <div className={c.value}>{statsToShow.expeditedEnergyBoost.toFixed(2)}%</div>
-                            </div>
-                        </>
-                    )}
-                </div>
-
+          <div className={c.container}>
+            {/* Ряд 1: HP, ATK, DEF */}
+            <div className={c.row}>
+              <div
+                className={`${c.cell} ${highlightedStat === "hp" ? styles.highlight : ""}`}
+              >
+                <div className={c.iconWrap}>{statIcon("hp")}</div>
+                <div className={c.value}>{statsToShow.hp}</div>
+              </div>
+              <div
+                className={`${c.cell} ${highlightedStat === "atk" ? styles.highlight : ""}`}
+              >
+                <div className={c.iconWrap}>{statIcon("atk")}</div>
+                <div className={c.value}>{statsToShow.atk}</div>
+              </div>
+              <div
+                className={`${c.cell} ${highlightedStat === "def" ? styles.highlight : ""}`}
+              >
+                <div className={c.iconWrap}>{statIcon("def")}</div>
+                <div className={c.value}>{statsToShow.def}</div>
+              </div>
             </div>
+
+            {/* Ряд 2: CR, CD, DMG Boost */}
+            <div className={c.row}>
+              {(variant === "mini" || statsToShow.critRate > 0) && (
+                <div
+                  className={`${c.cell} ${highlightedStat === "critRate" ? styles.highlight : ""}`}
+                >
+                  <div className={c.iconWrap}>{statIcon("critRate")}</div>
+                  <div className={c.value}>
+                    {statsToShow.critRate.toFixed(2)}%
+                  </div>
+                </div>
+              )}
+              {(variant === "mini" || statsToShow.critDmg > 0) && (
+                <div
+                  className={`${c.cell} ${highlightedStat === "critDmg" ? styles.highlight : ""}`}
+                >
+                  <div className={c.iconWrap}>{statIcon("critDmg")}</div>
+                  <div className={c.value}>
+                    {statsToShow.critDmg.toFixed(2)}%
+                  </div>
+                </div>
+              )}
+              <div
+                className={`${c.cell} ${highlightedStat === "dmgBoost" ? styles.highlight : ""}`}
+              >
+                <div className={c.iconWrap}>{statIcon("dmgBoost")}</div>
+                <div className={c.value}>
+                  {isFinal
+                    ? `${statsToShow.dmgBoost.toFixed(2)}%`
+                    : `${baseStats.dmgBoost.toFixed(2)}%${dmgBoostGrowth > 0.01 ? ` + ${dmgBoostGrowth.toFixed(2)}%` : ""}`}
+                </div>
+              </div>
+
+              {/* Ряд 3: Oath Strength, Oath Recovery Boost, Expedited Energy Boost (ТОЛЬКО В MINI) */}
+              {variant === "mini" && (
+                <>
+                  <div
+                    className={`${c.cell} ${highlightedStat === "expeditedEnergyBoost" ? styles.highlight : ""}`}
+                  >
+                    <div className={c.iconWrap}>
+                      {statIcon("expeditedEnergyBoost")}
+                    </div>
+                    <div className={c.value}>
+                      {statsToShow.expeditedEnergyBoost.toFixed(2)}%
+                    </div>
+                  </div>
+                  <div
+                    className={`${c.cell} ${highlightedStat === "oathStrength" ? styles.highlight : ""}`}
+                  >
+                    <div className={c.iconWrap}>{statIcon("oathStrength")}</div>
+                    <div className={c.value}>
+                      {statsToShow.oathStrength.toFixed(2)}%
+                    </div>
+                  </div>
+                  <div
+                    className={`${c.cell} ${highlightedStat === "oathRecoveryBoost" ? styles.highlight : ""}`}
+                  >
+                    <div className={c.iconWrap}>
+                      {statIcon("oathRecoveryBoost")}
+                    </div>
+                    <div className={c.value}>
+                      {statsToShow.oathRecoveryBoost.toFixed(2)}%
+                    </div>
+                  </div>
+                </>
+              )}
+            </div>
+          </div>
         );
     };
 
