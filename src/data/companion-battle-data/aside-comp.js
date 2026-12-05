@@ -3,6 +3,11 @@ export const asideComp = [
     char: "Xavier",
     companions: [
       {
+        name: "King of Elvenlume",
+        link: "koe",
+        image: "../assets/companions/xavier-koe.png",
+      },
+      {
         name: "King of Darknight",
         link: "kod",
         image: "../assets/companions/xavier-kod.png",
