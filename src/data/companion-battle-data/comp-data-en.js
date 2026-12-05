@@ -15,29 +15,29 @@ export const compDataEn = [
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2107_02.png",
     supportSkillText: `
 Xavier comes to your side, granting you [Stellar Power] for 10s.
-While [Stellar Power] is active,you become unstoppable, and DMG taken is reduced by 40%. The final hit of your Basic Attack additionally triggers [Bloom] and condenses 1 [Amber Droplet]. [Bloom] deals 270+144% ATK+571% DEF AoE DMG, generating 2 [Glimmering Stars] on hit. The above effects can each trigger at most once per skill cast.
-[Empowered] Hymns: While granting you [Stellar Power], Xavier also summons Elven Will to assist in attacking, dealing 152+80% ATK+316% DEF DMG.
+While [Stellar Power] is active,you become unstoppable, and DMG taken is reduced by 40%. The final hit of your Basic Attack additionally triggers [Bloom] and condenses 1 [Amber Droplet]. [Bloom] deals 270 + 144% ATK + 571% DEF AoE DMG, generating 2 [Glimmering Stars] on hit. The above effects can each trigger at most once per skill cast.
+[Empowered] Hymns: While granting you [Stellar Power], Xavier also summons Elven Will to assist in attacking, dealing 152 + 80% ATK + 316% DEF DMG.
         `,
     resonanceSkill: "Elvenlume's Return",
     resonanceSkillCooldown: "15 sec.",
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2107_03.png",
     resonanceSkillText: `
-[Astrashade] passes between your hands and Xavier's, drawing in radiant light and enemies alike. When the streaming light blooms, [Astrashade] descends, drawing in nearby enemies and dealing DMG equal to 1308+698% ATK+2766% DEF,plus 1 [Protocore DMG].
+[Astrashade] passes between your hands and Xavier's, drawing in radiant light and enemies alike. When the streaming light blooms, [Astrashade] descends, drawing in nearby enemies and dealing DMG equal to 1308 + 698% ATK + 2766% DEF, plus 1 [Protocore DMG].
         `,
     ardentOath: "Embrace of Stars",
     ardentOathCost: "100% Oath Energy",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2107_04.png",
     ardentOathText: `
 You resonate with Xavier, awakening countless motes of stardust and forging them into an endless river.
-Glimmering radiance carries everything back into the embrace of the stars, dealing massive DMG equal to 1800+960% ATK+3820% DEF. 
+Glimmering radiance carries everything back into the embrace of the stars, dealing massive DMG equal to 1800 + 960% ATK + 3820% DEF. 
 You start with 15% Oath Energy.
         `,
     passiveSkill: "Luminous Focus",
     passiveSkillImg: "../assets/battle-icons/a2_skill_st_2107_01.png",
     passiveSkillText: `
 When the second or final hit of your Basic Attack or a Charged Attack hits an enemy, you condense 2 [Glimmering Stars], with this effect triggering at most once per skill cast. [Glimmering Stars] will come to you, each granting you 5 points of [Erelor's Blessing].
-[Erelor's Blessing] has a cap of 90 points. When the Blessing is fully charged, your Active Skill is replaced with the Active Skill [Darkling Dominion]. Casting [Darkling Dominion] consumes all [Erelor's Blessing], lifting you into the air under the elven guidance as [Astrashade] slashes at the enemy, dealing DMG equal to 795+424% ATK+1681% DEF, applying 1 stack of [Suppression] to enemies hit and dealing additional [Suppression] Weakness DMG equal to 150+80% ATK+317% DEF. Xavier casts the Active Skill [Endless Radiance] with you, gathering elven forces to cleanse the enemy, dealing 725+389% ATK+1535% DEF DMG.
+[Erelor's Blessing] has a cap of 90 points. When the Blessing is fully charged, your Active Skill is replaced with the Active Skill [Darkling Dominion]. Casting [Darkling Dominion] consumes all [Erelor's Blessing], lifting you into the air under the elven guidance as [Astrashade] slashes at the enemy, dealing DMG equal to 795 + 424% ATK + 1681% DEF, applying 1 stack of [Suppression] to enemies hit and dealing additional [Suppression Weakness DMG] equal to 150 + 80% ATK + 317% DEF. Xavier casts the Active Skill [Endless Radiance] with you, gathering elven forces to cleanse the enemy, dealing 725 + 389% ATK + 1535% DEF DMG.
 While casting [Darkling Dominion] and [Endless Radiance] you and Xavier each gain invincibility.
 While fighting alongside Xavier,you can condense your shared [Amber Droplets], up to 4. Attacking with [Darkling Dominion] condenses 2 [Amber Droplets]. This effect can only trigger once per skill cast.
 Once all [Amber Droplets] are condensed, you can cast [King's Aegis]. At that moment, Soul Amber shines in harmony, breath and power resonating as one. You act in the King's stead, wielding his power as your own. Under the King's protection, you fight with his resolve.
@@ -58,7 +58,7 @@ Charged Attack conjures a glyph infused with radiant light dealing DMG equal to 
     activeSkillSyncCooldown_I: "5 sec.",
     activeSkillSyncImg_I: "../assets/battle-icons/a2_skill_st_2107_09.png",
     activeSkillSyncText_I: `
-Xavier wields the King's Scepter, letting leaf and light break through all chaos, dealing Single-target DMG equal to 316+168% ATK+672% DEF.
+Xavier wields the King's Scepter, letting leaf and light break through all chaos, dealing Single-target DMG equal to 316 + 168% ATK + 672% DEF.
 Empowered Skybound Verdance: Leaf and light grow in tandem, flourishing ever more, bursting forth through the void, increasing DMG dealt by an additional 100%. He becomes unstoppable for 3s. Casting this will consume [Starry Prayer] and clear all [Stellashade Leaves].
 [Skybound Verdance] and [Radiant Chorus] share a cooldown. Casting the Empowered Active Skill will reduce the cooldown.
         `,
@@ -67,7 +67,7 @@ Empowered Skybound Verdance: Leaf and light grow in tandem, flourishing ever mor
     activeSkillSyncCost_II: "none",
     activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_st_2107_11.png",
     activeSkillSyncText_II: `
-The Shadow of Life heeds the King's command, awakening vitality in all things, dealing AoE DMG equal to 242+129% ATK+511% DEF.
+The Shadow of Life heeds the King's command, awakening vitality in all things, dealing AoE DMG equal to 242 + 129% ATK + 511% DEF.
 Empowered Radiant Chorus: The Shadow of Life expands its attack range and draws in nearby enemies, increasing DMG dealt by an additional 100%. He becomes unstoppable for 3s. Casting this will consume [Starry Prayer] and clear all [Stellashade Leaves].
 [Radiant Chorus] and [Skybound Verdance] share a cooldown. Casting the Empowered Active Skill will reduce the cooldown.
         `,
@@ -75,7 +75,7 @@ Empowered Radiant Chorus: The Shadow of Life expands its attack range and draws 
     activeSkillSyncCooldown_III: "none",
     activeSkillSyncImg_III: "../assets/battle-icons/a2_skill_st_2107_13.png",
     activeSkillSyncText_III: `
-Soul Amber heeds the will of the two rulers and is fortunate to witness their arrival. You and Xavier join forces to forge the Supreme Glyph. While the glyph is active, it attacks enemies within range 5 times, each dealing DMG equal to 32+17% ATK+67% DEF. When the glyph ends, the radiance of both rulers blooms, dealing DMG equal to 630+336% ATK+1332% DEF.
+Soul Amber heeds the will of the two rulers and is fortunate to witness their arrival. You and Xavier join forces to forge the Supreme Glyph. While the glyph is active, it attacks enemies within range 5 times, each dealing DMG equal to 32 + 17% ATK + 67% DEF. When the glyph ends, the radiance of both rulers blooms, dealing DMG equal to 630 + 336% ATK + 1332% DEF.
 During [Royal Proxy], some of Xavier's attacks condense [Glimmering Stars] on hit, up to a maximum of 36.
 The Supreme Glyph draws on [Glimmering Stars] on the field. Each [Glimmering Star] increases the glyph's final DMG by 2%. In addition, for every 12 [Glimmering Stars] used, the glyph attacks 5 additional times while active. When the [Glimmering Stars] used by the Supreme Glyph reach the maximum count, [Radiant Union] gains increased attack range and deals DMG that ignores 36% of the enemy's DEF.
 Casting this skill pauses the stage timer and enemies Weakness duration, each for a set period of time. You and Xavier are invincible for the duration of the skill.
@@ -89,24 +89,24 @@ The cap for [Stellashade Leaves] is 4. Xavier's Basic Attack or Charged Attack c
 When 4 [Stellashade Leaves] have been condensed,Xavier will bask in [Starry Prayer] for 3s.
 During [Starry Prayer], the Active Skills [Skybound Verdance] and [Radiant Chorus] are empowered, boosting their attack effects and DMG. When [Starry Prayer] ends, all [Stellashade Leaves] are cleared.
 [Elven Breath] has a cap of 3. When [Stellashade Leaves] reach their cap, 1 [Elven Breath] will be nurtured.
-When Xavier casts an Empowered Active Skill, each [Elven Breath] summons one Elven Will to assist in attacking, with each EIven Will dealing 75+40% ATK+159% DEF DMG.
+When Xavier casts an Empowered Active Skill, each [Elven Breath] summons one Elven Will to assist in attacking, with each EIven Will dealing 75 + 40% ATK + 159% DEF DMG.
         `,
     basicAttack: "Starhold",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_01_st_2107.png",
     basicAttackText: `
 Wield [Astrashade] to perform a combo up to 4 hits.
-First Strike: 105+56% ATK+223% DEF 
-Second Strike: 142+76% ATK+301% DEF 
-Third Strike: 111+60% ATK+234% DEF 
-Fourth Strike: 216+115% ATK+457% DEF
-Swing [Astrashade] with a Charged Attack, dealing DMG equal to 292+156% ATK+617% DEF to enemies in its path.
+First Strike: 105 + 56% ATK + 223% DEF 
+Second Strike: 142 + 76% ATK + 301% DEF 
+Third Strike: 111 + 60% ATK + 234% DEF 
+Fourth Strike: 216 + 115% ATK + 457% DEF
+Swing [Astrashade] with a Charged Attack, dealing DMG equal to 292 + 156% ATK + 617% DEF to enemies in its path.
         `,
     activeSkill: "Severed Grace",
     activeSkillCooldown: "10 sec.",
     activeSkillCost: "1 energy charge",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_02_st_2107.png",
     activeSkillText: `
-Soul Amber condenses, radiant light swirling, dealing AoE DMG equal to 367+196% ATK+776% DEF, applying 1 stack of [Suppression] to enemies hit and dealing additional [Suppression] Weakness DMG equal to 150+80% ATK+317% DEF.
+Soul Amber condenses, radiant light swirling, dealing AoE DMG equal to 367 + 196% ATK + 776% DEF, applying 1 stack of [Suppression] to enemies hit and dealing additional [Suppression] Weakness DMG equal to 150 + 80% ATK + 317% DEF.
 This skill condenses 4 [Glimmering Stars] on hit. This effect can only trigger once per skill cast.
 While you have [Fluorescence], you can directly follow this skill with the third hit of your Basic Attack for a short time after casting.
         `,

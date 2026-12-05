@@ -32,6 +32,145 @@ export const compDataShowcaseDefault4star = {
 
 export const compDataShowcaseSpecific = [
   {
+    companionName: "Xavier: King of Elvenlume",
+    cardIds: [444, 445],
+    supportSkillFormula: "270 + 144% ATK + 571% DEF",
+    supportSkillStats: {
+      base: 270,
+      atk: 144,
+      hp: 0,
+      def: 571,
+    },
+    empoweredSupportSkillFormula: "152 + 80% ATK + 316% DEF",
+    empoweredSupportSkillStats: {
+      base: 152,
+      atk: 80,
+      hp: 0,
+      def: 316,
+    },
+    resonanceSkillFormula: "1308 + 698% ATK + 2766% DEF",
+    resonanceSkillStats: {
+      base: 1308,
+      atk: 698,
+      hp: 0,
+      def: 2766,
+    },
+    ardentOathFormula: "1800 + 960% ATK + 3820% DEF",
+    ardentOathStats: {
+      base: 1800,
+      atk: 960,
+      hp: 0,
+      def: 3820,
+    },
+    passiveSkillFormula1: `795 + 424% ATK + 1681% DEF`,
+    passiveSkillStats1: {
+      base: 795,
+      atk: 424,
+      hp: 0,
+      def: 1681,
+    },
+    passiveSkillFormula2: `725 + 389% ATK + 1535% DEF`,
+    passiveSkillStats2: {
+      base: 725,
+      atk: 389,
+      hp: 0,
+      def: 1535,
+    },
+    syncSkill: true,
+    basicSyncFirstStrike: "143 + 76% ATK + 303% DEF",
+    basicSyncFirstStrikeStats: {
+      base: 143,
+      atk: 76,
+      hp: 0,
+      def: 303,
+    },
+    basicSyncSecondStrike: "143 + 76% ATK + 303% DEF",
+    basicSyncSecondStrikeStats: {
+      base: 143,
+      atk: 76,
+      hp: 0,
+      def: 303,
+    },
+    basicSyncThirdStrike: "213 + 114% ATK + 451% DEF",
+    basicSyncThirdStrikeStats: {
+      base: 213,
+      atk: 114,
+      hp: 0,
+      def: 451,
+    },
+    basicSyncFourthStrike: "399 + 213% ATK + 844% DEF",
+    basicSyncFourthStrikeStats: {
+      base: 399,
+      atk: 213,
+      hp: 0,
+      def: 844,
+    },
+    basicSyncChargedAttack: "417 + 222% ATK + 882% DEF",
+    basicSyncChargedAttackStats: {
+      base: 417,
+      atk: 222,
+      hp: 0,
+      def: 882,
+    },
+    activeSkill_IFormula: "316 + 168% ATK + 672% DEF",
+    activeSkill_IStats: {
+      base: 316,
+      atk: 168,
+      hp: 0,
+      def: 672,
+    },
+    activeSkill_IIFormula: "242 + 129% ATK + 511% DEF",
+    activeSkill_IIStats: {
+      base: 242,
+      atk: 129,
+      hp: 0,
+      def: 511,
+    },
+    activeSkill_IIIFormula: "32 + 17% ATK + 67% DEF",
+    activeSkill_IIIStats: {
+      base: 32,
+      atk: 17,
+      hp: 0,
+      def: 67,
+    },
+    activeSkill_IIIFormula2: "630 + 336% ATK + 1332% DEF",
+    activeSkill_IIIStats2: {
+      base: 630,
+      atk: 336,
+      hp: 0,
+      def: 1332,
+    },
+    passiveSkillSyncFormula: `75 + 40% ATK + 159% DEF`,
+    passiveSkillSyncStats: {
+      base: 75,
+      atk: 40,
+      hp: 0,
+      def: 159,
+    },
+    suppressionWeaknessDMG: `150 + 80% ATK + 317% DEF`,
+    suppressionWeaknessDMGStats: {
+      base: 150,
+      atk: 80,
+      hp: 0,
+      def: 317,
+    },
+    eidolon0: `The team deals 8% more DMG and takes 8% less DMG.
+When the King of Elvenlume casts [Endless Radiance], it additionally draws in nearby enemies. When the King of Elvenlume casts an [Empowered] Active Skill, he gains 20% DMG Reduction for 5s.`,
+    eidolon1: `Increases Ardent Oath charge by 20%
+Casting an Active Skill grants you [Fluorescence] for 4s. While [Fluorescence] is active, DMG dealt by [Bloom] increases by 100%, and [Bloom] applies 1 stack of [Suppression] to enemies hit and deals additional [Suppression] Weakness DMG equal to 150+80% ATK+317% DEF.
+During [Royal Proxy], the King of Elvenlume's [Elven Breath] cap increases by 1, and when [Stellashade Leaves] reach their cap, an additional [Elven Breath] will be gained.
+When the [Glimmering stars] used by [Radiant Union] reach the maximum count, the skill additionally draws in nearby enemies.
+`,
+    eidolon2: `Energy Charge limit israisedby 1.
+While [Stellar Power] is active, your DMG is increased by 8%.
+During [Royal Proxy], the King of Elvenlume's DMG is increased by 8%.`,
+    eidolon3: `The team deals 8% more DMG.
+While fighting alongside the King of Elvenlume, enemies' Weakness duration is extended by 1.5s.
+When the King of Elvenlume casts an Empowered Active Skill, it refreshes the cooldown of the corresponding skill, and he gains 4 additional [Stellashade Leaves].Empowered Active Skills cast this way will not trigger this effect again.
+When casting [Radiant Union] the King of Elvenlume will additionally condense elven power to form a glyph, dealing DMG equal to 900+480% ATK+1903% DEF. Each [Glimmering Star] increases this DMG by 2%.
+`,
+  },
+  {
     companionName: "Xavier: King of Darknight",
     cardIds: [199, 200],
     supportSkillFormula: "364 + 194% ATK + 17% of Max HP",
@@ -636,6 +775,13 @@ This effect can trigger only once per use of Piercing Rain.`,
     activeSkill_IIIStats2: {
       base: 505,
       atk: 675,
+      hp: 0,
+      def: 0,
+    },
+    suppressionWeaknessDMG: `150 + 200% ATK`,
+    suppressionWeaknessDMGStats: {
+      base: 150,
+      atk: 200,
       hp: 0,
       def: 0,
     },
@@ -1263,6 +1409,58 @@ When consuming Zerom, additionally restore 0.5 [Firepower].        `,
 ];
 
 export const weaponDataShowcaseSpecific = [
+  {
+    weaponName: "Astrashade",
+    basicFirstStrike: "105 + 56% ATK + 223% DEF",
+    basicFirstStrikeStats: {
+      base: 105,
+      atk: 56,
+      hp: 0,
+      def: 223,
+    },
+    basicSecondStrike: "142 + 76% ATK + 301% DEF",
+    basicSecondStrikeStats: {
+      base: 142,
+      atk: 76,
+      hp: 0,
+      def: 301,
+    },
+    basicThirdStrike: "111 + 60% ATK + 234% DEF",
+    basicThirdStrikeStats: {
+      base: 111,
+      atk: 60,
+      hp: 0,
+      def: 234,
+    },
+    basicFourthStrike: "216 + 115% ATK + 457% DEF",
+    basicFourthStrikeStats: {
+      base: 216,
+      atk: 115,
+      hp: 0,
+      def: 457,
+    },
+    basicChargedAttack: "292 + 156% ATK + 617% DEF",
+    basicChargedAttackStats: {
+      base: 292,
+      atk: 156,
+      hp: 0,
+      def: 617,
+    },
+    activeSkillFormula: "367 + 196% ATK + 776% DEF",
+    activeSkillStats: {
+      base: 367,
+      atk: 196,
+      hp: 0,
+      def: 776,
+    },
+    activeSkillSecondFormula: "150 + 80% ATK + 317% DEF",
+    activeSkillSecondStats: {
+      base: 150,
+      atk: 80,
+      hp: 0,
+      def: 317,
+    },
+  },
   {
     weaponName: "Final Resound",
     basicFirstStrike: "98 + 52% ATK + 4.7% of Max HP",
