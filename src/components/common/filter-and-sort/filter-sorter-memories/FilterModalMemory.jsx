@@ -104,14 +104,44 @@ const FilterModalMemory = forwardRef(
             {label: "HP", value: "hp"},
         ];
 
+      const getStellactrumColor = (color) => {
+        const colors = {
+          emerald: "#50c878",
+          amber: "#ffbf00",
+          violet: "#8b00ff",
+          pearl: "#e379ff",
+          sapphire: "#5193fd",
+          ruby: "#8e1111",
+        };
+        return colors[color] || "#ffffff";
+      };
+
         const optionsStella = [
-            {value: "emerald", label: "emerald", color: "#27650d"},
-            {value: "sapphire", label: "sapphire", color: "#00b1ff"},
-            {value: "violet", label: "violet", color: "#8141ff"},
-            {value: "amber", label: "amber", color: "#ff8711"},
-            {value: "ruby", label: "ruby", color: "#ff1111"},
-            {value: "pearl", label: "pearl", color: "#ff11f3"},
-        ];
+          { value: "emerald", label: "emerald" },
+          { value: "sapphire", label: "sapphire" },
+          { value: "violet", label: "violet" },
+          { value: "amber", label: "amber" },
+          { value: "ruby", label: "ruby" },
+          { value: "pearl", label: "pearl" },
+        ].map(({ value, label }) => ({
+          value,
+          label: (
+            <span style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+              <span
+                style={{
+                  display: "inline-block",
+                  width: "16px",
+                  height: "16px",
+                  borderRadius: "50%",
+                  backgroundColor: getStellactrumColor(value),
+                  border: "1px solid #d9d9d9",
+                  flexShrink: 0,
+                }}
+              />
+              {label.charAt(0).toUpperCase() + label.slice(1)}
+            </span>
+          ),
+        }));
 
         const optionsObtain = [
           { value: "xspace-echo", label: "Xspace Echo" },
@@ -143,27 +173,30 @@ const FilterModalMemory = forwardRef(
             {label: t('FilterModalMemory.standard'), value: "standard-memories"},
         ];
 
-        const tagRender = (props) => {
-            const {label, value, closable, onClose} = props;
-            const option = optionsStella.find((opt) => opt.value === value);
-            const tagColor = option?.color || "default";
+      const tagRender = (props) => {
+        const { label, closable, onClose } = props;
 
-            const onPreventMouseDown = (event) => {
-                event.preventDefault();
-                event.stopPropagation();
-            };
-            return (
-                <Tag
-                    color={tagColor}
-                    onMouseDown={onPreventMouseDown}
-                    closable={closable}
-                    onClose={onClose}
-                    style={{marginInlineEnd: 4}}
-                >
-                    {label}
-                </Tag>
-            );
+        const onPreventMouseDown = (event) => {
+          event.preventDefault();
+          event.stopPropagation();
         };
+
+        return (
+          <Tag
+            onMouseDown={onPreventMouseDown}
+            closable={closable}
+            onClose={onClose}
+            style={{
+              marginInlineEnd: 4,
+              display: "inline-flex",
+              alignItems: "center",
+              gap: 6,
+            }}
+          >
+            {label}
+          </Tag>
+        );
+      };
 
         // Обработчики изменений
         const handleRarityChange = (checkedValues) => {
@@ -280,7 +313,6 @@ const FilterModalMemory = forwardRef(
                 <div style={{marginBottom: 15}}>
                     <span>{t('FilterModalMemory.obtain')} </span>
                     <Select
-                        tagRender={tagRender}
                         mode="multiple"
                         value={obtain}
                         onChange={setObtain}
