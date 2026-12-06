@@ -228,8 +228,10 @@ export const en = {
       mainButton: "Go to Main Page",
     },
     DataManager: {
-      alertSuccess: "✅ Successfully exported {{totalItems}} items!",
-      alertFailed: "❌ Failed to export data.",
+      alertSuccess: "✅ Exported {{totalItems}} items",
+      alertSuccessWithAccount:
+        '✅ Exported {{totalItems}} items from account "{{accountName}}"',
+      alertFailed: "❌ Failed to export data",
       alertWarning:
         "⚠️ This will overwrite ALL existing data with data from the file.\n\n",
       alertInfo: "📦 Found {{count}} items to import:\n",

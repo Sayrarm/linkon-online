@@ -75,39 +75,44 @@ export const validateImportFile = (content) => {
  * @returns {number} количество успешно записанных ключей
  */
 export const applyDataToStorage = (data) => {
-    let importedCount = 0;
-    for (const [key, value] of Object.entries(data)) {
-        try {
-            if (typeof value === "object" && value !== null) {
-                localStorage.setItem(key, JSON.stringify(value));
-            } else {
-                localStorage.setItem(key, String(value));
-            }
-            importedCount++;
-        } catch (err) {
-            console.warn(`Failed to write key "${key}":`, err);
-        }
+  let importedCount = 0;
+  for (const [key, value] of Object.entries(data)) {
+    try {
+      if (typeof value === "object" && value !== null) {
+        localStorage.setItem(key, JSON.stringify(value));
+      } else {
+        localStorage.setItem(key, String(value));
+      }
+      importedCount++;
+    } catch (err) {
+      console.warn(`Failed to write key "${key}":`, err);
     }
-    return importedCount;
+  }
+  return importedCount;
 };
 
 /**
  * Скачивает объект как JSON-файл.
  */
 export const downloadJson = (payload, filenamePrefix = "lads-data") => {
-    const json = JSON.stringify(payload, null, 2);
-    const blob = new Blob([json], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
+  const safePrefix =
+    (filenamePrefix || "lads-data")
+      .replace(/[\\/:*?"<>|]+/g, "-") // запрещённые символы
+      .replace(/\s+/g, " ")
+      .trim()
+      .slice(0, 80) || "lads-data";
 
-    const link = document.createElement("a");
-    link.download = `${filenamePrefix}-${new Date()
-        .toISOString()
-        .slice(0, 10)}.json`;
-    link.href = url;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-    URL.revokeObjectURL(url);
+  const json = JSON.stringify(payload, null, 2);
+  const blob = new Blob([json], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+
+  const link = document.createElement("a");
+  link.download = `${safePrefix}-${new Date().toISOString().slice(0, 10)}.json`;
+  link.href = url;
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+  URL.revokeObjectURL(url);
 };
 
 /**

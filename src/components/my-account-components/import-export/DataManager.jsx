@@ -10,7 +10,8 @@ import {
   getAppKeys,
   formatKeysPreview,
   reloadWithDelay,
-} from "@localstorage"
+} from "@localstorage";
+import { useActiveAccount } from "@hooks";
 import { useTranslation } from "react-i18next";
 
 function DataManager() {
@@ -19,6 +20,7 @@ function DataManager() {
   const [isClearing, setIsClearing] = useState(false);
   const fileInputRef = useRef();
   const { t } = useTranslation();
+  const activeAccount = useActiveAccount();
 
   // ---------- EXPORT ----------
   const exportData = () => {
@@ -28,11 +30,26 @@ function DataManager() {
       const { data, totalItems } = collectAppData();
       const payload = buildExportPayload(data, totalItems);
 
-      downloadJson(payload);
-      alert(t('DataManager.alertSuccess', {totalItems}));
+      // Имя активного аккаунта (или дефолтный префикс, если аккаунт не выбран)
+      const accountName = activeAccount?.name;
+      const prefix = accountName || "lads-data";
+
+      downloadJson(payload, prefix);
+
+      // Сообщение об успехе: с именем аккаунта или без
+      if (accountName) {
+        alert(
+          t("DataManager.alertSuccessWithAccount", {
+            totalItems,
+            accountName,
+          }),
+        );
+      } else {
+        alert(t("DataManager.alertSuccess", { totalItems }));
+      }
     } catch (error) {
       console.error("Export error:", error);
-      alert(t('DataManager.alertFailed'));
+      alert(t("DataManager.alertFailed"));
     } finally {
       setIsExporting(false);
     }

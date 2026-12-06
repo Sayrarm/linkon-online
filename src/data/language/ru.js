@@ -228,8 +228,10 @@ export const ru = {
       mainButton: "Перейти на Главную страницу",
     },
     DataManager: {
-      alertSuccess: "✅ Успешно экспортировано {{totalItems}} элементов!",
-      alertFailed: "❌ Не удалось экспортировать данные.",
+      alertSuccess: "✅ Экспортировано {{totalItems}} элементов",
+      alertSuccessWithAccount:
+        '✅ Экспортировано {{totalItems}} элементов с аккаунта "{{accountName}}"',
+      alertFailed: "❌ Не удалось экспортировать данные",
       alertWarning:
         "⚠️ ВНИМАНИЕ: Это приведет к перезаписи ВСЕХ существующих данных данными из файла.\n\n",
       alertInfo: "📦 Найдено {{count}} элементов для импорта:\n",
