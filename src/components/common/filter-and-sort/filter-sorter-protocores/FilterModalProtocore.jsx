@@ -81,14 +81,44 @@ const FilterModalProtocore = forwardRef(
 
     const protocoreTypeKeys = Object.keys(protocoreTypes);
 
+    const getStellactrumColor = (color) => {
+      const colors = {
+        emerald: "#50c878",
+        amber: "#ffbf00",
+        violet: "#8b00ff",
+        pearl: "#e379ff",
+        sapphire: "#5193fd",
+        ruby: "#8e1111",
+      };
+      return colors[color] || "#ffffff";
+    };
+
     const stellactrumColors = [
-      { value: "emerald", label: "Emerald", color: "#27650d" },
-      { value: "sapphire", label: "Sapphire", color: "#00b1ff" },
-      { value: "violet", label: "Violet", color: "#8141ff" },
-      { value: "amber", label: "Amber", color: "#ff8711" },
-      { value: "ruby", label: "Ruby", color: "#ff1111" },
-      { value: "pearl", label: "Pearl", color: "#ff11f3" },
-    ];
+      { value: "emerald", label: "Emerald" },
+      { value: "sapphire", label: "Sapphire" },
+      { value: "violet", label: "Violet" },
+      { value: "amber", label: "Amber" },
+      { value: "ruby", label: "Ruby" },
+      { value: "pearl", label: "Pearl" },
+    ].map(({ value, label }) => ({
+      value,
+      label: (
+        <span style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+          <span
+            style={{
+              display: "inline-block",
+              width: "16px",
+              height: "16px",
+              borderRadius: "50%",
+              backgroundColor: getStellactrumColor(value),
+              border: "1px solid #d9d9d9",
+              flexShrink: 0,
+            }}
+          />
+          {label}
+        </span>
+      ),
+    }));
 
     const levelOptions = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15];
     const mainStatOptions = [
@@ -123,21 +153,24 @@ const FilterModalProtocore = forwardRef(
     ];
 
     const tagRender = (props) => {
-      const { label, value, closable, onClose } = props;
-      const option = stellactrumColors.find((opt) => opt.value === value);
-      const tagColor = option?.color || "default";
+      const { label, closable, onClose } = props;
 
       const onPreventMouseDown = (event) => {
         event.preventDefault();
         event.stopPropagation();
       };
+
       return (
         <Tag
-          color={tagColor}
           onMouseDown={onPreventMouseDown}
           closable={closable}
           onClose={onClose}
-          style={{ marginInlineEnd: 4 }}
+          style={{
+            marginInlineEnd: 4,
+            display: "inline-flex",
+            alignItems: "center",
+            gap: 6,
+          }}
         >
           {label}
         </Tag>
