@@ -3400,7 +3400,7 @@ export const eventsData = [
     active: true,
     text: "Participate in the event,experience exclusive stories, and claim rewards for FREE! 4-Star Solar Slot Memory Pair [Xavier: Starwoven Night], 3-Star Memory [Xavier:Star Touch], Deepspace WishLimited*10, Diamond*500, Photo Pose*3, event-exclusive Title, etc.",
     type: "myth-event",
-    link: "",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Starry_Aegis",
   },
   {
     id: 222,
@@ -3412,6 +3412,6 @@ export const eventsData = [
     rerun: false,
     active: true,
     type: "companion-rehearsal",
-    link: "",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Xavier:_King_of_Elvenlume_Rehearsal",
   },
 ];
