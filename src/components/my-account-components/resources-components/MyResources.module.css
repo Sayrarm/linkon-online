@@ -235,6 +235,51 @@
   transform: translateY(-5px);
 }
 
+/**********************стили для кнопки очистки в инпуте******************/
+
+.inputWrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* чтобы крестик не перекрывал цифры / спиннер */
+.inputWrapper .itemInput {
+  padding-right: 28px;
+}
+
+/* скрыть нативные спиннеры (опционально, если мешают) */
+.inputWrapper .itemInput::-webkit-outer-spin-button,
+.inputWrapper .itemInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.inputWrapper .itemInput {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.clearInputButton {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  color: #888;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.clearInputButton:hover {
+  color: var(--red-button);
+  background: rgba(229, 57, 53, 0.08);
+}
+
+/******************************************************/
+
 @media screen and (max-width: 1020px) {
   .colorButtons {
     display: flex;
