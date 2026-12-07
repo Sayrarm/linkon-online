@@ -123,7 +123,7 @@ When the King of Elvenlume casts [Endless Radiance], it additionally draws in ne
 Increases Ardent Oath charge by 20%
 Casting an Active Skill grants you [Fluorescence] for 4s. While [Fluorescence] is active, DMG dealt by [Bloom] increases by 100%, and [Bloom] applies 1 stack of [Suppression] to enemies hit and deals additional [Suppression Weakness DMG] equal to 150+80% ATK+317% DEF.
 During [Royal Proxy], the King of Elvenlume's [Elven Breath] cap increases by 1, and when [Stellashade Leaves] reach their cap, an additional [Elven Breath] will be gained.
-When the [Glimmering stars] used by [Radiant Union] reach the maximum count, the skill additionally draws in nearby enemies.
+When the [Glimmering Stars] used by [Radiant Union] reach the maximum count, the skill additionally draws in nearby enemies.
         `,
     eidolon2: `
 Energy Charge limit israisedby 1.

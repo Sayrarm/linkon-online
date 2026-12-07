@@ -762,6 +762,21 @@ Targets immune to [Protocore DMG] cannot be inflicted with [Suppression].
     description: `During [Royal Proxy], [Glimmering Stars] will enhance the effect of [Radiant Union].
 `,
   },
+  "Glimmering Star": {
+    title: "Glimmering Stars",
+    description: `During [Royal Proxy], [Glimmering Stars] will enhance the effect of [Radiant Union].
+`,
+  },
+  "Erelor's Blessing": {
+    title: "Erelor's Blessing",
+    description: `The strip that fills up when you condense [Glimmering Stars].
+`,
+  },
+  "Darkling Dominion": {
+    title: "Darkling Dominion",
+    description: `Your Active Skill. It replaces the previous Active Skill.
+`,
+  },
   "Radiant Union": {
     title: "Radiant Union",
     description: `Xavier's Active Skill III while [Royal Proxy] is active.
@@ -772,9 +787,19 @@ Targets immune to [Protocore DMG] cannot be inflicted with [Suppression].
     description: `An effect Xavier grants you when he uses his Support Skill.
 `,
   },
+  "Amber Droplet": {
+    title: "Amber Droplets",
+    description: `Soul Amber droplets nurtured by you and Xavier, which can be condensed during battle.
+`,
+  },
   "Amber Droplets": {
     title: "Amber Droplets",
     description: `Soul Amber droplets nurtured by you and Xavier, which can be condensed during battle.
+`,
+  },
+  "King's Aegis": {
+    title: "King's Aegis",
+    description: `A new button that appears after condensing [Amber Droplets].
 `,
   },
   "Starry Prayer": {

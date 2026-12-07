@@ -724,15 +724,17 @@ export const glossaryRu = {
     title: "Suppression",
     description: `Отмечает протоядерный щит (Protocore Shield) противника. Когда щит разрушается, противник переходит в состояние [Suppression Weakness]. В этом состоянии получаемый урон с некоторой вероятностью становится уроном [Suppression Weakness DMG].
 На цели, неуязвимые к [Protocore DMG], нельзя наложить [Suppression].
-  `},
+  `,
+  },
   "Suppression Weakness DMG": {
     title: "Suppression Weakness DMG",
-    description: "Урон, наносимый врагу в состоянии [Suppression Weakness] (подавленная слабость (как обычная слабость, только круче))",
+    description:
+      "Урон, наносимый врагу в состоянии [Suppression Weakness] (подавленная слабость (как обычная слабость, только круче))",
   },
   "Endless Radiance": {
     title: "Endless Radiance",
     description:
-      "Xavier uses this skill to follow up your [Darkling Dominion]. Ксавье использует этот навык, чтобы продолжить ваш [Darkling Dominion].",
+      "Ксавье использует этот навык, чтобы продолжить ваш [Darkling Dominion].",
   },
   Fluorescence: {
     title: "Fluorescence",
@@ -747,7 +749,7 @@ export const glossaryRu = {
   "Royal Proxy": {
     title: "Royal Proxy",
     description:
-      "A special state entered after casting [King's Aegis]. Особое состояние, в которое можно перейти после применения [King's Aegis].",
+      "Особое состояние, в которое можно перейти после применения [King's Aegis].",
   },
   "Elven Breath": {
     title: "Elven Breath",
@@ -764,6 +766,21 @@ export const glossaryRu = {
     description:
       "Во время [Royal Proxy], [Glimmering Stars] усиливает эффект [Radiant Union].",
   },
+  "Glimmering Star": {
+    title: "Glimmering Stars",
+    description:
+      "Во время [Royal Proxy], [Glimmering Stars] усиливает эффект [Radiant Union].",
+  },
+  "Erelor's Blessing": {
+    title: "Erelor's Blessing",
+    description: `Полоса, которая заполняется, когда вы конденсируете [Glimmering Stars].
+`,
+  },
+  "Darkling Dominion": {
+    title: "Darkling Dominion",
+    description: `Ваш Активный Навык. Он заменяет предыдущий Активный Навык.
+`,
+  },
   "Radiant Union": {
     title: "Radiant Union",
     description: "Активный Навык Ксавье III, пока активно [Royal Proxy].",
@@ -773,10 +790,20 @@ export const glossaryRu = {
     description:
       "Эффект, который Ксавье накладывает на вас, используя свой Навык Поддержки.",
   },
+  "Amber Droplet": {
+    title: "Amber Droplets",
+    description: `Капли янтаря души, взращенные вами и Ксавье, которые можно собрать во время битвы.
+`,
+  },
   "Amber Droplets": {
     title: "Amber Droplets",
     description:
       "Капли янтаря души, взращенные вами и Ксавье, которые можно собрать во время битвы.",
+  },
+  "King's Aegis": {
+    title: "King's Aegis",
+    description: `Новая кнопка, которая появляется после накопления [Amber Droplets].
+`,
   },
   "Starry Prayer": {
     title: "Starry Prayer",
