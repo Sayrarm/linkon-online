@@ -291,8 +291,9 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
   };
 
   const typeName = editingProtocore
-      ? editingProtocore.type.charAt(0).toUpperCase() + editingProtocore.type.slice(1)
-      : '';
+    ? editingProtocore.type.charAt(0).toUpperCase() +
+      editingProtocore.type.slice(1)
+    : "";
 
   return (
     <Modal
@@ -322,11 +323,12 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
       )}
 
       <Form
-        form={form}
-        layout="vertical"
-        initialValues={{ type: "solo" }}
-        style={{ marginTop: 16 }}
         ref={formRef}
+        layout="vertical"
+        initialValues={{
+          level: 0,
+          substats: [{ stat: null, value: null }],
+        }}
         onValuesChange={(changedValues) => {
           if (changedValues.type !== undefined) {
             handleTypeChange(changedValues.type);

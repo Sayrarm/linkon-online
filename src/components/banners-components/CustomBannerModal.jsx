@@ -85,7 +85,7 @@ function CustomBannerModal({ open, onClose, onSave }) {
     >
       <Form
         form={form}
-        layout="vertical" // <--- ВОТ ЭТО ДЕЛАЕТ СТИЛИ КАК В PROTOCOL
+        layout="vertical"
         initialValues={{ type: "solo" }}
         style={{ marginTop: 16 }}
       >
