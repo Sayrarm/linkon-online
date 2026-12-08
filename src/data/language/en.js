@@ -777,6 +777,7 @@ export const en = {
         birthday: "Birthday",
         standard: "Standard",
         myth: "Myth",
+        rerun: "Rerun",
       },
     },
     BannerList: {

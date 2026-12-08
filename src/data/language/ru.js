@@ -781,6 +781,7 @@ export const ru = {
         birthday: "День рождения",
         standard: "Стандарт",
         myth: "Миф",
+        rerun: "Реран",
       },
     },
     BannerList: {

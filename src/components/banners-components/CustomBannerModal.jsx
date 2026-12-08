@@ -18,12 +18,16 @@ function CustomBannerModal({ open, onClose, onSave }) {
       { label: t("CustomBannerModal.types.birthday"), value: "birthday" },
       { label: t("CustomBannerModal.types.standard"), value: "standard" },
       { label: t("CustomBannerModal.types.myth"), value: "myth" },
+      { label: t("CustomBannerModal.types.rerun"), value: "rerun" },
     ],
     [t],
   );
 
   const showCharacterSelect =
-    type === "solo" || type === "myth" || type === "birthday";
+    type === "solo" ||
+    type === "myth" ||
+    type === "birthday" ||
+    type === "rerun";
 
   // Сбрасываем персонажа, если выбран тип, где он не нужен
   const handleTypeChange = (nextType) => {
@@ -36,7 +40,7 @@ function CustomBannerModal({ open, onClose, onSave }) {
     try {
       // validateFields сам покажет красные ошибки под полями
       const values = await form.validateFields();
-      const { name, character } = values;
+      const { title, character } = values;
 
       const imageName = character ? character.toLowerCase() : "";
       const imagePath = character
@@ -45,13 +49,13 @@ function CustomBannerModal({ open, onClose, onSave }) {
 
       const customBanner = {
         id: `custom-${Date.now()}`,
-        name,
+        name: title,
         type: values.type,
         customChar: character || "",
         char: character || null,
         image: imagePath,
         cardIds: [],
-        rerun: false,
+        rerun: values.type === "rerun",
         isCustom: true,
       };
 

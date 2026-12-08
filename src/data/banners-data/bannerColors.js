@@ -32,16 +32,16 @@ export const getHashedColor = (seed, attempt = 0) => {
 
 // Проверяет, есть ли у баннера «фиксированный» цвет
 export const hasFixedColor = (banner) => {
-    if (banner.customColor) return true;
-    if (banner.customChar && CHAR_COLORS[banner.customChar]) return true;
-    if (banner.rerun === true) return true;
-    if (banner.type === "standard" || banner.type === "multi" ||
-        banner.type === "promise") return true;
-    if (banner.type === "solo" || banner.type === "birthday" || banner.type === "myth") {
-        const chars = getBannerCharacters(banner);
-        if (chars.length === 1) return true;
-    }
-    return false;
+  if (banner.customColor) return true;
+  if (banner.rerun === true) return true;
+  if (banner.customChar && CHAR_COLORS[banner.customChar]) return true;
+  if (banner.type === "standard" || banner.type === "multi" ||
+    banner.type === "promise") return true;
+  if (banner.type === "solo" || banner.type === "birthday" || banner.type === "myth") {
+    const chars = getBannerCharacters(banner);
+    if (chars.length === 1) return true;
+  }
+  return false;
 };
 
 // Возвращает фиксированный цвет или null, если нужен «рандомный»
@@ -67,51 +67,51 @@ export const getBannerCharacters = (banner) => {
 
 // Определить цвет баннера
 export const getBannerColor = (banner) => {
-    // Если у баннера есть кастомный цвет — используем его (на будущее)
-    if (banner.customColor) return banner.customColor;
+  // Если у баннера есть кастомный цвет — используем его (на будущее)
+  if (banner.customColor) return banner.customColor;
 
-    // Если это кастомный баннер с персонажем — берем цвет из CHAR_COLORS
-    if (banner.customChar && CHAR_COLORS[banner.customChar]) {
-        return CHAR_COLORS[banner.customChar];
+  //РЕРАН
+  if (banner.rerun === true) return COLORS.rerun;
+
+  // Если это кастомный баннер с персонажем — берем цвет из CHAR_COLORS
+  if (banner.customChar && CHAR_COLORS[banner.customChar]) {
+    return CHAR_COLORS[banner.customChar];
+  }
+
+  // Standard
+  if (banner.type === "standard") return COLORS.standard;
+
+  // Multi
+  if (banner.type === "multi") return COLORS.multi;
+
+  // Promise
+  if (banner.type === "promise") return COLORS.promise;
+
+  // Solo / Birthday — цвет персонажа
+  if (banner.type === "solo" || banner.type === "birthday") {
+    const chars = getBannerCharacters(banner);
+    if (chars.length === 1) {
+      return CHAR_COLORS[chars[0]] || "#888";
     }
+    // Fallback: если по какой-то причине несколько персонажей
+    return COLORS.multi;
+  }
 
-    // Рерун важнее типа — он всегда серый
-    if (banner.rerun === true) return COLORS.rerun;
-
-    // Standard
-    if (banner.type === "standard") return COLORS.standard;
-
-    // Multi
-    if (banner.type === "multi") return COLORS.multi;
-
-    // Promise
-    if (banner.type === "promise") return COLORS.promise;
-
-    // Solo / Birthday — цвет персонажа
-    if (banner.type === "solo" || banner.type === "birthday") {
-        const chars = getBannerCharacters(banner);
-        if (chars.length === 1) {
-            return CHAR_COLORS[chars[0]] || "#888";
-        }
-        // Fallback: если по какой-то причине несколько персонажей
-        return COLORS.multi;
+  // Myth — если не задан отдельный цвет, можно взять по персонажу
+  if (banner.type === "myth") {
+    const chars = getBannerCharacters(banner);
+    if (chars.length === 1) {
+      return CHAR_COLORS[chars[0]] || "#888";
     }
+    return COLORS.multi;
+  }
 
-    // Myth — если не задан отдельный цвет, можно взять по персонажу
-    if (banner.type === "myth") {
-        const chars = getBannerCharacters(banner);
-        if (chars.length === 1) {
-            return CHAR_COLORS[chars[0]] || "#888";
-        }
-        return COLORS.multi;
-    }
-
-    return null;
+  return null;
 };
 
 // Получить подпись типа (для tooltip)
 export const getBannerTypeLabel = (banner) => {
-    if (banner.rerun) return "Rerun";
+  if (banner.rerun === true || banner.type === "rerun") return "Rerun";
     switch (banner.type) {
         case "standard": return "Standard";
         case "multi": return "Multi";

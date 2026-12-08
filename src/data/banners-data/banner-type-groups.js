@@ -1,5 +1,5 @@
 export const BANNER_TYPE_GROUPS = {
-  banner: ["multi", "solo", "myth", "standard", "birthday"],
+  banner: ["multi", "solo", "myth", "standard", "birthday", "rerun"],
   promise: ["promise"],
   "oracle-of-stars": ["oracle-of-stars"],
   "fondness-treasure": ["fondness-treasure"],
