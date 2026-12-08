@@ -1136,4 +1136,15 @@ export const bannersDataFull = [
     active: true,
     type: "myth",
   },
+  {
+    id: 103,
+    name: "Heartstring Notes",
+    image: "../assets/banners/heartstring-notes.png",
+    cardIds: [275],
+    startDate: "2026-12-10T05:00:00",
+    endDate: "2026-12-17T04:59:59",
+    rerun: true,
+    active: true,
+    type: "solo",
+  },
 ];
