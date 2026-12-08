@@ -162,7 +162,7 @@ html.dark {
   --background-color: rgb(156 32 7 / 0.5);
   --bg-glass: color-mix(in srgb, var(--dark) 80%, transparent);
   --bg-glass-dark: color-mix(in srgb, var(--dark) 80%, transparent);
-  --bg-modal: #8e9093;
+  --bg-modal: #676767;
   --text-shadow:
     0 0 1px rgb(0 0 0 / 2.2), 0 0 1px rgb(0 0 0 / 2.2), 0 0 5px #ff4444,
     0 0 10px #ff4444;

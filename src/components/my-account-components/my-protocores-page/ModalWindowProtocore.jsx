@@ -299,8 +299,8 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
       open={open}
       title={
         editingProtocore
-            ? t('ModalWindowProtocore.editProtocore', { type: typeName })
-            : title
+          ? t("ModalWindowProtocore.editProtocore", { type: typeName })
+          : title
       }
       onOk={handleOk}
       onCancel={handleCancel}
@@ -308,10 +308,12 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
       width={412}
       footer={[
         <Button key="cancel" onClick={handleCancel}>
-          {t('ModalWindowProtocore.cancelButton')}
+          {t("ModalWindowProtocore.cancelButton")}
         </Button>,
         <Button key="save" type="primary" loading={loading} onClick={handleOk}>
-          {editingProtocore ? t('ModalWindowProtocore.update') : t('ModalWindowProtocore.save')}
+          {editingProtocore
+            ? t("ModalWindowProtocore.update")
+            : t("ModalWindowProtocore.save")}
         </Button>,
       ]}
     >
@@ -320,12 +322,11 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
       )}
 
       <Form
-        ref={formRef}
+        form={form}
         layout="vertical"
-        initialValues={{
-          level: 0,
-          substats: [{ stat: null, value: null }],
-        }}
+        initialValues={{ type: "solo" }}
+        style={{ marginTop: 16 }}
+        ref={formRef}
         onValuesChange={(changedValues) => {
           if (changedValues.type !== undefined) {
             handleTypeChange(changedValues.type);
@@ -340,11 +341,13 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
       >
         <Form.Item
           name="type"
-          label={t('ModalWindowProtocore.titleType')}
-          rules={[{ required: true, message: t('ModalWindowProtocore.messageType') }]}
+          label={t("ModalWindowProtocore.titleType")}
+          rules={[
+            { required: true, message: t("ModalWindowProtocore.messageType") },
+          ]}
         >
           <Select
-            placeholder={t('ModalWindowProtocore.placeholderType')}
+            placeholder={t("ModalWindowProtocore.placeholderType")}
             options={typeOptions}
             onChange={(value) => {
               const form = getForm();
@@ -358,27 +361,29 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
 
         <Form.Item
           name="stellactrum"
-          label={t('ModalWindowProtocore.titleStellactrum')}
+          label={t("ModalWindowProtocore.titleStellactrum")}
           rules={[
-            { required: true, message: t('ModalWindowProtocore.messageStellactrum') },
+            {
+              required: true,
+              message: t("ModalWindowProtocore.messageStellactrum"),
+            },
           ]}
         >
           <Select
-            placeholder={t('ModalWindowProtocore.placeholderStellactrum')}
+            placeholder={t("ModalWindowProtocore.placeholderStellactrum")}
             options={stellactrumOptions}
           />
         </Form.Item>
 
         <Form.Item
           name="level"
-          label={t('ModalWindowProtocore.titleLevel')}
+          label={t("ModalWindowProtocore.titleLevel")}
           rules={[
-            { required: true, message: t('ModalWindowProtocore.messageLevel') },
+            { required: true, message: t("ModalWindowProtocore.messageLevel") },
             {
               type: "number",
               min: 0,
               max: 15,
-              message: "Level must be between 0 and 15!",
             },
           ]}
         >
@@ -386,7 +391,7 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
             min={0}
             max={15}
             style={{ width: "100%" }}
-            placeholder={t('ModalWindowProtocore.placeholderLevel')}
+            placeholder={t("ModalWindowProtocore.placeholderLevel")}
             inputMode="numeric"
             pattern="[0-9]*"
           />
@@ -395,9 +400,12 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
         <div style={{ display: "flex", gap: "16px" }}>
           <Form.Item
             name="mainStat"
-            label={t('ModalWindowProtocore.titleMainStat')}
+            label={t("ModalWindowProtocore.titleMainStat")}
             rules={[
-              { required: true, message: t('ModalWindowProtocore.messageMainStat') },
+              {
+                required: true,
+                message: t("ModalWindowProtocore.messageMainStat"),
+              },
               {
                 validator: (_, value) => {
                   const form = getForm();
@@ -405,7 +413,7 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
                   const type = form.getFieldValue("type");
                   if (!type) {
                     return Promise.reject(
-                      new Error("Please select protocore type first!"),
+                      new Error(t("ModalWindowProtocore.placeholderMainStat2")),
                     );
                   }
                   const availableStats = getAvailableMainStatsForType(type);
@@ -425,8 +433,8 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
             <Select
               placeholder={
                 selectedType
-                  ? t('ModalWindowProtocore.placeholderMainStat1')
-                  : t('ModalWindowProtocore.placeholderMainStat2')
+                  ? t("ModalWindowProtocore.placeholderMainStat1")
+                  : t("ModalWindowProtocore.placeholderMainStat2")
               }
               disabled={!selectedType}
               value={currentMainStat}
@@ -443,15 +451,18 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
 
           <Form.Item
             name="mainStatValue"
-            label={t('ModalWindowProtocore.titleMainStatValue')}
+            label={t("ModalWindowProtocore.titleMainStatValue")}
             rules={[
-              { required: true, message: t('ModalWindowProtocore.messageMainStatValue') },
+              {
+                required: true,
+                message: t("ModalWindowProtocore.messageMainStatValue"),
+              },
             ]}
             style={{ flex: 1 }}
           >
             <InputNumber
               style={{ width: "100%" }}
-              placeholder={t('ModalWindowProtocore.placeholderMainStatValue')}
+              placeholder={t("ModalWindowProtocore.placeholderMainStatValue")}
               disabled
               inputMode="numeric"
               pattern="[0-9]*"
@@ -459,7 +470,7 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
           </Form.Item>
         </div>
 
-        <Form.Item label={t('ModalWindowProtocore.titleSubstats')}>
+        <Form.Item label={t("ModalWindowProtocore.titleSubstats")}>
           <Form.List name="substats">
             {(fields, { add, remove }) => (
               <>
@@ -472,12 +483,18 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
                     <Form.Item
                       name={[field.name, "stat"]}
                       rules={[
-                        { required: true, message: t('ModalWindowProtocore.messageSubstats') },
+                        {
+                          required: true,
+                          message: t("ModalWindowProtocore.messageSubstats"),
+                        },
                       ]}
                       style={{ flex: 1, marginBottom: 0 }}
                     >
                       <Select
-                          placeholder={t('ModalWindowProtocore.placeholderSubstats', { number: index + 1 })}
+                        placeholder={t(
+                          "ModalWindowProtocore.placeholderSubstats",
+                          { number: index + 1 },
+                        )}
                         style={{ width: "230px" }}
                         options={substatOptions}
                       />
@@ -486,12 +503,19 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
                     <Form.Item
                       name={[field.name, "value"]}
                       rules={[
-                        { required: true, message: t('ModalWindowProtocore.messageSubstatsValue') },
+                        {
+                          required: true,
+                          message: t(
+                            "ModalWindowProtocore.messageSubstatsValue",
+                          ),
+                        },
                       ]}
                       style={{ marginBottom: 0 }}
                     >
                       <InputNumber
-                        placeholder={t('ModalWindowProtocore.placeholderSubstatsValue')}
+                        placeholder={t(
+                          "ModalWindowProtocore.placeholderSubstatsValue",
+                        )}
                         style={{ width: "100px" }}
                         min={0}
                         step={0.1}
@@ -522,7 +546,7 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
                       block
                       icon={<PlusOutlined />}
                     >
-                      {t('ModalWindowProtocore.addSubstatButton')}
+                      {t("ModalWindowProtocore.addSubstatButton")}
                     </Button>
                   </Form.Item>
                 )}
