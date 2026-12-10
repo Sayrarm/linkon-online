@@ -130,7 +130,7 @@ export const glossaryRu = {
   },
   "Air Strike": {
     title: "Air Strike",
-    description: "Твой Активный Навык при использовании оружия [Skybreaker-SN]",
+    description: "Активный Навык при использовании оружия [Skybreaker-SN]",
   },
   Battlefront: {
     title: "Battlefront",
@@ -140,7 +140,7 @@ export const glossaryRu = {
   "Deep Strike": {
     title: "Deep Strike",
     description:
-      "Навык Резонанса, который вы с Калебом можете использовать вне [Battlefront].",
+      "Навык Резонанса, который вы с Калебом можете использовать вне режима [Battlefront].",
   },
   Firepower: {
     title: "Firepower",
@@ -155,7 +155,7 @@ export const glossaryRu = {
   "Ground Breach": {
     title: "Ground Breach",
     description:
-      "Навык Резонанса, который вы с Калебом можете использовать, находясь в [Battlefront].",
+      "Навык Резонанса, который вы с Калебом можете использовать, находясь в режиме [Battlefront].",
   },
   Zerom: {
     title: "Zerom",
@@ -262,16 +262,16 @@ export const glossaryRu = {
   "Lumenflora Stamen": {
     title: "Lumenflora Stamen",
     description:
-      "Заряды, которые накапливаются при использование твоего Активного Навыка вне состояния [Darknight Reign]. Можно накопить до трех зарядов. Каждый заряд сокращает восстановление твоего Активного Навыка в состоянии [Darknight Reign].",
+      "Заряды, которые накапливаются при использование Активного Навыка вне состояния [Darknight Reign]. Можно накопить до трех зарядов. Каждый заряд сокращает восстановление Активного Навыка в состоянии [Darknight Reign].",
   },
   "Lumenflora Stamens": {
     title: "Lumenflora Stamen",
     description:
-      "Заряды, которые накапливаются при использование твоего Активного Навыка вне состояния [Darknight Reign]. Можно накопить до трех зарядов. Каждый заряд сокращает восстановление твоего Активного Навыка в состоянии [Darknight Reign].",
+      "Заряды, которые накапливаются при использование Активного Навыка вне состояния [Darknight Reign]. Можно накопить до трех зарядов. Каждый заряд сокращает восстановление Активного Навыка в состоянии [Darknight Reign].",
   },
   "The Chosen One's Blessing": {
     title: "The Chosen One's Blessing",
-    description: "Ваш Активный Навык во время [Darknight Reign]",
+    description: "Твой Активный Навык во время [Darknight Reign]",
   },
   "Empowered Shattering Burst": {
     title: "Empowered Shattering Burst",
@@ -293,7 +293,7 @@ export const glossaryRu = {
   },
   Moontide: {
     title: "Moontide",
-    description: "Ваш Активный Навык при использовании оружия [Moonchaser].",
+    description: "Твой Активный Навык при использовании оружия [Moonchaser].",
   },
   "Phasing Moon": {
     title: "Phasing Moon",
@@ -447,7 +447,7 @@ export const glossaryRu = {
   "Sea God Mark": {
     title: "Sea God Mark",
     description:
-      "Усиление, дарованное Рафаелем, которое увеличивает урон от вашей следующей заряженной атаки и делает тебя неостановимым на протяжении всей атаки. Через некоторое время после исчезновения [Sea God Mark] Рафаэль наделит вас [Sea God Mark].",
+      "Усиление, дарованное Рафаелем, которое увеличивает урон от твой следующей заряженной атаки и делает тебя неостановимым на протяжении всей атаки. Через некоторое время после исчезновения [Sea God Mark] Рафаэль наделит вас [Sea God Mark].",
   },
   "Lightning Crystal": {
     title: "Lightning Crystal",
@@ -536,7 +536,7 @@ export const glossaryRu = {
   Tinctus: {
     title: "Tinctus",
     description:
-      "Особая метка, которая появляется на врагах, пораженных определенными вашими атаками и атаками Рафаэля. Ее можно взорвать, чтобы нанести урон, когда Активный Навык, Навык Резонанса или Пламенная Клятва применяются.",
+      "Особая метка, которая появляется на врагах, пораженных определенными твоими атаками и атаками Рафаэля. Ее можно взорвать, чтобы нанести урон, когда Активный Навык, Навык Резонанса или Пламенная Клятва применяются.",
   },
   Echo: {
     title: "Echo",
@@ -610,12 +610,12 @@ export const glossaryRu = {
   "Rose Mark": {
     title: "Rose Mark",
     description:
-      "За пределами [Crimson Bond] ваша заряженная атака поглощает этот эффект при ударе, активируя [Rose Thorns].",
+      "За пределами [Crimson Bond] твоя заряженная атака поглощает этот эффект при ударе, активируя [Rose Thorns].",
   },
   "Rose Thorns": {
     title: "Rose Thorns",
     description:
-      "Атака, которая происходит, когда ваша заряженная атака наносит урон и поглощает [Rose Mark], или когда срабатывает [Crimson Void] Сайлуса.",
+      "Атака, которая происходит, когда твоя заряженная атака наносит урон и поглощает [Rose Mark], или когда срабатывает [Crimson Void] Сайлуса.",
   },
   "Underworld Rift": {
     title: "Underworld Rift",
@@ -653,17 +653,17 @@ export const glossaryRu = {
   },
   "Life Sacrifice": {
     title: "Life Sacrifice",
-    description: "Ваш Активный Навык при использовании оружия [Fiend Reaper].",
+    description: "Активный Навык при использовании оружия [Fiend Reaper].",
   },
   "Wrath Judgment: Greed": {
     title: "Wrath Judgment: Greed",
     description:
-      "Ваш Навык Резонанса с Сайлусом, который активируется при удерживании кнопки «Навык Резонанса».",
+      "Твой Навык Резонанса с Сайлусом, который активируется при удерживании кнопки «Навык Резонанса».",
   },
   "Wrath Judgment": {
     title: "Wrath Judgment",
     description:
-      "Ваш Навык Резонанса с Сайлусом, который активируется при нажатии кнопки «Навык резонанса».",
+      "Твой Навык Резонанса с Сайлусом, который активируется при нажатии кнопки «Навык резонанса».",
   },
   "Fiend Reaper": {
     title: "Fiend Reaper",
