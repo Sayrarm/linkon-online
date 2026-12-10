@@ -1877,25 +1877,25 @@ You enter combat with [Directed Defense] active.
     basicAttack: "Pierce",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1904_02.png",
     basicAttackText: `
-Wield a sword to start a combo of up to 4 hits.
-First Strike: 60+80% ATK DMG
-Second Strike: 60+80% ATK DMG 
-Third Strike: 72+96% ATK DMG 
-Fourth Strike: 96+129% ATK DMG
+Используйте меч, чтобы провести комбо из 4 ударов.
+Первый удар: 60 + 80% от ATK.
+Второй удар: 60 + 80% от ATK.
+Третий удар: 72 + 96% от ATK.
+Четвертый удар: 96 + 129% от ATK.
 
-Charged Attack unleashes a single slash, dealing 118+157% ATK AoE DMG. When [Hunter's Intention] is at 10 stacks, Charged Attack will be enhanced and deal 250+333% single target ATK DMG.       
+Заряженная атака наносит один рубящий удар, наносящий 118 + 157% урона по области от ATK. Когда [Hunter's Intention] накапливает 10 зарядов, заряженная атака усиливается и наносит 250 + 333% урона от ATK по одной цели.     
         `,
     activeSkill: "Blade's Shadow",
-    activeSkillCooldown: "8 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "8 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1904_03.png",
     activeSkillText: `
-After a brief charge-up, lunge forward and unleash a slashing attack on the enemies ahead, dealing AoE DMG of 341+455% ATK.     
+После короткой подготовки сделайте выпад вперед и нанесите рубящий удар по врагам впереди, нанося урон по области в размере 341 + 455% от АТК.  
         `,
     passiveMCSkill: "Hunter's Intention",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1904_01.png",
     passiveMCText: `
-For every instance of DMG, gains a stack of Hunter's Intention, up to 10 stacks. Each stack of Hunter's Intention increases ATK by 1.4%. When Hunter's Intention reaches 10 stacks, Charged Attack will be enhanced. Hunter's Intention has no set duration, but all stacks will be removed upon being hit.        
+За каждый случай нанесения урона получает один стак [Hunter's Intention], всего до 10 стаков. Каждый стак [Hunter's Intention] увеличивает атаку на 1,4%. Когда [Hunter's Intention] достигает 10 стаков, усиленная атака становится еще мощнее. [Hunter's Intention] действует без ограничения по времени, но все стаки сбрасываются при получении урона. 
         `,
   },
   {
@@ -1907,26 +1907,26 @@ For every instance of DMG, gains a stack of Hunter's Intention, up to 10 stacks.
     basicAttack: "Magnetic Pulse",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1903_02.png",
     basicAttackText: `
-Wield a wand to start a combo up to 4 hits.
-First Strike: 72+96% ATK DMG
-Second Strike: 79+106% ATK DMG 
-Third Strike: 85+115% ATK DMG 
-Fourth Strike: 94+125% ATK DMG
+Используйте жезл, чтобы провести комбо из 4 ударов.
+Первый удар: 72 + 96% от ATK.
+Второй удар: 79 + 106% от ATK.
+Третий удар: 85 + 115% от ATK.
+Четвертый удар: 94 + 125% от ATK.
 
-Charged Attack forces the enemy into the air, dealing 122+162% ATK DMG.       
+Заряженная атака подбрасывает противника в воздух, нанося 122 + 162% урона от ATK..
         `,
     activeSkill: "Magnetic Nexus",
-    activeSkillCooldown: "10 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "10 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1903_03.png",
     activeSkillText: `
-Create a Magnetic Nexus at the target location that inflicts 6 instances of DMG on enemies within its range, each dealing 34+45% ATK DMG.
-When a Magnetic Nexus is active, all allied units restore HP equal to 30+40% ATK when attacking enemies.
+Создайте в указанном месте Магнитный Нексус, который нанесет врагам в радиусе действия 6 тычек урона, каждая из которых составляет 34 + 45% от АТК. 
+Пока активен Магнитный Нексус, все союзные юниты восстанавливают здоровье в размере 30 + 40% от АТК, когда атакуют враги.
         `,
     passiveMCSkill: "Magnetic Resonance",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1903_02.png",
     passiveMCText: `
-Your Charged Attack is Empowered with an increased attack range every 15s, dealing 265+353% ATK DMG.     
+Ваша заряженная атака усиливается, увеличивая дальность атаки каждые 15 секунд и нанося 265 + 353% урона от АТК.
         `,
   },
   {
@@ -1938,27 +1938,27 @@ Your Charged Attack is Empowered with an increased attack range every 15s, deali
     basicAttack: "Indomitable Edge",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_02.png",
     basicAttackText: `
-Wield a claymore to start a combo up to 4 hits.
-First Strike: 112+150% ATK DMG
-Second Strike: 112+150% ATK DMG 
-Third Strike: 124+165% ATK DMG 
-Fourth Strike: 135+180% ATK DMG
+Используйте клеймор, чтобы провести комбо из 4 ударов.
+Первый удар: 112 + 150% от ATK.
+Второй удар: 112 + 150% от ATK.
+Третий удар: 124 + 165% от ATK.
+Четвертый удар: 135 + 180% от ATK.
 
-Charged Attack will cause you to leap forward and smash the ground, dealing 337+449% ATK AoE DMG.
+При усиленной атаке вы подпрыгнете и бьете по земле, нанеся урон по области в размере 337 + 449% от АТК.
         `,
     activeSkill: "Frangere Slash",
-    activeSkillCooldown: "7 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "7 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_03.png",
     activeSkillText: `
-Enter a charging state before using a claymore to attack enemies. For an incomplete charge, deal 410+547% ATK DMG. For a complete charge, can attack twice and deal 621+829% ATK DMG.
+Перед тем как использовать клеймор для атаки врагов, зарядите его. При неполном заряде наносит 410 + 547% урона от АТК. При полном заряде может атаковать дважды и наносит 621 + 829% урона от АТК.
         `,
     passiveMCSkill: "Persistence",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_01.png",
     passiveMCText: `
-Your attacks are less likely to be interrupted, and you take 20.5% less DMG.
-When using a Basic Attack or Dodge, Precise Momentum activates.
-Continuous Basic Attacks while in Precise Momentum will grant a stack of Gathering which increases the DMG of your next Basic Attack by 12.9%, up to 3 stacks. Upon reaching 3 stacks of Gathering, you can use Frangere Slash. All stacks of Gathering will be consumed in the process, and the DMG of the Frangere Slash is increased by 50%.
+Ваши атаки с меньшей вероятностью будут прерваны, и вы получаете на 20,5% меньше урона.
+При использовании базовой атаки или уклонения активируется Точный импульс.
+Непрерывные базовые атаки в режиме Точного импульса накапливают стак Сбора, который увеличивает урон от вашей следующей базовой атаки на 12,9%, до 3 раз. Когда накопится 3 стака Сбора, вы сможете использовать Рассекающий удар. При этом все стаки Сбора будут израсходованы, а урон от Рассекающего удара увеличится на 50%.
         `,
   },
   {
@@ -1970,26 +1970,26 @@ Continuous Basic Attacks while in Precise Momentum will grant a stack of Gatheri
     basicAttack: "Precise Firing",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1901_02.png",
     basicAttackText: `
-Wield dual guns for a combo up to 5 hits, The final Basic Attack inflicts multiple instances of DMG.
-First Strike: 44+59% ATK DMG 
-Second Strike: 40+53% ATK DMG 
-Third Strike: 53+71% ATK DMG 
-Fourth Strike: 57+77% ATK DMG 
-Fifth Strike: 62+82% ATK DMG
+Используйте двойные пистолеты для комбинации до 5 ударов, заключительная базовая атака наносит множество единиц урона.
+Первый удар: 44 + 59% от ATK. 
+Второй удар: 40 + 53% от ATK. 
+Третий удар: 53 + 71% от ATK.
+Четвертый удар: 57 + 77% от ATK.
+Пятый удар: 62 + 82% от ATK.
 
-Charged Attack will knock back nearby enemies, dealing AoE DMG equal to 120%+160% ATK.      
+Заряженная атака отбросит ближайших врагов назад, нанося урон по области, равный 120% + 160% от ATK. 
         `,
     activeSkill: "In Hot Pursuit",
-    activeSkillCooldown: "10 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "10 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_03.png",
     activeSkillText: `
-Perform an enhanced linear attack, dealing 160+213% ATK DMG.
+Выполните усиленную линейную атаку, наносящую 160 + 213 % урона от АТК.
         `,
     passiveMCSkill: "Weakpoint",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1901_03.png",
     passiveMCText: `
-Basic attacks have a 20% chance of inflicting additional DMG. Upon using an Active Skill, the chance to do additional DMG increases by 80% while ATK SPD increases by 16% for 6s.
+При базовых атаках с вероятностью 20% наносится дополнительный урон. При использовании Активного Навыка шанс нанести дополнительный урон увеличивается на 80%, а скорость атаки увеличивается на 16% на 6 секунд.
         `,
   },
 ];
