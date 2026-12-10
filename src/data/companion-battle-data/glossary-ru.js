@@ -26,7 +26,7 @@ export const glossaryRu = {
   "Hunter's Intention": {
     title: "Hunter's Intention",
     description:
-      "Whenever you deal damage, you accumulate [Hunter's Intention]. [Hunter's Intention] increases ATK and empowers Charged Attacks when fully stacked.",
+      "Каждый раз, когда вы наносите урон, вы накапливаете [Hunter's Intention]. [Hunter's Intention] увеличивает атаку и усиливает заряженные атаки при полном заряде.",
   },
   "Paired Knot: Yang": {
     title: "Paired Knot: Yang",
@@ -73,85 +73,89 @@ export const glossaryRu = {
   "Bingdi Lotus": {
     title: "Bingdi Lotus",
     description:
-      "A special mark you and Caleb apply to enemies. Consists of two halves: [Bingdi Lotus: Yang] and [Bingdi Lotus: Yin]. When an enemy has both [Bingdi Lotus: Yin] and [Bingdi Lotus: Yang], the Bingdi Lotus blooms, dealing DMG.",
+      "Особая метка, которую вы с Калебом наносите на врагов. Состоит из двух частей: [Bingdi Lotus: Yang] и [Bingdi Lotus: Yin]. Когда на враге появляются обе метки [Bingdi Lotus: Yin] и [Bingdi Lotus: Yang], Лотос Бинди расцветает, нанося урон.",
   },
   "Bingdi Lotus: Yang": {
     title: "Bingdi Lotus: Yang",
     description:
-      "A special mark you and Caleb apply to enemies. When an enemy has both [Bingdi Lotus: Yin] and [Bingdi Lotus: Yang], the Bingdi Lotus blooms, dealing DMG.",
+      "Особая метка, которую вы с Калебом наносите врагам. Когда у врага активированы [Bingdi Lotus: Yin] и [Bingdi Lotus: Yang], Лотос Бинди расцветает, нанося урон.",
   },
   "Bingdi Lotus: Yin": {
     title: "Bingdi Lotus Yin",
     description:
-      "A special mark you and Caleb apply to enemies. When an enemy has both [Bingdi Lotus:Yin] and [Bingdi Lotus Yang], the Bingdi Lotus blooms, dealing DMG.",
+      "Особая метка, которую вы с Калебом наносите врагам. Когда у врага есть и [Bingdi Lotus:Yin], и [Bingdi Lotus Yang], Лотос Бинди расцветает, нанося урон.",
   },
   Ghost: {
     title: "Ghost",
     description:
-      "During [Yin-Yang Union], enemies hit by the shockwave from [Yin-Yang Rift] will be marked as [Ghost]. Enemies repeatedly marked as [Ghost] will take damage.",
+      "Во время [Yin-Yang Union] враги, попавшие под ударную волну [Yin-Yang Rift], будут помечены как [Ghost]. Если враги будут повторно помечены как [Ghost], они получат урон.",
   },
   "Lotus Seed": {
     title: "Lotus Seed",
     description:
-      "A special effect you can obtain. When your Charged Attack hits, it consumes [Lotus Seed] to grant an additional buff.",
+      "Особый эффект, который вы можете получить. При нанесении заряженной атаки расходуется [Lotus Seed], что дает дополнительный положительный эффект.",
   },
   "Netherseal Slash": {
     title: "Netherseal Slash",
-    description: "Caleb's Support Skill",
+    description: "Навык Поддержки Калеба",
+  },
+  Azuregaze: {
+    title: "Azuregaze",
+    description: "Твое оружие.",
   },
   "Paired Knot": {
     title: "Paired Knot",
     description:
-      "Your Passive Skill when using the exclusive weapon Azuregaze.",
+      "Твой Пассивный Навык при использовании эксклюзивного оружия [Azuregaze].",
   },
   "Sword Stance": {
     title: "Sword Stance",
     description:
-      "A special state you enter after using certain attacks. Allows you to execute [Paired Knot: Yin] and [Paired Knot Yang].",
+      "Особое состояние, в которое вы переходите после применения определенных атак. Позволяет использовать [Paired Knot: Yin] и [Paired Knot Yang].",
   },
   "Yin-Yang Cycle": {
     title: "Yin-Yang Cycle",
     description:
-      "A Special Skill shared between you and Caleb. Using it allows you and Caleb to enter the [Yin-Yang Union] state.",
+      "Особый навык, которым владеете вы и Калеб. Его использование позволяет вам и Калебу войти в состояние [Yin-Yang Union].",
   },
   "Yin-Yang Rift": {
     title: "Yin-Yang Rift",
     description:
-      "Created by Caleb using [Spectral Slash]. Starts attacking after being activated by [Soulguide Strike].",
+      "Создан Калебом с помощью [Spectral Slash]. Начинает атаковать после активации [Soulguide Strike].",
   },
   "Yin-Yang Union": {
     title: "Yin-Yang Union",
     description:
-      "A special state you and Caleb enter after casting [Yin-Yang Cycle].",
+      "Особое состояние, в которое вы с Калебом входите после применения [Yin-Yang Cycle].",
   },
   "Air Strike": {
     title: "Air Strike",
-    description: "Your Active Skill when using the weapon [Skybreaker-SN]",
+    description: "Твой Активный Навык при использовании оружия [Skybreaker-SN]",
   },
   Battlefront: {
     title: "Battlefront",
     description:
-      "A field created by [Deep Strike]. You gain [Focus] while within the field.",
+      "Поле, созданное [Deep Strike]. Находясь в этом поле, вы получаете [Focus].",
   },
   "Deep Strike": {
     title: "Deep Strike",
     description:
-      "A Resonance Skill that you and Caleb can use when outside [Battlefront].",
+      "Навык Резонанса, который вы с Калебом можете использовать вне [Battlefront].",
   },
   Firepower: {
     title: "Firepower",
     description:
-      "A battle resource that can be obtained when fighting alongside Caleb. When it reaches the limit, you can use [Deep Strike].",
+      "Боевой ресурс, который можно получить, сражаясь бок о бок с Калебом. Когда его запас достигнет предела, вы сможете использовать [Deep Strike].",
   },
   Focus: {
     title: "Focus",
     description:
-      "A special mark gained through specific attacks while inside [Battlefront]. It increases DMG dealt by Resonance Skills.",
+      "Особая метка, получаемая за особые атаки в режиме [Battlefront]. Увеличивает урон, наносимый Навыком Резонанса.",
   },
   "Ground Breach": {
     title: "Ground Breach",
     description:
-      "A Resonance Skill that you and Caleb can use when inside [Battlefront].",
+      "Навык Резонанса, который вы с Калебом можете использовать, находясь в [Battlefront].",
   },
   Zerom: {
     title: "Zerom",
@@ -159,206 +163,209 @@ export const glossaryRu = {
   },
   "Quantum Clusters": {
     title: "Quantum Clusters",
-    description: "Charges of Nulledge Rain",
+    description: "Заряды [Nulledge Rain]",
   },
   "Synced Awakening": {
     title: "Synced Awakening",
-    description: "Ardent Oath",
+    description: "Пламенная Клятва",
   },
   "Empowered Nulledge Field": {
     title: "Empowered Nulledge Field",
-    description: "Caleb's Empowered Support Skill.",
+    description: "Усиленный Навык Поддержки",
   },
   "Nulledge Field": {
     title: "Nulledge Field",
-    description: "Caleb's Support Skill.",
+    description: "Навык Поддержки Калеба",
   },
   "Quantum Clustering": {
     title: "Quantum Clustering",
     description:
-      "When using the weapon [Awakened Vitality], hold down the Active Skill button to charge. This generates two [Quantum Clusters] at regular intervals.",
+      "При использовании оружия [Awakened Vitality] удерживайте кнопку Активного Навыка, чтобы зарядить его. Это позволяет регулярно создавать два [Quantum Clusters].",
   },
   "Quantum Stasis": {
     title: "Quantum Stasis",
     description:
-      "A debuff applied to enemies hit by specific attacks from you and Caleb. It increases DMG taken by enemies.",
+      "Дебафф, накладываемый на врагов, пораженных определенными твоими атаками и атаками Калеба. Увеличивает получаемый врагами урон.",
   },
   "Stasis Particle": {
     title: "Stasis Particle",
     description:
-      "A battle resource gained when specific attacks from you and Caleb hit enemies. It increases DMG dealt by Active Skills.",
+      "Боевой ресурс, получаемый при нанесении врагам определенных ударов тобой и Калебом. Увеличивает урон, наносимый Активными Навыками.",
   },
   "Stasis Particles": {
     title: "Stasis Particles",
     description:
-      "A battle resource gained when specific attacks from you and Caleb hit enemies. It increases DMG dealt by Active Skills.",
+      "Боевой ресурс, получаемый при нанесении врагам определенных ударов тобой и Калебом. Увеличивает урон, наносимый Активными Навыками.",
   },
   "Synced Particles": {
     title: "Synced Particles",
     description:
-      "A battle resource gained during [Ultimate Synced State]. When full, it triggers one [Synced Strike].",
+      "Боевой ресурс, получаемый во время [Ultimate Synced State]. Когда он полностью восполнен, срабатывает один [Synced Strike].",
   },
   "Synced Strike": {
     title: "Synced Strike",
     description:
-      "A special attack triggered when [Synced Particles] are full during [Ultimate Synced State].",
+      "Особая атака, которая активируется, когда [Synced Particles] заполнены во время [Ultimate Synced State].",
   },
   "Ultimate Synced State": {
     title: "Ultimate Synced State",
     description:
-      "A special state gained after using an Ardent Oath. During this state, you and Caleb are completely invincible, and holding the Basic Attack button allows you to continuously attack enemies.",
+      "Особое состояние, возникающее после использования Пламенной Клятвы. В этом состоянии вы и Калеб становитесь полностью неуязвимыми, а удерживание кнопки базовой атаки позволяет непрерывно атаковать врагов.",
   },
   "Directed Defense": {
     title: "Directed Defense",
     description:
-      "A buff provided by Caleb when [Target Particles] explode. When taking DMG, you gain temporary DMG Reduction.",
+      "Усиление, которое дает Калеб при взрыве [Target Particles]. При получении урона вы временно получаете снижение получаемого урона.",
   },
   Fuse: {
     title: "Fuse",
-    description: "Caleb's Support Skill.",
+    description: "Навык Поддержки Калеба",
   },
   "Suppressing Fire": {
     title: "Suppressing Fire",
-    description: "Your Resonance Skill with Caleb.",
+    description: "Твой Навык Резонанса с Калебом",
   },
   "Darknight Reign": {
     title: "Darknight Reign",
     description:
-      "An empowered state you and Xavier enter after casting [Darknight Coronation]",
+      "Усиленное состояние, в которое вы с Ксавье вступаете после применения [Darknight Coronation]",
   },
   "Last Words": {
     title: "Last Words",
     description:
-      "Battle resources accumulated when not in [Darknight Reign] state. Using Active Skills consumes [Last Words] to reduce [Darknight Coronation]'s cooldown and grants you [Lumenflora Stamen].",
+      "Боевые ресурсы накапливаются, когда вы не находитесь в состоянии [Darknight Reign]. Использование Активных Навыков расходует [Last Words], сокращая время восстановления [Darknight Coronation] и даруя вам [Lumenflora Stamen].",
   },
   Lumenflora: {
     title: "Lumenflora",
     description:
-      "Obtained through Support Skills while [Darknight Reign] is active. Deals AoE DMG",
+      "Получено с помощью Навыков Поддержки во время действия [Darknight Reign]. Наносит урон по области.",
   },
   "Pilgrim's Prayer": {
     title: "Pilgrim's Prayer",
     description:
-      "An empowered state that increases the accumulation rate of [Last Words]",
+      "Усиленное состояние, которое увеличивает скорость накопления [Last Words]",
   },
   "Radiant Ripples": {
     title: "Radiant Ripples",
-    description: "Created through [The Chosen One's Blessing]. Deals AoE DMG.",
+    description:
+      "Создан с помощью [The Chosen One's Blessing]. Наносит урон по области.",
   },
   "Royal Seal": {
     title: "Royal Seal",
-    description: "Xavier's Support Skill",
+    description: "Навык Поддержки Ксавье",
   },
   "Darknight Coronation": {
     title: "Darknight Coronation",
     description:
-      "Additional skill with cooldown 30s. After casting it, you and Xavier enter the [Darknight Reign] state for 9s",
+      "Новая кнопка. После его применения вы и Ксавье на 9 секунд переходите в состояние [Darknight Reign].",
   },
   "Lumenflora Stamen": {
     title: "Lumenflora Stamen",
     description:
-      "Additional skill with cooldown 30s. After casting it, you and Xavier enter the [Darknight Reign] state for 9s",
+      "Заряды, которые накапливаются при использование твоего Активного Навыка вне состояния [Darknight Reign]. Можно накопить до трех зарядов. Каждый заряд сокращает восстановление твоего Активного Навыка в состоянии [Darknight Reign].",
   },
   "Lumenflora Stamens": {
     title: "Lumenflora Stamen",
     description:
-      "Additional skill with cooldown 30s. After casting it, you and Xavier enter the [Darknight Reign] state for 9s",
+      "Заряды, которые накапливаются при использование твоего Активного Навыка вне состояния [Darknight Reign]. Можно накопить до трех зарядов. Каждый заряд сокращает восстановление твоего Активного Навыка в состоянии [Darknight Reign].",
   },
   "The Chosen One's Blessing": {
     title: "The Chosen One's Blessing",
-    description: "Your Active Skill during [Darknight Reign]",
+    description: "Ваш Активный Навык во время [Darknight Reign]",
   },
   "Empowered Shattering Burst": {
     title: "Empowered Shattering Burst",
-    description: "Sylus's Empowered Support Skill.",
+    description: "Усиленный Навык Поддержки Сайлуса",
   },
   Moonfall: {
     title: "Moonfall",
-    description: "When triggered, apply [Phasing Moon] to enemies.",
+    description: "При срабатывании накладывает на врагов [Phasing Moon].",
   },
   Moonlight: {
     title: "Moonlight",
     description:
-      "A special attack that can be triggered when Xavier assists you.",
+      "Особая атака, которую можно использовать, когда Ксавье помогает вам.",
   },
   Moonstruck: {
     title: "Moonstruck",
     description:
-      "An abnormal status is applied to enemies when Resonance Skills deal damage. Reduces the enemy's ATK.",
+      "При нанесении урона Навыками Резонанса на врагов накладывается аномальный статус. Снижает атаку противника.",
   },
   Moontide: {
     title: "Moontide",
-    description: "Your Active Skill when using the weapon [Moonchaser].",
+    description: "Ваш Активный Навык при использовании оружия [Moonchaser].",
   },
   "Phasing Moon": {
     title: "Phasing Moon",
     description:
-      "A special mark applied to enemies hit by specific attacks from you and Xavier. When fully stacked, it will summon [Moonlight].",
+      "Особая метка, которая появляется на врагах, пораженных определенными твоими атаками и атаками Ксавье. При полном накоплении меток появляется [Moonlight].",
   },
   "Luminescent Field": {
     title: "Luminescent Field",
     description:
-      "A field created by [Radiant Blade]. Allies within the field gain increased ATK.",
+      "Поле, созданное [Radiant Blade]. Союзники, находящиеся в этом поле, получают повышенную атаку.",
   },
   "Luminescent Resonance": {
     title: "Luminescent Resonance",
     description:
-      "AoE DMG dealt when hitting enemies with an Active Skill while within a [Luminescent Field].",
+      "Урон по области, наносимый при поражении врагов Активным Навыком внутри [Luminescent Field].",
   },
   "Radiant Blade": {
     title: "Radiant Blade",
     description:
-      "When active, it attacks enemies within a large area and deals AoE DMG equal to 641+854% ATK and 1 [Protocore DMG]. A [Luminescent Field] is also deployed providing allied units within [Luminescent Field] a 10% ATK bonus.",
+      "В активном состоянии атакует врагов на большой площади, нанося урон по области, равный 641 + 854 % от АТК, и 1 [Protocore DMG]. Также активируется [Luminescent Field], которое дает союзным юнитам в радиусе действия [Luminescent Field] бонус к АТК в размере 10%.",
   },
   "Deity of Niava": {
     title: "Deity of Niava",
     description:
-      "An empowered state you and Zayne enter after casting [Bind Gaze].",
+      "Состояние, в которое вы с Зейном переходите после применения заклинания [Bind Gaze].",
   },
   "Divine Sever": {
     title: "Divine Sever",
-    description: "A skill that can be used during the [Deity of Niava] state.",
+    description:
+      "Навык, который можно использовать в состоянии [Deity of Niava].",
   },
   "Golden Arrow": {
     title: "Golden Arrow",
     description:
-      "Arrows that Zayne loads for you. They can be fired with a Charged Attack to apply [Arrow Marks] to enemies.",
+      "Стрелы, которые заряжает для вас Зейн. Ими можно стрелять с помощью заряженной атаки, чтобы наносить врагам [Arrow Marks].",
   },
   "Golden Arrows": {
     title: "Golden Arrow",
     description:
-      "Arrows that Zayne loads for you. They can be fired with a Charged Attack to apply [Arrow Marks] to enemies.",
+      "Стрелы, которые заряжает для вас Зейн. Ими можно стрелять с помощью заряженной атаки, чтобы наносить врагам [Arrow Marks].",
   },
   "Soul Rift": {
     title: "Soul Rift",
     description:
-      "A special status applied to enemies by Zayne while awakened as [Deity of Niava]. Shattering [Soul Rifts] allows you to use [Divine Sever].",
+      "Особый статус, который Зейн накладывает на врагов, пробудившись как [Deity of Niava]. Разрушение [Soul Rifts] позволяет использовать [Divine Sever].",
   },
   "Soul Rifts": {
     title: "Soul Rift",
     description:
-      "A special status applied to enemies by Zayne while awakened as [Deity of Niava]. Shattering [Soul Rifts] allows you to use [Divine Sever].",
+      "Особый статус, который Зейн накладывает на врагов, пробудившись как [Deity of Niava]. Разрушение [Soul Rifts] позволяет использовать [Divine Sever].",
   },
   "Terminus Arrow": {
     title: "Terminus Arrow",
     description:
-      "A follow-up attack triggered when [Arrow Mark] is fully stacked.",
+      "Дополнительная атака, активируемая при полном накоплении [Arrow Mark].",
   },
   "Endbringer Arrow": {
     title: "Endbringer Arrow",
-    description: "Zayne’s Support Skill",
+    description: "Навык Поддержки Зейна",
   },
   "Divine Grip": {
     title: "Divine Grip",
-    description: "your Weapon",
+    description: "Твое оружие",
   },
   "Rupture Mark": {
     title: "Rupture Mark",
-    description: "Deals DMG equal to 83+44% ATK+4% of Max HP every 1s for 2s.",
+    description:
+      "Наносит урон, равный 83 + 44% от АТК + 4% от макс. здоровья, раз в 1 сек. в течение 2 сек.",
   },
   "Divine Slash": {
     title: "Divine Slash",
-    description: "Your Passive Skill",
+    description: "Твой Пассивный Навык",
   },
   "Divine Shackles": {
     title: "Divine Shackles",
@@ -387,21 +394,21 @@ export const glossaryRu = {
   Jadesunder: {
     title: "Jadesunder",
     description:
-      "When enemies in [Shattered Jade] state are hit by you or Zayne, they accumulate [Jadesunder Intention]. At max Jadesunder Intention, [Jadesunder] is triggered, dealing DMG to the enemies.",
+      "Когда вы или Зейн наносите удары по врагам в состоянии [Shattered Jade], они накапливают [Jadesunder Intention]. При максимальном [Jadesunder Intention] срабатывает [Jadesunder], нанося врагам урон.",
   },
   "Orchid Metamorphosis": {
     title: "Orchid Metamorphosis",
-    description: "Your Resonance Skill with Zayne.",
+    description: "Твой Навык Резонанса с Зейном",
   },
   "Piercing Rain": {
     title: "Piercing Rain",
     description:
-      "When using the weapon [Sacred Rainfall], after casting the Resonance Skill [Orchid Metamorphosis], the Resonance Skill will be replaced with [Piercing Rain].",
+      "При использовании оружия [Sacred Rainfall] после применения Навыка Резонанса [Orchid Metamorphosis] Навык Резонанса будет заменен на [Piercing Rain].",
   },
   "Shattered Jade": {
     title: "Shattered Jade",
     description:
-      "A special status applied to enemies hit by Resonance Skills. When enemies in [Shattered Jade] state are hit by you or Zayne, they accumulate [Jadesunder Intention]. At max Jadesunder Intention, [Jadesunder] is triggered, dealing DMG to the enemies.",
+      "Особый статус, который применяется к врагам, пораженным Навыками Резонанса. Когда вы или Зейн наносите удары по врагам в состоянии [Shattered Jade], они накапливают [Jadesunder Intention]. При максимальном [Jadesunder Intention] срабатывает [Jadesunder], нанося урон врагам.",
   },
   "Jadesunder Intention": {
     title: "Jadesunder Intention",
@@ -410,47 +417,47 @@ export const glossaryRu = {
   "Divine Prayer": {
     title: "Divine Prayer",
     description:
-      "A battle resource accumulated by you and Zayne during combat. Charged Attacks consume [Divine Prayer] to trigger [Eternal Sin], dealing additional AoE DMG.",
+      "Боевой ресурс, накопленный вами и Зейном во время боя. Заряженные атаки расходуют [Divine Prayer], активируя [Eternal Sin] и нанося дополнительный урон по области.",
   },
   "Eternal Sin": {
     title: "Eternal Sin",
     description:
-      "Triggered after using Charged Attacks to consume [Divine Prayer]. Deals damage to enemies within range.",
+      "Активируется после использования заряженных атак для поглощения [Divine Prayer]. Наносит урон врагам в радиусе действия.",
   },
   "Ward of Curses": {
     title: "Ward of Curses",
     description:
-      "A shield effect that Zayne applies to both you and himself when using a Support Skill",
+      "Эффект щита, который Зейн накладывает на себя и на тебя при использовании Навыка Поддержки.",
   },
   Reverberation: {
     title: "Reverberation",
     description:
-      "A status effect gained by you and Zayne after casting a Resonance Skill. Provides you both with various empowerment effects.",
+      "Эффект состояния, который вы и Зейн получаете после применения Навыка Резонанса. Дает вам обоим различные усиливающие эффекты.",
   },
   "Divine Favor": {
     title: "Divine Favor",
     description:
-      "An empowered state gained by activating [Ocean's Descent] when both [Ripple Breath] and [Raging Tide] are full.",
+      "Усиленное состояние, достигаемое при активации [Ocean's Descent], когда [Ripple Breath] и [Raging Tide] полностью заряжены.",
   },
   "Lightning Tide": {
     title: "Lightning Tide",
     description:
-      "Generated when a [Lightning Crystal] is activated. It deals DMG, activates other [Lightning Crystals] within range, and restores Energy Charge for you.",
+      "Выпадает при активации [Lightning Crystal]. Наносит урон, активирует другие [Lightning Crystals] в радиусе действия и восстанавливает твои заряды энергии.",
   },
   "Sea God Mark": {
     title: "Sea God Mark",
     description:
-      "A buff granted by Rafayel that enhances your next Charged Attack's DMG and makes you unstoppable for the entire duration of the attack. A while after [Sea God Mark] disappears, Rafayel will grant you [Sea God Mark].",
+      "Усиление, дарованное Рафаелем, которое увеличивает урон от вашей следующей заряженной атаки и делает тебя неостановимым на протяжении всей атаки. Через некоторое время после исчезновения [Sea God Mark] Рафаэль наделит вас [Sea God Mark].",
   },
   "Lightning Crystal": {
     title: "Lightning Crystal",
     description:
-      "When activated, restores 0.3 Energy Charge, reduces Active Skill cooldown by 3.3s, and generates [Lightning Tide]",
+      "При активации восстанавливает 0,3 ед. заряда энергии, сокращает время восстановления Активного Навыка на 3,3 сек. и создает [Lightning Tide].",
   },
   "Lightning Crystals": {
     title: "Lightning Crystal",
     description:
-      "When activated, restores 0.3 Energy Charge, reduces Active Skill cooldown by 3.3s, and generates [Lightning Tide]",
+      "При активации восстанавливает 0,3 ед. заряда энергии, сокращает время восстановления Активного Навыка на 3,3 сек. и создает [Lightning Tide].",
   },
   "Raging Tide": {
     title: "Raging Tide",
@@ -467,54 +474,56 @@ export const glossaryRu = {
   Faith: {
     title: "Faith",
     description:
-      "A battle resource gained by you, Rafayel, and [Sea Spirit] through basic attacks in combat. When full, [Heavenly Rain] will descend.",
+      "Боевой ресурс, который вы, Рафаэль и [Sea Spirit] получаете за базовые атаки в бою. Когда он полностью восстановится, выпадет [Heavenly Rain].",
   },
   "Heavenly Rain": {
     title: "Heavenly Rain",
     description:
-      "A miracle manifested by Rafayel in combat when [Faith] is full, which increases all allies's DMG and upgrades [Sea Spirit].",
+      "Чудо, которое Рафаэль совершает в бою, когда [Faith] полностью восстановлена. Оно увеличивает урон, наносимый всеми союзниками, и улучшает [Sea Spirit].",
   },
   "Sea Spirit": {
     title: "Sea Spirit",
     description:
-      "Summoned units deployed by you and Rafayel in battle. They automatically attack enemies.",
+      "Вызванные вами и Рафаэлем юниты, которые вступают в бой. Они автоматически атакуют врагов.",
   },
   "Sea Spirits": {
     title: "Sea Spirit",
     description:
-      "Summoned units deployed by you and Rafayel in battle. They automatically attack enemies.",
+      "Вызванные вами и Рафаэлем юниты, которые вступают в бой. Они автоматически атакуют врагов.",
   },
   "Surging Tides": {
     title: "Surging Tides",
-    description: "Your Resonance Skill with Rafayel.",
+    description: "Твой Навык Резонанса с Рафаэлем",
   },
   Beacon: {
     title: "Beacon",
     description:
-      "A special state that Rafayel periodically applies to enemies. Hitting affected enemies with Charged Attacks grants [Potential].",
+      "Особое состояние, которое Рафаэль периодически накладывает на врагов. При нанесении заряженных атак по пораженным врагам накапливается [Potential].",
   },
   Burn: {
     title: "Burn",
-    description: "DoT effect applied by you or Rafayel on enemies.",
+    description:
+      "Периодический урон (DoT), наложенный вами или Рафаэлем на врагов.",
   },
   Burns: {
     title: "Burn",
-    description: "DoT effect applied by you or Rafayel on enemies.",
+    description:
+      "Периодический урон (DoT), наложенный вами или Рафаэлем на врагов.",
   },
   "Deepsea Pursuit": {
     title: "Deepsea Pursuit",
     description:
-      "An empowered state that you and Rafayel enter when [Potential] is full.",
+      "Усиленное состояние, в которое вы с Рафаэлем переходите, когда [Potential] полностью восстанавливается.",
   },
   Potential: {
     title: "Potential",
     description:
-      "Gained by hitting enemies marked with [Beacon] using Charged attacks or by collecting [Fishtail Beacon]. When full, Rafayel uses [Searing Slash].",
+      "Выдается за нанесение ударов по врагам с отметкой [Beacon], используя заряженные атаки, или за сбор [Fishtail Beacon]. Когда шкала заполнена, Рафаэль использует [Searing Slash].",
   },
   "Searing Slash": {
     title: "Searing Slash",
     description:
-      "A powerful attack that Rafayel performs when [Potential] is full.",
+      "Мощная атака, которую Рафаэль проводит, когда [Potential] полностью заполнен.",
   },
   "Fishtail Beacon": {
     title: "Fishtail Beacon",
@@ -527,98 +536,99 @@ export const glossaryRu = {
   Tinctus: {
     title: "Tinctus",
     description:
-      "A special mark applied to enemies hit by specific attacks from you and Rafayel. It can be detonated to deal DMG when Active Skill, Resonance Skill, or Ardent Oath is released.",
+      "Особая метка, которая появляется на врагах, пораженных определенными вашими атаками и атаками Рафаэля. Ее можно взорвать, чтобы нанести урон, когда Активный Навык, Навык Резонанса или Пламенная Клятва применяются.",
   },
   Echo: {
     title: "Echo",
     description:
-      "An area created when using a Support Skill while [Harmony] is full.",
+      "Область, создаваемая при использовании Навыка Поддержки, когда шкала [Harmony] заполнена.",
   },
   Harmony: {
     title: "Harmony",
     description:
-      "A battle resource gained when you and Rafayel deal DMG. When full, using a Support Skill leaves behind an [Echo].",
+      "Боевой ресурс, получаемый, когда вы и Рафаэль наносите урон. При полном запасе этого ресурса использование Навыка Поддержки оставляет после себя [Echo].",
   },
   Aria: {
     title: "Aria",
-    description: "Rafayel’s Support Skill",
+    description: "Навык Поддержки Рафаэля",
   },
   "Flame Lily": {
     title: "Flame Lily",
     description:
-      "When you and Rafayel hit enemies, Rafayel will summon Flame Lilies that periodically deal DMG to enemies within range.",
+      "Когда вы с Рафаэлем наносите удары по врагам, Рафаэль призывает огненные лилии, которые периодически наносят урон по врагам в радиусе действия.",
   },
   "Flame Lilies": {
     title: "Flame Lily",
     description:
-      "When you and Rafayel hit enemies, Rafayel will summon Flame Lilies that periodically deal DMG to enemies within range.",
+      "Когда вы с Рафаэлем наносите удары по врагам, Рафаэль призывает огненные лилии, которые периодически наносят урон по врагам в радиусе действия.",
   },
   "Blood Essence": {
     title: "Blood Essence",
     description:
-      "A battle resource that you and Sylus accumulate outside of [Crimson Bond]. When full, it unlocks [Blood Pact]",
+      "Боевой ресурс, который вы с Сайлусом накапливаете вне [Crimson Bond]. Когда он полностью восполнен, открывается [Blood Pact]",
   },
   "Blood Pact": {
     title: "Blood Pact",
     description:
-      "A skill that can be used when the [Blood Essence] gauge is full.",
+      "Навык, который можно использовать, когда шкала [Blood Essence] заполнена.",
   },
   "Bloodrose Scent": {
     title: "Bloodrose Scent",
     description:
-      "An effect gained when you cast [Rose Scent] or [Bloodrose Rain]",
+      "Эффект, получаемый при использовании заклинаний [Rose Scent] или [Bloodrose Rain]",
   },
   "Bloodrose Seed": {
     title: "Bloodrose Seed",
     description:
-      "A special mark that Sylus applies to an enemy during [Crimson Bond]",
+      "Особая метка, которую Сайлус наносит противнику во время [Crimson Bond]",
   },
   Bloodrose: {
     title: "Bloodrose",
     description:
-      "When [Bloodrose Seed] blooms, it flourishes on the battlefield and can be consumed by [Underworld Rift].",
+      "Когда [Bloodrose Seed] прорастает, оно расцветает на поле боя и может быть поглощено [Underworld Rift].",
   },
   "Bloodrose(s)": {
     title: "Bloodrose",
     description:
-      "When [Bloodrose Seed] blooms, it flourishes on the battlefield and can be consumed by [Underworld Rift].",
+      "Когда [Bloodrose Seed] прорастает, оно расцветает на поле боя и может быть поглощено [Underworld Rift].",
   },
   Bloodroses: {
     title: "Bloodrose",
     description:
-      "When [Bloodrose Seed] blooms, it flourishes on the battlefield and can be consumed by [Underworld Rift].",
+      "Когда [Bloodrose Seed] прорастает, оно расцветает на поле боя и может быть поглощено [Underworld Rift].",
   },
   "Crimson Bond": {
     title: "Crimson Bond",
     description:
-      "An empowered state you and Sylus enter after casting [Blood Pact].",
+      "Усиленное состояние, в которое вы с Сайлусом переходите после применения [Blood Pact].",
   },
   "Crimson Void": {
     title: "Crimson Void",
-    description: "A new skill that Sylus gains during [Crimson Bond].",
+    description:
+      "Новый навык, который Сайлус получает во время [Crimson Bond].",
   },
   "Rose Mark": {
     title: "Rose Mark",
     description:
-      "Outside of [Crimson Bond], your Charged Attack consumes this effect on hit to trigger [Rose Thorns].",
+      "За пределами [Crimson Bond] ваша заряженная атака поглощает этот эффект при ударе, активируя [Rose Thorns].",
   },
   "Rose Thorns": {
     title: "Rose Thorns",
     description:
-      "An attack triggered when your Charged Attack hits and consumes [Rose Mark], or when Sylus's Crimson Void hits.",
+      "Атака, которая происходит, когда ваша заряженная атака наносит урон и поглощает [Rose Mark], или когда срабатывает [Crimson Void] Сайлуса.",
   },
   "Underworld Rift": {
     title: "Underworld Rift",
     description:
-      "You and Sylus summon thorns from the Underworld. During the summoning, you and Sylus become invincible, while enemy Weakness timers are paused and [Bloodrose Seed] growth is suspended. After the summoning ends, the thorns are detonated by a pillar of blood, dealing damage equal to 1458+778% ATK+3084% DEF to enemies within range. This damage is considered Basic Attack damage. [Underworld Rift] is not considered a Resonance Skill.",
+      "Вы с Сайлусом призываете шипы из Подземного мира. Во время призыва вы с Сайлусом становитесь неуязвимыми, а таймеры уязвимостей врагов приостанавливаются, как и рост [Bloodrose Seed]. После завершения призыва шипы взрываются, высвобождая столб крови, который наносит врагам в радиусе действия урон в размере 1458 + 778% от АТК + 3084% от защиты. Этот урон считается уроном от Базовых Атак. [Underworld Rift] не считается Навыком Резонанса.",
   },
   "Crimson Break": {
     title: "Crimson Break",
-    description: "Sylus’s Support Skill",
+    description: "Навык Поддержки Сайлуса",
   },
   "Crimson Malison": {
     title: "Crimson Malison",
-    description: "Your Weapon",
+    description: "Твое оружие",
   },
   "Bloodrose Rain": {
     title: "Bloodrose Rain",
@@ -635,48 +645,48 @@ export const glossaryRu = {
   "Abyssal Fury": {
     title: "Abyssal Fury",
     description:
-      "A special state gained when using [Wrath Judgment: Greed] by holding the Resonance Skill button. Attacks from you and Sylus consume HP to increase DMG dealt.",
+      "Особое состояние, достигаемое при использовании [Wrath Judgment: Greed] с удерживанием кнопки Навыка Резонанса. Атаки вас и Сайлуса расходуют здоровье, увеличивая наносимый урон.",
   },
   "Fiendish Claw": {
     title: "Fiendish Claw",
-    description: "Sylus's Support Skill.",
+    description: "Навык Поддержки Сайлуса",
   },
   "Life Sacrifice": {
     title: "Life Sacrifice",
-    description: "Your Active Skill when using the weapon [Fiend Reaper].",
+    description: "Ваш Активный Навык при использовании оружия [Fiend Reaper].",
   },
   "Wrath Judgment: Greed": {
     title: "Wrath Judgment: Greed",
     description:
-      "Your Resonance Skill with Sylus, activated by holding the Resonance Skill button.",
+      "Ваш Навык Резонанса с Сайлусом, который активируется при удерживании кнопки «Навык Резонанса».",
   },
   "Wrath Judgment": {
     title: "Wrath Judgment",
     description:
-      "Your Resonance Skill with Sylus, activated by pressing the Resonance Skill button.",
+      "Ваш Навык Резонанса с Сайлусом, который активируется при нажатии кнопки «Навык резонанса».",
   },
   "Fiend Reaper": {
     title: "Fiend Reaper",
-    description: "Your Weapon",
+    description: "Твое оружие",
   },
   "Abyssal Feast": {
     title: "Abyssal Feast",
     description:
-      "When you and Sylus hit enemies with Basic Attacks (except Charged Attacks), Active Skills, or Support Skills, recover some lost HP.",
+      "Когда вы с Сайлусом наносите врагам базовые (кроме заряженных) атаки, применяете Активные Навыки или Навыки Поддержки, вы восстанавливаете часть потерянного здоровья.",
   },
   "Dark Energy": {
     title: "Dark Energy",
     description:
-      "When you deal damage to enemies affected by [Devour Mark], there's a chance to drop [Dark Energy]. Collecting it restores a small amount of HP for both you and Sylus.",
+      "Когда вы наносите урон врагам, на которых наложена [Devour Mark], есть шанс получить [Dark Energy]. Собрав ее, вы и Сайлус восстанавливаете небольшое количество здоровья.",
   },
   "Devour Mark": {
     title: "Devour Mark",
     description:
-      "A mark applied to enemies hit by Resonance Skills and Support Skills that forces enemies to attack Sylus. Enemies with a [Devour Mark] enter a charge-up state when marked again. During the charge-up, additional DMG is dealt based on the total DMG from certain skills.",
+      "Метка, накладываемая на врагов, пораженных Навыком Резонанса и Навыком Поддержки, и заставляющая их атаковать Сайлуса. Враги с меткой [Devour Mark] переходят в состояние накопления заряда при повторном нанесении метки. Во время накопления заряда наносится дополнительный урон в зависимости от общего урона от определенных умений.",
   },
   "Shattering Burst": {
     title: "Shattering Burst",
-    description: "Sylus's Support Skill.",
+    description: "Навык Поддержки Сайлуса",
   },
   Synergy: {
     title: "Synergy",
@@ -684,41 +694,41 @@ export const glossaryRu = {
   },
   "Warflame Cleave": {
     title: "Warflame Cleave",
-    description: "Rafayel's Active Skill II while [Martial Soul] is active.",
+    description: "Активный Навык II Рафаэля, пока активна [Martial Soul].",
   },
   "Martial Fall": {
     title: "Martial Fall",
     description:
-      "A special attack that can be triggered while [Martial Soul] is active.",
+      "Особая атака, которую можно применить, пока активна [Martial Soul].",
   },
   "Vermilion Visage": {
     title: "Vermilion Visage",
     description:
-      "A bond that links you with Rafayel. It can be charged when fighting alongside the Vermilion Martial God.",
+      "Связь, которая объединяет вас с Рафаэлем. Ее можно усилить, сражаясь бок о бок с Vermilion Martial God.",
   },
   "Sundering Thrust": {
     title: "Sundering Thrust",
-    description: "Rafayel's Active Skill I while [Martial Soul] is active.",
+    description: "Активный Навык Рафаэля I, пока активна [Martial Soul].",
   },
   "Martial Intent": {
     title: "Martial Intent",
     description:
-      "Energy gained when your Charged Attack hits. When full, casting an Active Skill consumes all [Martial Intent] to enhance that skill.",
+      "Энергия, получаемая при нанесении заряженной атаки. При полном заряде активация Активного Навыка расходует все [Martial Intent] для усиления этого навыка.",
   },
   "Martial Soul": {
     title: "Martial Soul",
     description:
-      "A special state entered after casting [Martial God's Descent].",
+      "Особое состояние, переход в которое происходит после применения [Martial God's Descent].",
   },
   "Vermilion Flare": {
     title: "Vermilion Flare",
     description:
-      "A resource accumulated by Rafayel during combat while [Martial Soul] is active. Can be used to cast [Warflame Cleave].",
+      "Ресурс, накапливаемый Рафаэлем во время боя, пока активна [Martial Soul]. Может быть использован для применения [Warflame Cleave].",
   },
   "Ashen Duskfall": {
     title: "Ashen Duskfall",
     description:
-      "A special attack that can be triggered while [Martial Soul] is active.",
+      "Особая атака, которую можно применить, пока активна [Martial Soul].",
   },
   Suppression: {
     title: "Suppression",
@@ -744,7 +754,7 @@ export const glossaryRu = {
   Bloom: {
     title: "Bloom",
     description:
-      "Дополнительный эффект атаки, срабатывающий при последнем ударе вашей базовой атаки, пока активна [Stellar Power].",
+      "Дополнительный эффект атаки, срабатывающий при последнем ударе твоей базовой атаки, пока активна [Stellar Power].",
   },
   "Royal Proxy": {
     title: "Royal Proxy",
@@ -778,7 +788,7 @@ export const glossaryRu = {
   },
   "Darkling Dominion": {
     title: "Darkling Dominion",
-    description: `Ваш Активный Навык. Он заменяет предыдущий Активный Навык.
+    description: `Твой Активный Навык. Он заменяет предыдущий Активный Навык.
 `,
   },
   "Radiant Union": {

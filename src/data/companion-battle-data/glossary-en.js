@@ -95,6 +95,10 @@ export const glossaryEn = {
     title: "Netherseal Slash",
     description: "Caleb's Support Skill",
   },
+  Azuregaze: {
+    title: "Azuregaze",
+    description: "Your weapon.",
+  },
   "Paired Knot": {
     title: "Paired Knot",
     description:
@@ -248,17 +252,17 @@ export const glossaryEn = {
   "Darknight Coronation": {
     title: "Darknight Coronation",
     description:
-      "Additional skill with cooldown 30s. After casting it, you and Xavier enter the [Darknight Reign] state for 9s",
+      "New button. After casting it, you and Xavier enter the [Darknight Reign] state for 9s",
   },
   "Lumenflora Stamen": {
     title: "Lumenflora Stamen",
     description:
-      "Additional skill with cooldown 30s. After casting it, you and Xavier enter the [Darknight Reign] state for 9s",
+      "Charges that accumulate when you use your Active Skill outside of the [Darknight Reign] state. You can accumulate up to three charges. Each charge reduces the cooldown of your Active Skill while in the [Darknight Reign] state.",
   },
   "Lumenflora Stamens": {
     title: "Lumenflora Stamen",
     description:
-      "Additional skill with cooldown 30s. After casting it, you and Xavier enter the [Darknight Reign] state for 9s",
+      "Charges that accumulate when you use your Active Skill outside of the [Darknight Reign] state. You can accumulate up to three charges. Each charge reduces the cooldown of your Active Skill while in the [Darknight Reign] state.",
   },
   "The Chosen One's Blessing": {
     title: "The Chosen One's Blessing",
