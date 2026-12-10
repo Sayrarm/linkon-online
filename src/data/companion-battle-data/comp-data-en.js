@@ -319,9 +319,9 @@ Xavier charges his sword and attacks multiple times, dealing 300+400% ATK DMG in
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2103_03.png",
     resonanceSkillText: `
-Wield a sword and resonate with light to summon a Radiant Blade.
-Radiant Blade: When active, it attacks enemies within a large area and deals AoE DMG equal to 641+854% ATK and 1 [Protocore DMG]. A [Luminescent Field] is also deployed providing allied units within [Luminescent Field] a 10% ATK bonus.
-If Radiant Blade breaks the enemy's shield, extra DMG of the team will boost by 20%, lasting for 10s.
+Wield a sword and resonate with light to summon a [Radiant Blade].
+[Radiant Blade]: When active, it attacks enemies within a large area and deals AoE DMG equal to 641+854% ATK and 1 [Protocore DMG]. A [Luminescent Field] is also deployed providing allied units within [Luminescent Field] a 10% ATK bonus.
+If [Radiant Blade] breaks the enemy's shield, extra DMG of the team will boost by 20%, lasting for 10s.
         `,
     ardentOath: "Galactic Pulse",
     ardentOathCost: "100% Oath Energy",

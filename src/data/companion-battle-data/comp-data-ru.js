@@ -310,68 +310,67 @@ Empowered Radiant Chorus: Тень Жизни расширяет радиус а
     supportSkillCooldown: "10 sec.",
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2103_02.png",
     supportSkillText: `
-Xavier charges his sword and attacks multiple times, dealing 300+400% ATK DMG in a large area.
-[Empowered] Starlight Storm: DMG is increased, dealing 347+462% ATK DMG and recharging 6% of Ardent Oath.
+Ксавье взмахивает мечом и наносит несколько ударов, нанося 300 + 400% урона от АТК по большой области.
+[Empowered] Starlight Storm: урон увеличен до 347 + 462% от АТК и заряжает 6% Пламенной Клятвы.
         `,
     resonanceSkill: "Luminescent Field",
     resonanceSkillCooldown: "15 sec.",
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2103_03.png",
     resonanceSkillText: `
-Wield a sword and resonate with light to summon a Radiant Blade.
-Radiant Blade: When active, it attacks enemies within a large area and deals AoE DMG equal to 641+854% ATK and 1 [Protocore DMG]. A [Luminescent Field] is also deployed providing allied units within [Luminescent Field] a 10% ATK bonus.
-If Radiant Blade breaks the enemy's shield, extra DMG of the team will boost by 20%, lasting for 10s.
+Вооружитесь мечом и резонируйте со светом, чтобы призвать [Radiant Blade].
+[Radiant Blade]: в активном состоянии атакует врагов в большой области и наносит урон по площади, равный 641 + 854% от АТК и 1 [Protocore DMG]. Также активируется [Luminescent Field], которое дает союзным юнитам в радиусе действия [Luminescent Field] бонус к АТК в размере 10%.
+Если [Radiant Blade] пробивает щит врага, дополнительный урон команды увеличивается на 20% на 10 секунд.
         `,
     ardentOath: "Galactic Pulse",
     ardentOathCost: "100% Oath Energy",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2103_04.png",
     ardentOathText: `
-You and Xavier brandish a blade and attack together, dealing massive DMG equal to 1440+1920% of your combined ATK.
+Вы с Ксавье одновременно взмахиваете клинками и наносите огромный урон, равный 1440 + 1920% от вашей суммарной АТК.
         `,
     passiveSkill: "Radiant Star",
     passiveSkillImg: "../assets/battle-icons/a2_skill_st_2103_01.png",
     passiveSkillText: `
-When you use an Active Skill to score a hit while inside [Luminescent Field], [Luminescent Resonance] is triggered. 
-[Luminescent Resonance]: Resonate with light and unleash an attack around yourself, dealing AoE DMG equal to 150+200% ATK.
+Когда вы используете Активный Навык, чтобы нанести удар, находясь внутри [Luminescent Field], активируется [Luminescent Resonance]. 
+[Luminescent Resonance]: резонируйте со светом и наносите урон по площади, равный 150 + 200% от АТК.
         `,
     basicAttack: "Slicing Light",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1904_02_ST_2103.png",
     basicAttackText: `
-Wield the Sword for a multi-hit combo.
-First Strike: 60+80% ATK DMG 
-Second Strike: 60+80% ATK DMG 
-Third Strike: 72+96% ATK DMG 
-Fourth Strike: 96+129% ATK DMG
-
-Charged Attack will unleash a single forward slash, inflicting AoE DMG equal to 118+157% ATK.
+Используйте меч для нанесения нескольких ударов подряд.
+Первый удар: 60 + 80% урона от АТК.
+Второй удар: 60 + 80% урона от АТК.
+Третий удар: 72 + 96% урона от АТК.
+Четвертый удар: 96 + 129% урона от АТК.
+Заряженная атака наносит один рубящий удар вперед, нанося урон по области в размере 118 + 157% от АТК.
         `,
     activeSkill: "Shining Blade's Swadow",
     activeSkillCooldown: "10 sec.",
     activeSkillCost: "1 energy charge",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1904_03_ST_2103.png",
     activeSkillText: `
-After a brief charge-up, lunge forward and unleash a slashing attack on the enemies ahead, dealing AoE DMG of 341+455% ATK.
+После короткой подготовки сделайте выпад вперед и нанесите рубящий удар по врагам впереди, нанося урон по области в размере 341 + 455% от АТК.
         `,
     passiveMCSkill: "Song of Light",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1904_01_ST_2103.png",
     passiveMCText: `
-[Luminescent Resonance] recovers 0.35 [Energy Charge] for each enemy hit.
+[Luminescent Resonance] восстанавливает 0,35 [Energy Charge] за каждое попадание по врагу.
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG. 
-When fighting together with Lightseeker, your Active Skill DMG is increased by 25%.        
+Команда наносит на 8% больше урона и получает на 8% меньше урона. 
+При совместном использовании с Искателем Света (Xavier: Lightseeker) урон от вашего Активного Навыка увеличивается на 25%.    
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%. 
-When fighting alongside Lightseeker, each time [Luminescent Resonance] triggers, [Radiant Blade]'s duration is extended by 2s.
+Увеличивает заряд Пламенной Клятвы на 20%. 
+При сражении вместе с Искателем Света (Xavier: Lightseeker) каждый раз, когда срабатывает [Luminescent Resonance], время действия [Radiant Blade] увеличивается на 2 секунды.
         `,
     eidolon2: `
-Energy Charge limit is raised by 1. 
-When you and Lightseeker are in [Luminescent Field], take 10% less DMG and gain increased Interruption Resistance.
+Предел запаса зарядов энергии увеличен на 1. 
+Когда вы и Искатель Света (Xavier: Lightseeker) находитесь внутри [Luminescent Field], вы получаете на 10% меньше урона и повышается устойчивость к прерываниям.
         `,
     eidolon3: `
-Increases team DMG by 8%. 
-When fighting together with Lightseeker in the [Luminescent Field] and hitting enemies with a Charged Attack, the cooldown of your Active Skill will be reduced by 2s.
+Команда наносит на 8% больше урона. 
+При совместном использовании с Искателем Света (Xavier: Lightseeker) внутри [Luminescent Field] и нанесении врагам заряженных атак время восстановления вашего Активного Навыка сокращается на 2 секунды.
         `,
   },
   {
@@ -384,28 +383,28 @@ When fighting together with Lightseeker in the [Luminescent Field] and hitting e
     supportSkillCooldown: "10 sec.",
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2104_02.png",
     supportSkillText: `
-With his ribbon of light, Xavier speedily seals off the area, dealing DMG equal to 306+408% of his ATK to all enemies in range. 
-[Empowered] Refulgent Shadow: Attack attempts are further increased, dealing DMG equal to 396+528% of Xavier's ATK. The final segment of attacks inflicts Immobilized on the units hit.
+С помощью своей световой ленты Ксавье быстро перекрывает доступ в локацию, нанося урон в размере 306 + 408% от своей АТК всем врагам в радиусе действия. 
+[Empowered] Refulgent Shadow: количество попыток атаки увеличивается, урон составляет 396 + 528% от АТК Ксавье. Последняя серия атак обездвиживает пораженных противников.
         `,
     resonanceSkill: "Refulgent Onsaulght",
     resonanceSkillCooldown: "15 sec.",
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2104_03.png",
     resonanceSkillText: `
-You quickly attack the enemy, dealing 1 [Protocore DMG]. Xavier then chases down the enemy for a follow-up attack, dealing 726+968% ATK DMG.       
+Вы быстро атакуете врага, нанося 1 [Protocore DMG]. Затем Ксавье преследует врага, чтобы нанести повторный удар, наносящий 726 + 968% урона от АТК.
         `,
     ardentOath: "Refulgent Resonantia",
     ardentOathCost: "100% Oath Energy",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2104_04.png",
     ardentOathText: `
-Your Evol resonates with Xavier's. You gather the energy from the Protofield and work together to perform a powerful slash that deals DMG equal to 1200+1600% ATK DMG. 
+Ваш Эвол резонирует с Эволом Ксавье. Вы собираете энергию из Протополя и вместе наносите мощный удар, который наносит урон в размере 1200 + 1600% от АТК.
         `,
     passiveSkill: "Light Amplification",
     passiveSkillImg: "../assets/battle-icons/a2_skill_st_2104_01.png",
     passiveSkillText: `
-When your Active Skill or Resonance Skill hits an enemy, one stack of Transmitted Light is applied to the enemy and lasts for 8s.
-When Transmitted Light is active your and Xavier's Basic Attacks will increase the number of stacks. Upon reaching 6 stacks, Transmitted Light is removed, and the enemy will be immobilized for 4s. The immobilized enemy will take 20% more DMG.
-Transmitted Light cannot be inflicted on the enemy while it is immobilized.   
+Когда ваш Активный Навык или Навык Резонанса поражает врага, на него накладывается один стак Проникающего света, который действует 8 секунд.
+Пока действует Проникающий свет, ваши базовые атаки и атаки Ксавье увеличивают количество стаков. При достижении 6 стаков Проникающий свет исчезает, а враг обездвиживается на 4 секунды. Обездвиженный враг получает на 20% больше урона.
+Проникающий свет не может быть применен к обездвиженному врагу.
         `,
   },
   {
@@ -418,28 +417,28 @@ Transmitted Light cannot be inflicted on the enemy while it is immobilized.
     supportSkillCooldown: "10 sec.",
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2105_02.png",
     supportSkillText: `
-Xavier leaps into the air and unleashes a sword energy wave, dealing 340 + 453% AoE DMG.
-[Empowered] Paper Blade: The sword energy explodes, causing an additional 90 + 120% ATK DMG.
+Ксавье подпрыгивает и выпускает волну энергии меча, наносящую 340 + 453% урона по области.
+[Empowered] Paper Blade: энергия меча взрывается, нанося дополнительный урон по в размере 90 + 120% от АТК.
         `,
     resonanceSkill: "Fluttering Fireflies",
     resonanceSkillCooldown: "18 sec.",
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2105_03.png",
     resonanceSkillText: `
-You and Xavier dash forward to the enemy, performing three rapid thrusts, dealing a total of 739 + 986% ATK DMG. On the third thrust, an additional 1 point of [Protocore DMG] is inflicted.       
+Вы с Ксавье бросаетесь на врага и наносите три быстрых удара, в общей сложности наносящих 739 + 986% урона от АТК. При третьем ударе наносится дополнительный урон в размере 1 единицы [Protocore DMG].       
         `,
     ardentOath: "Starry Wish",
     ardentOathCost: "100% Oath Energy",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2105_04.png",
     ardentOathText: `
-You resonate with Xavier's Evol.
-Harnessing the power of memories for each other, you two launch a combined attack. Together, you pierce through the enemy, dealing a substantial DMG of 1200 + 1600% ATK.
+Вы резонируете с Эволом Ксавье.
+Используя силу воспоминаний друг друга, вы проводите совместную атаку. Вместе вы сокрушаете врага, нанося значительный урон в размере 1200 + 1600 % от АТК.
         `,
     passiveSkill: "Rainfall Shield",
     passiveSkillImg: "../assets/battle-icons/a2_skill_st_2105_01.png",
     passiveSkillText: `
-When you and Xavier hit an enemy, you recover a small amount of Sword Intent. Additionally, a shield is generated, granting immunity to the next control effect when taking damage, along with 50% DMG reduction. Your attacks deal 100% ATK DMG to enemies and provide additional recovery of Sword Intent. (The shield triggers every 10s.)
-When you unleash a Resonance Skill, you immediately gain a big amount of Sword Intent and enter the Energetic state. The Energetic state consumes Sword Intent and enhances your ATK DMG. The higher the target's HP, the more DMG you inflict, up to a maximum increase of 30%. This state persists until all Sword Intent is consumed.   
+Когда вы с Ксавье наносите удар по врагу, вы восстанавливаете небольшое количество Настроя Меча. Кроме того, создается щит, который при получении урона дает иммунитет к следующему эффекту контроля, а также снижает получаемый урон на 50%. Ваши атаки наносят врагам 100% урона от АТК и дополнительно восстанавливают Настрой Меча. (Щит активируется каждые 10 секунд.)
+Когда вы применяете Навык Резонанса, вы мгновенно получаете большое количество Настроя Меча и переходите в состояние Энергия. Состояние Энергия расходует Настрой Меча и увеличивает ваш урон от АТК. Чем выше уровень здоровья цели, тем больше урона вы наносите, вплоть до максимального увеличения на 30%. Это состояние сохраняется до тех пор, пока не будет израсходован весь Настрой Меча.
         `,
   },
   {
@@ -452,27 +451,27 @@ When you unleash a Resonance Skill, you immediately gain a big amount of Sword I
     supportSkillCooldown: "10 sec.",
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2101_02.png",
     supportSkillText: `
-Xavier disappears briefly before reappearing and attacking the enemy multiple times. After he gathers energy, he forces the enemy into the air and deals AoE DMG equal to 330+440% ATK.
-[Empowered] Hidden Star: Number of attacks increases, dealing 420+560% ATK DMG.
+Ксавье ненадолго исчезает, а затем появляется снова и несколько раз атакует врага.  Набравшись сил, он подбрасывает врага в воздух и наносит урон по площади, равный 330 + 440% от АТК. 
+[Empowered] Hidden Star: количество атак увеличивается, урон составляет 420 + 560% от АТК.
         `,
     resonanceSkill: "Stella Sequor",
     resonanceSkillCooldown: "15 sec.",
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2101_03.png",
     resonanceSkillText: `
-Xavier teleports to the target's location and enters a charging state before joining you to stab enemies with a lightblade, dealing 318+424% ATK DMG and 1 [Protocore DMG].
-When using this Resonance Skill, you and Xavier gain a 20% ATK buff for 8s.      
+Ксавье телепортируется к цели и переходит в режим накопления энергии, после чего присоединяется к вам, чтобы пронзить врагов световым клинком, нанося 318 + 424% урона от атаки и 1 [Protocore DMG].
+При использовании этого Навыка Резонанса вы и Ксавье получаете усиление атаки на 20% на 8 секунд.
         `,
     ardentOath: "Supernova",
     ardentOathCost: "100% Oath Energy",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2101_04.png",
     ardentOathText: `
-Your Evol resonates with Xavier's. You gather the energy from the Protofield and work together to perform a powerful slash that deals DMG equal to 1200+1600% of your combined ATK.
+Ваш Эвол резонирует с Эволом Ксавье. Вы собираете энергию из Протополя и вместе наносите мощный удар, который наносит урон в размере 1200 + 1600% от вашей суммарной АТК.
         `,
     passiveSkill: "Shattered Star",
     passiveSkillImg: "../assets/battle-icons/a2_skill_st_2101_01.png",
     passiveSkillText: `
-Your and Xavier's CRIT Rate increases by 7%.    
+Ваш с Ксавье Крит. Шанс увеличивается на 7%.
         `,
   },
   {
