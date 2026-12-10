@@ -178,6 +178,10 @@ export const glossaryEn = {
     description:
       "When using the weapon [Awakened Vitality], hold down the Active Skill button to charge. This generates two [Quantum Clusters] at regular intervals.",
   },
+  "Awakened Vitality": {
+    title: "Awakened Vitality",
+    description: "Your weapon",
+  },
   "Quantum Stasis": {
     title: "Quantum Stasis",
     description:

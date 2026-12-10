@@ -1689,7 +1689,8 @@ You create an energy field centered on the enemy. Caleb rises into the air and c
     ardentOathImg: "../assets/battle-icons/a2_skill_fy_2402_04.png",
     ardentOathText: `
 Caleb empowers his mech and joins forces with you to control it to attack enemies. After activating [Synced Awakening], you and Caleb enter [Ultimate Synced State] and become invincible for 12s.
-During [Ultimate Synced State], hold Basic Attack to continuously attack enemies. Additionally, [Stasis Particles] will be cleared and replaced by [Synced Particles]. Your basic attacks restore [Synced Particles] when they hit enemies. When [Synced Particles] are full, they are immediately consumed to unleash a [Synced Strike].[Synced Strike]: Creates an energy field at the target location that pulls in nearby enemies, then launches an attack at the center, dealing 380+500% ATK DMG to enemies in range.
+During [Ultimate Synced State], hold Basic Attack to continuously attack enemies. Additionally, [Stasis Particles] will be cleared and replaced by [Synced Particles]. Your basic attacks restore [Synced Particles] when they hit enemies. When [Synced Particles] are full, they are immediately consumed to unleash a [Synced Strike].
+[Synced Strike]: Creates an energy field at the target location that pulls in nearby enemies, then launches an attack at the center, dealing 380+500% ATK DMG to enemies in range.
 During [Ultimate Synced State], all damage dealt by your and Caleb's attack is considered [Oath DMG] and will trigger critical hits.
 You start with 15% of [Oath Energy].        
         `,
@@ -1704,7 +1705,7 @@ Each [Stasis Particle] consumed restores a small amount of [Energy Charge] and i
     basicAttack: "Nulledge Flash",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1903_01_fy_2402.png",
     basicAttackText: `
-Wield Awakened Vitality to start a combo up to 4 hits.
+Wield [Awakened Vitality] to start a combo up to 4 hits.
 First Strike: 77+103% ATK DMG 
 Second Strike: 74+99% ATK DMG 
 Third Strike: 109+145% ATK DMG 

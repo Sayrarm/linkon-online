@@ -182,6 +182,11 @@ export const glossaryRu = {
     description:
       "При использовании оружия [Awakened Vitality] удерживайте кнопку Активного Навыка, чтобы зарядить его. Это позволяет регулярно создавать два [Quantum Clusters].",
   },
+  "Awakened Vitality": {
+    title: "Awakened Vitality",
+    description:
+      "Твое оружие",
+  },
   "Quantum Stasis": {
     title: "Quantum Stasis",
     description:
