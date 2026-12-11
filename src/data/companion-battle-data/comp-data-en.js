@@ -1193,14 +1193,14 @@ Abysswalker's [Searing Slash] deals 150% more DMG. When triggering [Beacon] addi
     supportSkillImg: "../assets/battle-icons/a2_skill_ry_2505_02.png",
     supportSkillText: `
 Rafayel forces the enemy into the air, then kicks them to the ground, dealing 194+258% ATK DMG and inflicting [Tinctus] on them.
-[Empowered] Swirling Colors: Rafayel inflicts 259+345% ATK additional DMG and 2 stacks of Tinctus on the enemy.
+[Empowered] Swirling Colors: Rafayel inflicts 259+345% ATK additional DMG and 2 stacks of [Tinctus] on the enemy.
         `,
     resonanceSkill: "Illuminating Strength",
     resonanceSkillCooldown: "15 sec.",
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ry_2505_03.png",
     resonanceSkillText: `
-Rafayel and you work together to perform a series of attacks, dealing 922+1229% ATK DMG and 1 Protocore DMG to enemies.       
+Rafayel and you work together to perform a series of attacks, dealing 922+1229% ATK DMG and 1 [Protocore DMG] to enemies.       
         `,
     ardentOath: "Dazzling Kaleidoscope",
     ardentOathCost: "100% Oath Energy",
@@ -1211,7 +1211,7 @@ Your and Rafayel's Evol work together to unleash a powerful slash, dealing massi
     passiveSkill: "Gilded Tinctus",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2505_01.png",
     passiveSkillText: `
-Certain attacks from you and Rafayel will inflict Tinctus on the enemy, up to 5 stacks.
+Certain attacks from you and Rafayel will inflict [Tinctus] on the enemy, up to 5 stacks.
 Active Skills, Resonance Skills, or Ardent Oaths that hit an enemy marked with Tinctus will detonate stack(s), dealing ATK DMG based on the number of stacks and restoring you and your Companion's HP. When 5 stacks are detonated, the enemy's DEF will be reduced by 20% for 5s.
 1 Stack: 23+30% ATK DMG 
 2 Stacks: 60+80% ATK DMG 
@@ -1271,7 +1271,7 @@ The Scarlet Shade will deal AoE DMG equal to 84+112% ATK and inflict Burn upon d
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ry_2501_03.png",
     resonanceSkillText: `
-You ignite every active [Flame Lily] left by Rafayel and deal 1 Protocore DMG to all enemies. Each Flame Lily deals AoE DMG equal to 188+250% of your ATK while also inflicting Burn. Each restored Flame Lily increases your ATK by 5% for 8s.       
+You ignite every active [Flame Lily] left by Rafayel and deal 1 [Protocore DMG] to all enemies. Each Flame Lily deals AoE DMG equal to 188+250% of your ATK while also inflicting Burn. Each restored Flame Lily increases your ATK by 5% for 8s.       
         `,
     ardentOath: "Searing Motif",
     ardentOathCost: "100% Oath Energy",
