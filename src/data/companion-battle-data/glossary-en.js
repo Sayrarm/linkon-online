@@ -51,7 +51,7 @@ export const glossaryEn = {
   "Azure Ballad": {
     title: "Azure Ballad",
     description:
-      "Cooldown is 3.1s. When this skill is replaced, the cooldown begins at 1s. Costs 1 Energy Charge to cast, throwing Azuregaze to deal AoE DMG equal to 671+358% ATK+32.2% of Max HP. The resonating chime of Azuregaze in the air activates [Yin-Yang Rift] throughout its duration. When [Azure Ballad] activates [Yin-Yang Rift], the next [Azure Ballad] will not cost Energy Charge. This effect lasts until the current [Yin-Yang Union] ends.",
+      "Your Active Skill while the [Yin-Yang Union] state is active.",
   },
   "Netherseal Slash: Empowered": {
     title: "Netherseal Slash: Empowered",
@@ -59,8 +59,7 @@ export const glossaryEn = {
   },
   "Spectral Slash": {
     title: "Spectral Slash",
-    description:
-      "Caleb wields Netherseal to slash enemies, dealing DMG equal to 296+158% ATK+14.2% of Max HP. Cooldown: 3.1s. If used while under [Yin-Yang Union] state, Netherseal tears open a [Yin-Yang Rift]. Caleb is unstoppable for the skill's duration.",
+    description: "Caleb’s Support Skill while in the [Yin‑Yang Union] state.",
   },
   "Soulguide Bell": {
     title: "Soulguide Bell",

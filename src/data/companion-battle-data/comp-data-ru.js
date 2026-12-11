@@ -1576,42 +1576,44 @@ After you stop dealing DMG for 3s. [Synergy] will start to decrease.
     weaponName: "Azuregaze",
     specialityMC: "DPS | Sustained | Single-target",
     supportSkill: "Netherseal Slash",
-    supportSkillCooldown: "9 sec.",
+    supportSkillCooldown: "9 cек.",
     supportSkillImg: "../assets/battle-icons/support-skill.png",
     supportSkillText: `
-Caleb wields Netherseal and charges toward enemies, dealing DMG equal to 336+179% ATK+16.2% of Max HP and applying half a [Bingdi Lotus] to targets hit (prioritizing the missing half). Caleb is unstoppable throughout the skill. 
-Netherseal Slash: [Empowered]: Deals increased damage equal to 585+312% ATK+28.1% of Max HP.
-During [Yin-Yang Union], [Netherseal Slash] becomes the Support Skill [Spectral Slash], and [Netherseal Slash: Empowered] cannot be triggered.
-[Spectral Slash]: Caleb wields Netherseal to slash enemies, dealing DMG equal to 296+158% ATK+14.2% of Max HP. Cooldown: 3.1s. If used while under [Yin-Yang Union] state, Netherseal tears open a [Yin-Yang Rift]. Caleb is unstoppable for the skill's duration.
+Калеб использует Печать преисподней и устремляется к врагам, нанося урон в размере 336 + 179% от АТК + 16,2% от макс. здоровья и накладывая на пораженные цели половину эффекта [Bingdi Lotus] (в приоритете недостающая половина). Калеба невозможно остановить на протяжении действия навыка.  
+Netherseal Slash [Empowered]: наносит повышенный урон в размере 585 + 312% от АТК + 28,1% от макс. здоровья. 
+
+Во время действия [Yin-Yang Union], [Netherseal Slash] становится Навыком Поддержки [Spectral Slash], а [Netherseal Slash: Empowered] не может быть активирован. 
+[Spectral Slash]: Калеб использует Печать преисподней, чтобы нанести удар по врагам, нанося урон в размере 296 + 158% от АТК + 14,2% от макс. здоровья. Время восстановления: 3,1 с. Если использовать навык в состоянии [Yin-Yang Union], Печать преисподней создает [Yin-Yang Rift]. Калеба невозможно остановить на протяжении действия навыка.
         `,
     resonanceSkill: "Soulguide Bell",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/resonance-skill.png",
     resonanceSkillText: `
-Caleb swings Netherseal as you twirl gracefully into his arms. Together, you ring the Soulguide Bell, pulling in enemies and dealing total AoE DMG equal to 1361+725% ATK+65.3% of Max HP and 1 [Protocore DMG].
-When casting [Soulguide Bell], [Yin-Yang Cycle]'s cooldown is reduced by 3s.
+Калеб взмахивает Печатью преисподней, и вы грациозно падаете в его объятия. Вместе вы звоните в Колокол Проводника душ, притягивая врагов и нанося общий урон по области, равный 1361 + 725% от АТК + 65,3% от макс. здоровья и 1 [Protocore DMG]. 
+При использовании [Soulguide Bell] время восстановления [Yin-Yang Cycle] сокращается на 3 секунды.
         `,
     ardentOath: "Fate Unforgotten",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/ardent-oath.png",
     ardentOathText: `
-As you embrace, a lotus from the nether realm blooms to its fading splendor. Caleb draws upon the power of the nether realm to resonate with you, dealing total damage equal to 1800+960% ATK+86% of Max HP.
-During [Fate Unforgotten], you can perform [Dustbreak] 3 times. Each [Dustbreak] triggered at the correct timing restores 5% of Max HP to both you and Caleb after the skill ends. If all 3 [Dustbreaks] are triggered at the correct timing, you both gain 20% DMG Reduction for 15s after the skill ends.
-When [Yin-Yang Rift] appears, 2% Oath Energy is restored. This effect is not affected by Oath Recovery Boost.
+Когда вы заключаете друг друга в объятия, лотос из потустороннего мира расцветает во всем своем увядающем великолепии. Калеб черпает силу потустороннего мира, чтобы слиться с вами, нанося общий урон в размере 1800 + 960% от АТК + 86% от макс. здоровья. 
+Во время действия [Fate Unforgotten] вы можете использовать [Dustbreak] 3 раза. Каждый [Dustbreak], активированный в нужный момент, восстанавливает 5% от макс. здоровья вам и Калебу после окончания действия навыка. Если все 3 [Dustbreak] активированы в нужный момент, вы оба получаете снижение получаемого урона на 20% на 15 сек. после окончания действия навыка. 
+
+Когда появляется [Yin-Yang Rift], восстанавливается 2% энергии Клятвы (этот эффект не может быть увеличен с помощью Oath Recovery Boost).
         `,
     passiveSkill: "Yin-Yang Crossing",
     passiveSkillImg: "../assets/battle-icons/passive-skill.png",
     passiveSkillText: `
-Upon entering combat, you'll gain [Yin-Yang Cycle]. Its cooldown starts at 33s. When casting [Yin-Yang Cycle], you and Caleb enter the [Yin-Yang Union] state. During [Yin-Yang Union], you become unstoppable. Some of Caleb's attacks are empowered, and his certain skills can tear open a [Yin-Yang Rift]. Your Active Skill becomes [Azure Ballad].  After [Yin-Yang Union] ends, the cooldown of [Yin-Yang Cycle] starts at 31s.
-[Yin-Yang Rift]: Can be activated by certain attacks. Upon activation, it summons a spectral hand to pull in enemies within range and deal DMG equal to 645+344% ATK+31% of Max HP. The Rift then closes immediately. Only one inactive [Yin-Yang Rift] can exist on the battlefield at a time.
-[Azure Ballad]: Cooldown is 3.1s. When this skill is replaced, the cooldown begins at 1s. Costs 1 Energy Charge to cast, throwing Azuregaze to deal AoE DMG equal to 671+358% ATK+32.2% of Max HP. The resonating chime of Azuregaze in the air activates [Yin-Yang Rift] throughout its duration. When [Azure Ballad] activates [Yin-Yang Rift], the next [Azure Ballad] will not cost Energy Charge. This effect lasts until the current [Yin-Yang Union] ends.
+Вступив в бой, вы активируете [Yin-Yang Cycle]. Время восстановления — 33 сек. При использовании [Yin-Yang Cycle] вы и Калеб переходите в состояние [Yin-Yang Union]. В состоянии [Yin-Yang Union] вас невозможно остановить. Некоторые атаки Калеба становятся более мощными, а его особые умения могут создавать [Yin-Yang Rift]. Вашим Активным Навыком становится [Azure Ballad]. После завершения [Yin-Yang Union] время восстановления [Yin-Yang Cycle] начинается с 31 сек.
+[Yin-Yang Rift]: может быть активирован определенными атаками. При активации он призывает призрачную руку, которая притягивает врагов в радиусе действия и наносит урон в размере 645 + 344% от АТК + 31% от макс. здоровья. Разлом сразу же закрывается. На поле боя может существовать только один неактивный [Yin-Yang Rift].
 
-While outside the [Yin-Yang Union] state, the final hit of your Basic Attack applies [Bingdi Lotus] to enemies hit. When your Active Skill hits, you gain [Lotus Seed]. When your Charged Attack hits, it consumes [Lotus Seed] to apply [Bingdi Lotus] to one of the targets hit (prioritizing the missing half). You can only carry one [Lotus Seed] at a time. While holding [Lotus Seed], you are unstoppable.
-[Bingdi Lotus]: consists of two halves, namely [Bingdi Lotus: Yin] and [Bingdi Lotus: Yang]. When applied, one is randomly selected. When both [Bingdi Lotus: Yin] and [Bingdi Lotus: Yang] are on the same enemy, they merge and bloom, dealing DMG equal to 491+262% ATK+23.6% of Max HP and restoring 0.5 Energy Charge. Each Bingdi Lotus bloom reduces [Yin-Yang Cycle]'s cooldown by 3s. This effect can trigger up to 7 times. Casting [Yin-Yang Cycle] resets this limit.
+[Azure Ballad]: время восстановления — 3,1 сек. При смене Активного Навыка время восстановления начинается с 1 с. Стоимость 1 заряд энергии, бросок [Azuregaze] наносит урон по области, равный 671 + 358% ATK + 32,2% от макс. здоровья. Резонирующий перезвон [Azuregaze] в воздухе активирует [Yin-Yang Rift] на все время его действия. Когда [Azure Ballad] активирует [Yin-Yang Rift], следующая [Azure Ballad] не будет стоить заряд энергии. Этот эффект действует до тех пор, пока не закончится текущее действие [Yin-Yang Union].
 
-When entering [Yin-Yang Union], all [Bingdi Lotus] on enemies and your [Lotus Seed] are cleared.
-When [Yin-Yang Union] ends, any inactive [Yin-Yang Rift] closes immediately, and your Active Skill and Support Skill start with 2s cooldown.  
+Когда вы находитесь вне состояния [Yin-Yang Union], заключительный удар вашей базовой атаки применяет [Bingdi Lotus] к пораженным врагам. Когда ваш Активный Навык срабатывает, вы получаете [Lotus Seed]. Когда ваша заряженная атака наносит удар, она расходует [Lotus Seed], чтобы нанести [Bingdi Lotus] на одну из пораженных целей (отдавая приоритет недостающей половине). Вы можете носить только одно [Lotus Seed] за раз. Пока вы держите в руках [Lotus Seed], вас невозможно остановить.
+[Bingdi Lotus]: состоит из двух половинок, а именно [ingdi Lotus: Yin] и [Bingdi Lotus: Yang]. При применении выбирается одна из них случайным образом. Когда [Bingdi Lotus: Yin] и [Bingdi Lotus: Yang] атакуют одного и того же врага, они сливаются и расцветают, нанося урон, равный 491 + 262% к АТК + 23,6% от макс. здоровья, и восстанавливая 0,5 заряда энергии. Каждое цветение лотоса Бинди уменьшает время восстановления [Yin-Yang Cycle] на 3 сек. Этот эффект может срабатывать до 7 раз. Использование [Yin-Yang Cycle] сбрасывает это ограничение.
+При вступлении в [Yin-Yang Union] все [Bingdi Lotus] на врагах и ваше [Lotus Seed] очищаются.
+Когда [Yin-Yang Union] заканчивается, любой неактивный [Yin-Yang Rift] немедленно закрывается, а ваши следующие Активный Навык и Навык Поддержки восстанавливаются через 2 сек.
         `,
     basicAttack: "Azure Cleave",
     basicAttackImg: "../assets/battle-icons/basic-attack.png",

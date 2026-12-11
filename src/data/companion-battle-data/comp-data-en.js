@@ -1582,7 +1582,8 @@ After you stop dealing DMG for 3s. [Synergy] will start to decrease.
     supportSkillImg: "../assets/battle-icons/support-skill.png",
     supportSkillText: `
 Caleb wields Netherseal and charges toward enemies, dealing DMG equal to 336+179% ATK+16.2% of Max HP and applying half a [Bingdi Lotus] to targets hit (prioritizing the missing half). Caleb is unstoppable throughout the skill. 
-Netherseal Slash: [Empowered]: Deals increased damage equal to 585+312% ATK+28.1% of Max HP.
+Netherseal Slash [Empowered]: Deals increased damage equal to 585+312% ATK+28.1% of Max HP.
+
 During [Yin-Yang Union], [Netherseal Slash] becomes the Support Skill [Spectral Slash], and [Netherseal Slash: Empowered] cannot be triggered.
 [Spectral Slash]: Caleb wields Netherseal to slash enemies, dealing DMG equal to 296+158% ATK+14.2% of Max HP. Cooldown: 3.1s. If used while under [Yin-Yang Union] state, Netherseal tears open a [Yin-Yang Rift]. Caleb is unstoppable for the skill's duration.
         `,
@@ -1600,6 +1601,7 @@ When casting [Soulguide Bell], [Yin-Yang Cycle]'s cooldown is reduced by 3s.
     ardentOathText: `
 As you embrace, a lotus from the nether realm blooms to its fading splendor. Caleb draws upon the power of the nether realm to resonate with you, dealing total damage equal to 1800+960% ATK+86% of Max HP.
 During [Fate Unforgotten], you can perform [Dustbreak] 3 times. Each [Dustbreak] triggered at the correct timing restores 5% of Max HP to both you and Caleb after the skill ends. If all 3 [Dustbreaks] are triggered at the correct timing, you both gain 20% DMG Reduction for 15s after the skill ends.
+
 When [Yin-Yang Rift] appears, 2% Oath Energy is restored. This effect is not affected by Oath Recovery Boost.
         `,
     passiveSkill: "Yin-Yang Crossing",
@@ -1607,6 +1609,7 @@ When [Yin-Yang Rift] appears, 2% Oath Energy is restored. This effect is not aff
     passiveSkillText: `
 Upon entering combat, you'll gain [Yin-Yang Cycle]. Its cooldown starts at 33s. When casting [Yin-Yang Cycle], you and Caleb enter the [Yin-Yang Union] state. During [Yin-Yang Union], you become unstoppable. Some of Caleb's attacks are empowered, and his certain skills can tear open a [Yin-Yang Rift]. Your Active Skill becomes [Azure Ballad].  After [Yin-Yang Union] ends, the cooldown of [Yin-Yang Cycle] starts at 31s.
 [Yin-Yang Rift]: Can be activated by certain attacks. Upon activation, it summons a spectral hand to pull in enemies within range and deal DMG equal to 645+344% ATK+31% of Max HP. The Rift then closes immediately. Only one inactive [Yin-Yang Rift] can exist on the battlefield at a time.
+
 [Azure Ballad]: Cooldown is 3.1s. When this skill is replaced, the cooldown begins at 1s. Costs 1 Energy Charge to cast, throwing Azuregaze to deal AoE DMG equal to 671+358% ATK+32.2% of Max HP. The resonating chime of Azuregaze in the air activates [Yin-Yang Rift] throughout its duration. When [Azure Ballad] activates [Yin-Yang Rift], the next [Azure Ballad] will not cost Energy Charge. This effect lasts until the current [Yin-Yang Union] ends.
 
 While outside the [Yin-Yang Union] state, the final hit of your Basic Attack applies [Bingdi Lotus] to enemies hit. When your Active Skill hits, you gain [Lotus Seed]. When your Charged Attack hits, it consumes [Lotus Seed] to apply [Bingdi Lotus] to one of the targets hit (prioritizing the missing half). You can only carry one [Lotus Seed] at a time. While holding [Lotus Seed], you are unstoppable.

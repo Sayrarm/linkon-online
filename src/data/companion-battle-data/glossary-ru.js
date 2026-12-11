@@ -45,17 +45,17 @@ export const glossaryRu = {
   Dustbreak: {
     title: "Dustbreak",
     description:
-      "QTE (крик-тайм-ивент) во время действия Пламенной Клятвы «Fate Unforgotten»",
+      "QTE (квик-тайм-ивент) во время действия Пламенной Клятвы «Fate Unforgotten»",
   },
   Dustbreaks: {
     title: "Dustbreak",
     description:
-      "QTE (крик-тайм-ивент) во время действия Пламенной Клятвы «Fate Unforgotten»",
+      "QTE (квик-тайм-ивент) во время действия Пламенной Клятвы «Fate Unforgotten»",
   },
   "Azure Ballad": {
     title: "Azure Ballad",
     description:
-      "Время восстановления — 3,1 сек. При замене этого умения время восстановления начинается с 1 с. Для применения требуется 1 заряд энергии. Azuregaze наносит урон по площади, равный 671 + 358 % от АТК + 32,2 % от макс. здоровья. Звонкий перезвон Azuregaze в воздухе активирует [Yin-Yang Rift] на время своего действия. Когда [Azure Ballad] активирует [Yin-Yang Rift], следующая [Azure Ballad] не будет расходовать заряд энергии. Этот эффект действует до окончания текущего [Yin-Yang Union].",
+      "Твой Активный Навык во время действия состояния [Yin-Yang Union]",
   },
   "Netherseal Slash: Empowered": {
     title: "Netherseal Slash: Empowered",
@@ -64,7 +64,7 @@ export const glossaryRu = {
   "Spectral Slash": {
     title: "Spectral Slash",
     description:
-      "Калеб использует Печать преисподней, чтобы нанести врагам урон, равный 296 + 158% от АТК + 14,2% от макс. здоровья. Перезарядка: 3,1 с. При использовании в состоянии [Yin-Yang Union] Печать преисподней открывает [Yin-Yang Rift]. Калеб неостановим на время действия навыка.",
+      "Навык Поддержки Калеба во время действия состояния [Yin-Yang Union]",
   },
   "Soulguide Bell": {
     title: "Soulguide Bell",
@@ -184,8 +184,7 @@ export const glossaryRu = {
   },
   "Awakened Vitality": {
     title: "Awakened Vitality",
-    description:
-      "Твое оружие",
+    description: "Твое оружие",
   },
   "Quantum Stasis": {
     title: "Quantum Stasis",
