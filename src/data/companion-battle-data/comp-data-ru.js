@@ -1297,82 +1297,87 @@ The cooldown of [Sundering Thrust] is reduced by 2s. For 1.5s after casting [Sun
     weaponName: "Crimson Malison",
     specialityMC: "DPS | Buff | Single-target",
     supportSkill: "Crimson Break",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_yg_2304_02.png",
     supportSkillText: `
-Sylus releases magical power to pierce through enemies, dealing damage equal to 584+311% ATK+1244% DEF. On first hit, he also absorbs an extra 6 points of [Blood Essence].
-Crimson Break: [Empowered]: Sylus's staff is enhanced with fresh blood, dealing damage equal to 684+365% ATK+1446% DEF to enemies. This skill cannot be cast during [Crimson Bond].
-During the [Crimson Bond] state, Support Skill [Crimson Break] is replaced by Support Skill [Crimson Void].
-[Crimson Void]: Sylus swings his staff to summon blood pillars from the Underworld, dealing damage equal to 628+335% ATK+1327% DEF to enemies in a straight line. On hit, this also triggers [Rose Thorns], dealing AoE DMG equal to 675+360% ATK+1427% DEF. This effect can only trigger once per attack.
-[Crimson Void] cannot be cast manually. Sylus casts it automatically when [Bloodrose Seed] blooms.
+Сайлус высвобождает магическую силу, пронзая врагов и нанося урон в размере 584 + 311% от АТК + 1244% от защиты. При первом ударе он также поглощает дополнительно 6 единиц [Blood Essence].
+Crimson Break [Empowered]: посох Сайлуса наполняется свежей кровью, нанося врагам урон в размере 684 + 365% от АТК + 1446% от защиты. Этот навык нельзя использовать во время действия [Crimson Bond].
+
+Во время действия [Crimson Bond] Навык Поддержки [Crimson Break] заменяется Навыком Поддержки [Crimson Void].
+[Crimson Void]: Сайлус взмахивает посохом, призывая столбы крови из Преисподней, которые наносят врагам урон в размере 628 + 335% от АТК + 1327% от защиты по прямой линии. При ударе также активируется [Rose Thorns], наносящие урон по области в размере 675 + 360% от АТК + 1427% от защиты. Этот эффект может срабатывать только один раз за атаку.
+[Crimson Void] нельзя использовать вручную. Сайлус активирует его автоматически, когда расцветает [Bloodrose Seed].
         `,
     resonanceSkill: "Crimson Coffin",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_yg_2304_03.png",
     resonanceSkillText: `
-You summon a Crimson Coffin, into which Sylus descends The Crimson Coffin gathers enemies within range and deals damage equal to 1663+887% ATK+3515% DEF plus 1 [Protocore DMG]. On first hit, it additionally extracts 20 points of [Blood Essence].
-During the [Crimson Bond] state, the Resonance Skill is replaced by [Underworld Rift], with a cooldown of 8s.
-[Underworld Rift]: You and Sylus summon thorns from the Underworld. During the summoning, you and Sylus become invincible, while enemy Weakness timers are paused and [Bloodrose Seed] growth is suspended. After the summoning ends, the thorns are detonated by a pillar of blood, dealing damage equal to 1458+778% ATK+3084% DEF to enemies within range. This damage is considered Basic Attack damage. [Underworld Rift] is not considered a Resonance Skill.
-Any [Bloodrose] present on the field during summoning will be consumed by the thorns, increasing detonation damage by 30% for each [Bloodrose].
-After the thorns detonate, you and Sylus are released from [Crimson Bond], while [Blood Essence] is cleared, and [Bloodrose Seed] is removed from enemies.
+Вы призываете Алый Гроб, в который спускается Сайлус. Алый Гроб собирает врагов в радиусе действия и наносит урон в размере 1663 + 887% от АТК + 3515% от защиты плюс 1 [Protocore DMG]. При первом ударе он дополнительно поглощает 20 единиц [Blood Essence].
+Во время действия [Crimson Bond] Навык Резонанса заменяется на [Underworld Rift] с перезарядкой 8 сек.
+
+[Underworld Rift]: вы и Сайлус призываете шипы из преисподней. Во время призыва вы и Сайлус становитесь неуязвимыми, а таймеры уязвимостей врагов приостанавливаются, как и рост [Bloodrose Seed]. После завершения призыва шипы взрываются, образуя столб крови, который наносит врагам в радиусе действия урон в размере 1458 + 778% от АТК + 3084% от защиты. Этот урон считается уроном от базовых атак. [Underworld Rift] не считается Навыком Резонанса.
+Любая [Bloodrose], оказавшаяся на поле боя во время призыва, поглощается шипами, увеличивая урон от взрыва на 30% за каждую [Bloodrose].
+После взрыва шипов вы и Сайлус освобождаетесь от [Crimson Bond], [Blood Essence] исчезает, а [Bloodrose Seed] покидает врагов.
         `,
     ardentOath: "Crimson Finale",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_yg_2304_04.png",
     ardentOathText: `
-In fate's final chapter, Sylus unfurls his silver wings, summoning the blood moon from the depths of the Underworld to the horizon. You and Sylus resonate, embracing amid the sky, merging your blood into night's splendid verse. Countless crimson crystals rain down upon the ground, devouring everything and dealing massive damage equal to 1800+960% ATK+3820% DEF.
+В заключительной главе судьбы Сайлус расправляет свои серебряные крылья, призывая кровавую луну из глубин Подземного мира на горизонте. Вы с Сайлусом сливаетесь воедино, обнявшись посреди неба, и ваша кровь становится частью великолепного ночного гимна. Бесчисленные алые кристаллы обрушиваются на землю, пожирая все на своем пути и нанося огромный урон, равный 1800 + 960% от АТК + 3820% от защиты.
         `,
     passiveSkill: "Crimson Seal",
     passiveSkillImg: "../assets/battle-icons/a2_skill_yg_2304_01.png",
     passiveSkillText: `
-When entering battle, Sylus grants you [Rose Mark]. [Rose Mark] recovers 10s after being consumed, and Non-Charged Basic Attack hits accelerate its recovery speed. This effect can trigger once per attack.
-When a Charged Attack hits, it consumes [Rose Mark] to inflict [Rose Thorns] on enemies, dealing AoE DMG equal to 675+360% ATK+1427% DEF and extracting 12 points of [Blood Essence]. This damage is considered Basic Attack damage. When your Basic Attacks or Charged Attacks hit enemies, you also absorb 3 points of [Blood Essence]. This effect can trigger once per attack.
-[Blood Essence] has a maximum of 100 points. When it's full, you can cast [Blood Pact] to awaken [Crimson Bond] between you, turning Sylus into your familiar. Your Resonance Skill is replaced by [Underworld Rift]. [Crimson Bond] clears [Rose Mark] from you. When it lasts, it prevents you from recovering [Rose Mark] or absorbing [Blood Essence].
-When entering the [Crimson Bond] state, Sylus applies [Bloodrose Seed] to an enemy on the field. When your Basic Attacks, Charged Attacks, or Active Skills hit an enemy, [Bloodrose Seed] transfers to that enemy and is stimulated to grow. This effect can trigger once per attack. When fully stimulated, [Bloodrose Seed] blooms into 1 [Bloodrose(s)] and resets to its initial state. [Bloodroses] enhance [Underworld Rift]'s attack effect. A maximum of 2 can exist simultaneously.
-When [Crimson Bond] ends, Sylus grants you [Rose Mark] again.
+Вступая в бой, Сайлус наделяет вас [Rose Mark]. [Rose Mark] восстанавливается за 10 сек. после расходования, а незаряженные базовые атаки ускоряют его восстановление. Этот эффект может сработать один раз за атаку.
+При попадании заряженной атаки расходуется [Rose Mark], что позволяет наложить на врагов [Rose Thorns], наносящие урон по площади в размере 675 + 360% от АТК + 1427% от защиты и поглощающие 12 единиц [Blood Essence]. Этот урон считается уроном от базовой атаки. При попадании по врагам вашими базовыми или заряженными атаками вы также поглощаете 3 единицы [Blood Essence]. Этот эффект может сработать один раз за атаку.
+[Blood Essence] может накапливаться до 100 единиц. Когда она полностью накопится, вы сможете использовать [Blood Pact], чтобы пробудить [Crimson Bond] между вами и Сайлусом, превратив его в вашего фамильяра. Ваш Навык Резонанса заменяется на [Underworld Rift]. [Crimson Bond] снимает с вас [Rose Mark]. Пока она действует, вы не можете восстановить [Rose Mark] или поглотить [Blood Essence].
+
+При переходе в состояние [Crimson Bond] Сайлус накладывает [Bloodrose Seed] на одного из врагов на поле боя. Когда ваши базовые атаки, Заряженные атаки или Активные Навыки поражают врага, [Bloodrose Seed] переходит к этому врагу и стимулируется к росту. Этот эффект может сработать один раз за атаку. При полной стимуляции [Bloodrose Seed] превращается в 1 [Bloodrose(s)] и возвращается в исходное состояние. [Bloodroses] усиливают эффект атаки [Underworld Rift]. Одновременно могут существовать максимум 2.
+Когда [Crimson Bond] закончится, Сайлус снова дарует вам [Rose Mark].
         `,
     basicAttack: "Rose Spike",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1903_01_YG_2304.png",
     basicAttackText: `
-Wield [Crimson Malison] to perform a combo up to 4 hits, dealing damage to enemies.
-First Strike: 49+26% ATK+103% DEF 
-Second Strike: 49+26% ATK+103% DEF 
-Third Strike: 94+50% ATK+198% DEF 
-Fourth Strike: 146+78% ATK+309% DEF
+Используйте [Crimson Malison], чтобы провести комбо из 4 ударов, наносящих урон противникам. 
+Первый удар: 49 + 26% от АТК + 103% от защиты. 
+Второй удар: 49 + 26% от АТК + 103% от защиты. 
+Третий удар: 94 + 50% от АТК + 198% от защиты. 
+Четвертый удар: 146 + 78% от АТК + 309% от защиты.
 
-Charged Attack summons a magical array beneath enemies, dealing DMG equal to 180+96% ATK+381% DEF.
+Заряженная атака создает магическую проекцию под ногами врагов, наносящую урон в размере 180 + 96% от АТК + 381% от защиты.
         `,
     activeSkill: "Rose Scent",
-    activeSkillCooldown: "10 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "10 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1903_02_YG_2304.png",
     activeSkillText: `
-You draw the power of blood from [Crimson Malison] to apply [Bloodrose Scent] to yourself. [Bloodrose Scent] lasts for 8s, during which you become unstoppable and your damage increases by 15%.
+Вы черпаете силу крови из [Crimson Malison], чтобы наложить на себя [Bloodrose Scent]. [Bloodrose Scent] действует 8 сек., в течение которых вы становитесь неостановимы, а ваш урон увеличивается на 15%.
         `,
     passiveMCSkill: "Rose Rain",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1903_04_YG_2304.png",
     passiveMCText: `
-While [Crimson Bond] is active, your Active Skill is replaced by Active Skill [Bloodrose Rain], with a cooldown of 4s. [Bloodrose Rain]: You further unleash the power of blood from the [Crimson Malison], applying [Bloodrose Scent] to yourself while firing 6 bullet(s) at targets. Each bullet deals damage equal to 45+24% ATK+95% DEF to enemies and activates [Bloodrose Seed]. Hold to generate up to 8 additional bullet(s).
-[Bloodrose Rain] doesn't consume Energy Charge, but each cast increases its cooldown by 4s, up to an additional 36s.
+Пока [Crimson Bond] активна, ваш Активный Навык заменяется на Активный Навык [Bloodrose Rain] с восстановлением в 4 сек. 
+
+[Bloodrose Rain]: Вы еще больше высвобождаете силу крови из [Crimson Malison], нанося на себя [Bloodrose Scent] и выпуская 6 пуль по мишеням. Каждая пуля наносит врагам урон, равный 45 + 24% от ATK + 95% от защиты, и активирует [Bloodrose Seed]. Удерживайте, чтобы получить до 8 дополнительных пуль.
+[Bloodrose Rain] не расходует заряд энергии, но при каждом броске время восстановления увеличивается на 4 сек., до дополнительных 36 сек.
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8%less DMG.
-When you consume [Rose Mark] you recover an additional 0.5 Energy Charge. 
+Команда наносит на 8% больше урона и получает на 8% меньше урона. 
+При использовании [Rose Mark] вы восстанавливаете дополнительно 0,5 заряда энергии.
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%.
-[Rose Thorns] damage increases by 10% and additionally pulls in enemies within range. Casting [Blood Pact] immediately refreshes your Active Skill cooldown and reduces the cooldown of your next Active Skill cast by 4s. This effect cannot stack.
+Увеличивает заряд Пламенной клятвы на 20%.
+[Rose Thorns] увеличивают урон на 10% и дополнительно задерживают врагов в радиусе действия. Использование [Blood Pact] немедленно обновляет время восстановления вашего Активного Навыка и сокращает время восстановления вашего следующего Активного Навыка на 4 секунды. Этот эффект не может накапливаться.
         `,
     eidolon2: `
-Energy Charge limit is raised by 1.
-When [Crimson Void] hits, it additionally applies [Blood Spell] to enemies, increasing their DMG taken by 8% for 6s. [Blood Spell] is removed when [Crimson Bond] ends. When [Bloodrose Seed] blooms, you and Sylus each recover HP equal to 5% of max HP.
+Предел запаса зарядов энергии увеличен на 1.
+При ударе [Crimson Void] дополнительно накладывает на врагов [Blood Spell], увеличивая получаемый ими урон на 8% на 6 сек. [Blood Spell] исчезает по окончании действия [Crimson Bond]. Когда расцветает [Bloodrose Seed], вы и Сайлус восстанавливаете 5% от макс. здоровья.
         `,
     eidolon3: `
-The team deals 8% more DMG.
-During [Crimson Bond], Sylus deals 10% more DMG. When Sylus applies [Bloodrose Seed] he also stimulates [Bloodrose Seed] to grow.
-During [Crimson Bond], casting Active Skill grants you [Bloodrose Wreath], increasing your DMG by 10% for 8s. When your Basic Attacks or Charged Attacks hit enemies, [Bloodrose Wreath] fires additional bullets at them, dealing damage equal to 79+42% ATK+168% DEF and stimulating [Bloodrose Seed]. This damage counts as Basic Attack damage and this effect can trigger once per attack. When you gain [Bloodrose Wreath], any [Bloodrose Scent you have is removed, and you gain all its effects.
-When [Crimson Bond] ends, [Bloodrose Wreath] is removed.
+Команда наносит на 8% больше урона.
+Во время [Crimson Bond] Сайлус наносит на 10% больше урона. Когда Сайлус применяет [Bloodrose Seed], он также стимулирует рост [Bloodrose Seed].
+Во время [Crimson Bond] при применении Активного Навыка вы получаете [Bloodrose Wreath], увеличивающий ваш урон на 10% на 8 сек. Когда ваши базовые или заряженные атаки поражают врагов, [Bloodrose Wreath] выпускает в них дополнительные пули, нанося урон, равный 79 + 42% от АТК + 168% от защиты, и стимулируя [Bloodrose Seed]. Этот урон считается уроном от Базовой атаки, и этот эффект может сработать один раз за атаку. Когда вы получаете [Bloodrose Wreath], любой [Bloodrose Scent], который у вас есть, удаляется, и вы получаете все его эффекты.
+Когда [Crimson Bond] заканчивается, [Bloodrose Wreath] исчезает.
         `,
   },
   {

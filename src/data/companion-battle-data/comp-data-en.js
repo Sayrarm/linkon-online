@@ -1303,7 +1303,8 @@ Burn: Deals 20+26% ATK DMG every 0.5s for 5s.
     supportSkillImg: "../assets/battle-icons/a2_skill_yg_2304_02.png",
     supportSkillText: `
 Sylus releases magical power to pierce through enemies, dealing damage equal to 584+311% ATK+1244% DEF. On first hit, he also absorbs an extra 6 points of [Blood Essence].
-Crimson Break: [Empowered]: Sylus's staff is enhanced with fresh blood, dealing damage equal to 684+365% ATK+1446% DEF to enemies. This skill cannot be cast during [Crimson Bond].
+Crimson Break [Empowered]: Sylus's staff is enhanced with fresh blood, dealing damage equal to 684+365% ATK+1446% DEF to enemies. This skill cannot be cast during [Crimson Bond].
+
 During the [Crimson Bond] state, Support Skill [Crimson Break] is replaced by Support Skill [Crimson Void].
 [Crimson Void]: Sylus swings his staff to summon blood pillars from the Underworld, dealing damage equal to 628+335% ATK+1327% DEF to enemies in a straight line. On hit, this also triggers [Rose Thorns], dealing AoE DMG equal to 675+360% ATK+1427% DEF. This effect can only trigger once per attack.
 [Crimson Void] cannot be cast manually. Sylus casts it automatically when [Bloodrose Seed] blooms.
@@ -1315,6 +1316,7 @@ During the [Crimson Bond] state, Support Skill [Crimson Break] is replaced by Su
     resonanceSkillText: `
 You summon a Crimson Coffin, into which Sylus descends The Crimson Coffin gathers enemies within range and deals damage equal to 1663+887% ATK+3515% DEF plus 1 [Protocore DMG]. On first hit, it additionally extracts 20 points of [Blood Essence].
 During the [Crimson Bond] state, the Resonance Skill is replaced by [Underworld Rift], with a cooldown of 8s.
+
 [Underworld Rift]: You and Sylus summon thorns from the Underworld. During the summoning, you and Sylus become invincible, while enemy Weakness timers are paused and [Bloodrose Seed] growth is suspended. After the summoning ends, the thorns are detonated by a pillar of blood, dealing damage equal to 1458+778% ATK+3084% DEF to enemies within range. This damage is considered Basic Attack damage. [Underworld Rift] is not considered a Resonance Skill.
 Any [Bloodrose] present on the field during summoning will be consumed by the thorns, increasing detonation damage by 30% for each [Bloodrose].
 After the thorns detonate, you and Sylus are released from [Crimson Bond], while [Blood Essence] is cleared, and [Bloodrose Seed] is removed from enemies.
@@ -1355,7 +1357,9 @@ You draw the power of blood from [Crimson Malison] to apply [Bloodrose Scent] to
     passiveMCSkill: "Rose Rain",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1903_04_YG_2304.png",
     passiveMCText: `
-While [Crimson Bond] is active, your Active Skill is replaced by Active Skill [Bloodrose Rain], with a cooldown of 4s. [Bloodrose Rain]: You further unleash the power of blood from the [Crimson Malison], applying [Bloodrose Scent] to yourself while firing 6 bullet(s) at targets. Each bullet deals damage equal to 45+24% ATK+95% DEF to enemies and activates [Bloodrose Seed]. Hold to generate up to 8 additional bullet(s).
+While [Crimson Bond] is active, your Active Skill is replaced by Active Skill [Bloodrose Rain], with a cooldown of 4s. 
+
+[Bloodrose Rain]: You further unleash the power of blood from the [Crimson Malison], applying [Bloodrose Scent] to yourself while firing 6 bullet(s) at targets. Each bullet deals damage equal to 45+24% ATK+95% DEF to enemies and activates [Bloodrose Seed]. Hold to generate up to 8 additional bullet(s).
 [Bloodrose Rain] doesn't consume Energy Charge, but each cast increases its cooldown by 4s, up to an additional 36s.
         `,
     eidolon0: `
@@ -1373,7 +1377,7 @@ When [Crimson Void] hits, it additionally applies [Blood Spell] to enemies, incr
     eidolon3: `
 The team deals 8% more DMG.
 During [Crimson Bond], Sylus deals 10% more DMG. When Sylus applies [Bloodrose Seed] he also stimulates [Bloodrose Seed] to grow.
-During [Crimson Bond], casting Active Skill grants you [Bloodrose Wreath], increasing your DMG by 10% for 8s. When your Basic Attacks or Charged Attacks hit enemies, [Bloodrose Wreath] fires additional bullets at them, dealing damage equal to 79+42% ATK+168% DEF and stimulating [Bloodrose Seed]. This damage counts as Basic Attack damage and this effect can trigger once per attack. When you gain [Bloodrose Wreath], any [Bloodrose Scent you have is removed, and you gain all its effects.
+During [Crimson Bond], casting Active Skill grants you [Bloodrose Wreath], increasing your DMG by 10% for 8s. When your Basic Attacks or Charged Attacks hit enemies, [Bloodrose Wreath] fires additional bullets at them, dealing damage equal to 79+42% ATK+168% DEF and stimulating [Bloodrose Seed]. This damage counts as Basic Attack damage and this effect can trigger once per attack. When you gain [Bloodrose Wreath], any [Bloodrose Scent] you have is removed, and you gain all its effects.
 When [Crimson Bond] ends, [Bloodrose Wreath] is removed.
         `,
   },
