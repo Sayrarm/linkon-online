@@ -1610,7 +1610,7 @@ When [Yin-Yang Rift] appears, 2% Oath Energy is restored. This effect is not aff
 Upon entering combat, you'll gain [Yin-Yang Cycle]. Its cooldown starts at 33s. When casting [Yin-Yang Cycle], you and Caleb enter the [Yin-Yang Union] state. During [Yin-Yang Union], you become unstoppable. Some of Caleb's attacks are empowered, and his certain skills can tear open a [Yin-Yang Rift]. Your Active Skill becomes [Azure Ballad].  After [Yin-Yang Union] ends, the cooldown of [Yin-Yang Cycle] starts at 31s.
 [Yin-Yang Rift]: Can be activated by certain attacks. Upon activation, it summons a spectral hand to pull in enemies within range and deal DMG equal to 645+344% ATK+31% of Max HP. The Rift then closes immediately. Only one inactive [Yin-Yang Rift] can exist on the battlefield at a time.
 
-[Azure Ballad]: Cooldown is 3.1s. When this skill is replaced, the cooldown begins at 1s. Costs 1 Energy Charge to cast, throwing Azuregaze to deal AoE DMG equal to 671+358% ATK+32.2% of Max HP. The resonating chime of Azuregaze in the air activates [Yin-Yang Rift] throughout its duration. When [Azure Ballad] activates [Yin-Yang Rift], the next [Azure Ballad] will not cost Energy Charge. This effect lasts until the current [Yin-Yang Union] ends.
+[Azure Ballad]: Cooldown is 3.1s. When this skill is replaced, the cooldown begins at 1s. Costs 1 Energy Charge to cast, throwing [Azuregaze] to deal AoE DMG equal to 671+358% ATK+32.2% of Max HP. The resonating chime of [Azuregaze] in the air activates [Yin-Yang Rift] throughout its duration. When [Azure Ballad] activates [Yin-Yang Rift], the next [Azure Ballad] will not cost Energy Charge. This effect lasts until the current [Yin-Yang Union] ends.
 
 While outside the [Yin-Yang Union] state, the final hit of your Basic Attack applies [Bingdi Lotus] to enemies hit. When your Active Skill hits, you gain [Lotus Seed]. When your Charged Attack hits, it consumes [Lotus Seed] to apply [Bingdi Lotus] to one of the targets hit (prioritizing the missing half). You can only carry one [Lotus Seed] at a time. While holding [Lotus Seed], you are unstoppable.
 [Bingdi Lotus]: consists of two halves, namely [Bingdi Lotus: Yin] and [Bingdi Lotus: Yang]. When applied, one is randomly selected. When both [Bingdi Lotus: Yin] and [Bingdi Lotus: Yang] are on the same enemy, they merge and bloom, dealing DMG equal to 491+262% ATK+23.6% of Max HP and restoring 0.5 Energy Charge. Each Bingdi Lotus bloom reduces [Yin-Yang Cycle]'s cooldown by 3s. This effect can trigger up to 7 times. Casting [Yin-Yang Cycle] resets this limit.
@@ -1621,10 +1621,11 @@ When [Yin-Yang Union] ends, any inactive [Yin-Yang Rift] closes immediately, and
     basicAttack: "Azure Cleave",
     basicAttackImg: "../assets/battle-icons/basic-attack.png",
     basicAttackText: `
-Wield Azuregaze to attack enemies.
+Wield [Azuregaze] to attack enemies.
 First Strike: 74+39% ATK+3.5% of Max HP DMG.
 Second Strike: 66+34% ATK+3.2% of Max HP DMG.
-Third Strike: Thrust Azuregaze upward, dealing DMG equal to 135+72% ATK+6.5% of Max HP. This attack is not considered the final hit of Basic Attack. After the upward strike, you enter [Sword Stance]. While in [Sword Stance], different attacks can be derived based on [Paired Knot].
+Third Strike: Thrust [Azuregaze] upward, dealing DMG equal to 135+72% ATK+6.5% of Max HP. This attack is not considered the final hit of Basic Attack. After the upward strike, you enter [Sword Stance]. While in [Sword Stance], different attacks can be derived based on [Paired Knot].
+
 Charged Attack slashes forward, dealing DMG equal to 174+93% ATK+8.4% of Max HP.
         `,
     activeSkill: "Severance Dance",
@@ -1632,7 +1633,7 @@ Charged Attack slashes forward, dealing DMG equal to 174+93% ATK+8.4% of Max HP.
     activeSkillCost: "1 energy charge",
     activeSkillImg: "../assets/battle-icons/active-skill.png",
     activeSkillText: `
-Swing Azuregaze to perform a two-hit combo, dealing total DMG equal to 358+190% ATK+17.2% of Max HP. You become unstoppable throughout the attack. After the second hit you enter [Sword Stance]. While in [Sword Stance], different attacks can be derived based on [Paired Knot].        
+Swing [Azuregaze] to perform a two-hit combo, dealing total DMG equal to 358+190% ATK+17.2% of Max HP. You become unstoppable throughout the attack. After the second hit you enter [Sword Stance]. While in [Sword Stance], different attacks can be derived based on [Paired Knot].        
         `,
     passiveMCSkill: "Paired Knot",
     passiveMCSkillImg: "../assets/battle-icons/mc-passive-skill.png",
@@ -1643,14 +1644,14 @@ After performing certain attacks, you enter [Sword Stance]. Movement, attacking,
         `,
     eidolon0: `
 The team deals 8% more DMG and takes 8% less DMG.
-When you apply [Bingdi Lotus] to an enemy that already has the same half, you gain [Lotus Seed]. When [Yin-Yang Rift] is active, you restore 0.3 Energy Charge, and both you and Caleb restore 5% of Max HP.        
+When you apply [Bingdi Lotus] to an enemy that already has the same half, you gain [Lotus Seed]. 
+When [Yin-Yang Rift] is active, you restore 0.3 Energy Charge, and both you and Caleb restore 5% of Max HP.        
         `,
     eidolon1: `
 Increases Ardent Oath charge by 20%.
-Outside [Yin-Yang Union]:
-When you consume [Lotus Seed], Caleb performs an additional [Netherseal Slash]. This attack does not affect [Netherseal Slash]'s original cooldown.
+Outside [Yin-Yang Union]: When you consume [Lotus Seed], Caleb performs an additional [Netherseal Slash]. This attack does not affect [Netherseal Slash]'s original cooldown.
 During [Yin-Yang Union]: When the spectral hand summoned by [Yin-Yang Rift] attacks, it unleashes an additional shockwave, dealing AoE DMG equal to 327+175% ATK+15.7% of Max HP. If the shockwave hits during [Yin-Yang Union], enemies struck are marked as [Ghost]
-[Ghost]: If the target is marked again while already marked, the target takes DMG equal to 251+134% ATK+12.1% of Max HP When [Yin-Yang Rift] is activated, enemies marked as [Ghost] are marked again. When [Yin-Yang Union] ends, the mark is removed.
+[Ghost]: If the target is marked again while already marked, the target takes DMG equal to 251+134% ATK+12.1% of Max HP. When [Yin-Yang Rift] is activated, enemies marked as [Ghost] are marked again. When [Yin-Yang Union] ends, the mark is removed.
         `,
     eidolon2: `
 Energy Charge limit is raised by 1.

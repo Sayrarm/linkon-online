@@ -1623,41 +1623,53 @@ First Strike: 74+39% ATK+3.5% of Max HP DMG.
 Second Strike: 66+34% ATK+3.2% of Max HP DMG.
 Third Strike: Thrust Azuregaze upward, dealing DMG equal to 135+72% ATK+6.5% of Max HP. This attack is not considered the final hit of Basic Attack. After the upward strike, you enter [Sword Stance]. While in [Sword Stance], different attacks can be derived based on [Paired Knot].
 Charged Attack slashes forward, dealing DMG equal to 174+93% ATK+8.4% of Max HP.
+
+Используйте [Azuregaze], чтобы атаковать врагов. 
+Первый удар: 74 + 39% от АТК + 3,5% от макс. здоровья. 
+Второй удар: 66+34% от АТК + 3,2% от макс. здоровья. 
+Третий удар: [Azuregaze] бьет вверх, нанося урон в размере 135 + 72% от АТК + 6,5% от макс. здоровья. Этот удар не считается завершающим в базовой атаке. После удара вверх вы переходите в [Sword Stance]. В состоянии [Sword Stance] можно выполнять различные атаки в зависимости от [Paired Knot]. 
+
+Заряженная атака наносит рубящий удар вперед, нанося урон в размере 174 + 93% от АТК + 8,4% от макс. здоровья.
         `,
     activeSkill: "Severance Dance",
-    activeSkillCooldown: "6 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "6 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/active-skill.png",
     activeSkillText: `
-Swing Azuregaze to perform a two-hit combo, dealing total DMG equal to 358+190% ATK+17.2% of Max HP. You become unstoppable throughout the attack. After the second hit you enter [Sword Stance]. While in [Sword Stance], different attacks can be derived based on [Paired Knot].        
+Взмахните оружием [Azuregaze], чтобы провести комбо из двух ударов, наносящих суммарный урон в размере 358 + 190% от АТК + 17,2% от макс. здоровья. Вас невозможно остановить на протяжении всей атаки. После второго удара вы переходите в [Sword Stance]. В состоянии [Sword Stance] можно выполнять различные атаки в зависимости от [Paired Knot]. 
         `,
     passiveMCSkill: "Paired Knot",
     passiveMCSkillImg: "../assets/battle-icons/mc-passive-skill.png",
     passiveMCText: `
-After performing certain attacks, you enter [Sword Stance]. Movement, attacking, or certain circumstances will end this state. You are unstoppable while it lasts. During this time, tap Basic Attack to perform [Paired Knot: Yang]; hold Basic Attack to perform [Paired Knot: Yin].
-[Paired Knot: Yang]: Exit [Sword Stance] and swing the sword to the front right, dealing DMG equal to 135+72% ATK+6.5% of Max HP. You are unstoppable throughout. This attack counts as the final hit of Basic Attack. When this attack applies [Bingdi Lotus], it will always apply [Bingdi Lotus: Yang].
-[Paired Knot: Yin]: Exit [Sword Stance] and swing the sword to the front left, dealing DMG equal to 135+72% ATK+6.5% of Max HP. You become unstoppable throughout. This attack counts as the final hit of Basic Attack. When this attack applies [Bingdi Lotus], it will always apply [Bingdi Lotus: Yin].
+После выполнения определенных атак вы переходите в [Sword Stance]. Это состояние заканчивается при движении, атаке или в определенных обстоятельствах. Пока оно длится, вас невозможно остановить. В это время НАЖМИТЕ кнопку Базовая атака, чтобы выполнить [Paired Knot: Yang] или УДЕРЖИВАЙТЕ кнопку Базовая атака, чтобы выполнить [Paired Knot: Yin].
+[Paired Knot: Yang]: вы выходите из состояния [Sword Stance] и взмахиваете мечом вправо перед собой, нанося урон в размере 135 + 72% от АТК + 6,5% от макс. здоровья. Пока вы находитесь в этом состоянии, вас невозможно остановить. Эта атака считается завершающим ударом Базовой атаки. Если эта атака накладывает [Bingdi Lotus], то всегда накладывает [Bingdi Lotus: Yang].
+[Paired Knot: Yin]: вы выходите из состояния [Sword Stance] и взмахиваете мечом влево перед собой, нанося урон в размере 135 + 72% от АТК + 6,5% от макс. здоровья. Пока вы находитесь в этом состоянии, вас невозможно остановить. Эта атака считается завершающим ударом Базовой атаки. Если эта атака накладывает [Bingdi Lotus], то всегда накладывает [Bingdi Lotus: Yin].
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG.
-When you apply [Bingdi Lotus] to an enemy that already has the same half, you gain [Lotus Seed]. When [Yin-Yang Rift] is active, you restore 0.3 Energy Charge, and both you and Caleb restore 5% of Max HP.        
+Команда наносит на 8% больше урона и получает на 8% меньше урона. 
+Когда вы накладываете [Bingdi Lotus] на врага, у которого уже есть такая же половина Лотуса, вы получаете [Lotus Seed]. 
+Когда активна способность [Yin-Yang Rift], вы восстанавливаете 0,3 заряда энергии, а вы и Калеб вместе восстанавливаете 5% от макс. здоровья.
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%.
-Outside [Yin-Yang Union]:
-When you consume [Lotus Seed], Caleb performs an additional [Netherseal Slash]. This attack does not affect [Netherseal Slash]'s original cooldown.
-During [Yin-Yang Union]: When the spectral hand summoned by [Yin-Yang Rift] attacks, it unleashes an additional shockwave, dealing AoE DMG equal to 327+175% ATK+15.7% of Max HP. If the shockwave hits during [Yin-Yang Union], enemies struck are marked as [Ghost]
-[Ghost]: If the target is marked again while already marked, the target takes DMG equal to 251+134% ATK+12.1% of Max HP When [Yin-Yang Rift] is activated, enemies marked as [Ghost] are marked again. When [Yin-Yang Union] ends, the mark is removed.
+Увеличивает заряд "Пламенной клятвы" на 20%.
+Вне [Yin-Yang Union]: Когда вы тратите [Lotus Seed], Калеб наносит дополнительный [Netherseal Slash]. Эта атака не влияет на время восстановления навыка [Netherseal Slash].
+Во время [Yin-Yang Union]: Когда призрачная рука, вызванная [Yin-Yang Rift], атакует, она выпускает дополнительную ударную волну, нанося урон по области, равный 327 + 175% к АТК + 15,7% от макс. здоровья. Если ударная волна попадает во время [Yin-Yang Union], пораженные враги помечаются как [Ghost]
+[Ghost]: Если цель снова получает эту метку, она получает урон, равный 251 + 134% от АТК + 12,1% от макс. здоровья. Когда активирован [Yin-Yang Rift], враги, помеченные как [Ghost], помечаются снова. Когда [Yin-Yang Union] заканчивается, метка снимается.
         `,
     eidolon2: `
-Energy Charge limit is raised by 1.
-When fighting alongside Netherlord, you start with 42% Oath Energy, and the duration of the enemy's weakened state is extended by 1 second. DMG dealt when [Ghost] is marked again is increased by 10%.
+Предел запаса зарядов энергии увеличен на 1.
+В бою вместе с Повелителем Преисподней (Caleb: Netherlord) вы начинаете с 42% энергии Клятвы, а время действия ослабления противника увеличивается на 1 сек. Урон, наносимый при повторном применении [Ghost], увеличивается на 10%.
         `,
     eidolon3: `
 The team deals 8% more DMG.
 During [Yin-Yang Union], when your Active Skill hits, you gain [Lotus Seed]. This effect can trigger only once per Active Skill. When your Charged Attack hits an enemy, it consumes [Lotus Seed] to unleash an additional shockwave at the target's location, dealing AoE DMG equal to 327+175% ATK+15.7% of Max HP. If the shockwave hits during [Yin-Yang Union], enemies struck are marked as [Ghost]. This effect can trigger only once per Charged Attack.
 When [Yin-Yang Rift] appears, you restore an additional 11% Oath Energy. This effect is not affected by Oath Recovery Boost.
 DMG dealt by Ardent Oath [Fate Unforgotten] can trigger critical hits.
+
+Команда наносит на 8% больше урона. 
+Во время [Yin-Yang Union], когда ваш Активный Навык наносит удар, вы получаете [Lotus Seed]. Этот эффект может срабатывать только один раз за использование Активного Навыка. Когда ваша заряженная атака попадает по врагу, она расходует [Lotus Seed], создавая дополнительную ударную волну в месте нахождения цели и нанося урон по области в размере 327 + 175% от АТК + 15,7% от макс. здоровья. Если ударная волна попадает по врагу во время [Yin-Yang Union], то враг помечается как [Ghost]. Этот эффект может сработать только один раз за заряженную атаку. 
+Когда появляется [Yin-Yang Rift], вы восстанавливаете дополнительно 11% энергии Клятвы (этот эффект не может быть увеличен с помощью Oath Recovery Boost). 
+Пламенная Клятва [Fate Unforgotten] теперь может нанести Критический урон.
         `,
   },
   {
