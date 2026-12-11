@@ -1392,15 +1392,16 @@ When [Crimson Bond] ends, [Bloodrose Wreath] is removed.
     supportSkillImg: "../assets/battle-icons/a2_skill_yg_2302_02.png",
     supportSkillText: `
 Sylus summons the [Fiendish Claw] to launch enemies into the air, dealing DMG equal to 508+271% ATK+24.4% of Max HP. You and Sylus recover 5% of Max HP.
-Fiendish Claw: [Empowered]: When [Fiendish Claw] lands, trigger an additional energy explosion. Deal total AoE DMG equal to 705+376% ATK+33.9% of Max HP to enemies.
+Fiendish Claw [Empowered]: When [Fiendish Claw] lands, trigger an additional energy explosion. Deal total AoE DMG equal to 705+376% ATK+33.9% of Max HP to enemies.
         `,
     resonanceSkill: "Wrath Judgment",
     resonanceSkillCooldown: "15 sec.",
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_yg_2302_03.png",
     resonanceSkillText: `
-Plunge [Fiend Reaper] into the ground and channel abyssal energy with Sylus to hit enemies, dealing AoE DMG equal to 1024+546% ATK+49.2% of Max HP, plus 1 [Protocore DMG]. Wrath Judgment: Greed: Hold the Resonance Skill button to activate, switching you and Sylus from [Abyssal Feast] into [Abyssal Fury]. 
-[Abyssal Fury]: When you and Sylus hit enemies with Basic Attack, Active Skill, or Support Skill, consume HP to increase DMG dealt. HP consumption is capped at 20% Higher remaining HP grants higher DMG boost. Cannot be triggered when HP is < 25%.
+Plunge [Fiend Reaper] into the ground and channel abyssal energy with Sylus to hit enemies, dealing AoE DMG equal to 1024+546% ATK+49.2% of Max HP, plus 1 [Protocore DMG]. 
+[Wrath Judgment: Greed]: Hold the Resonance Skill button to activate, switching you and Sylus from [Abyssal Feast] into [Abyssal Fury]. 
+[Abyssal Fury]: When you and Sylus hit enemies with Basic Attack, Active Skill, or Support Skill, consume HP to increase DMG dealt. HP consumption is capped at 20%. Higher remaining HP grants higher DMG boost. Cannot be triggered when HP is < 25%.
 [Abyssal Fury] lasts for 11s before reverting to [Abyssal Feast].
         `,
     ardentOath: "Insatiable Eye",
@@ -1496,7 +1497,7 @@ Your Resonance Skill and Support Skill apply [Devour Mark] to enemies, which las
     basicAttack: "Relentless Barrage",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1901_02_yg_2301.png",
     basicAttackText: `
-Wield the Harrier 700 to start a 4-hit combo to deal DMG. 
+Wield the [Harrier 700] to start a 4-hit combo to deal DMG. 
 First Strike: 59+79% ATK DMG
 Second Strike: 67+89% ATK DMG 
 Third Strike: 89+119% ATK DMG 
@@ -1639,6 +1640,7 @@ Swing [Azuregaze] to perform a two-hit combo, dealing total DMG equal to 358+190
     passiveMCSkillImg: "../assets/battle-icons/mc-passive-skill.png",
     passiveMCText: `
 After performing certain attacks, you enter [Sword Stance]. Movement, attacking, or certain circumstances will end this state. You are unstoppable while it lasts. During this time, tap Basic Attack to perform [Paired Knot: Yang]; hold Basic Attack to perform [Paired Knot: Yin].
+
 [Paired Knot: Yang]: Exit [Sword Stance] and swing the sword to the front right, dealing DMG equal to 135+72% ATK+6.5% of Max HP. You are unstoppable throughout. This attack counts as the final hit of Basic Attack. When this attack applies [Bingdi Lotus], it will always apply [Bingdi Lotus: Yang].
 [Paired Knot: Yin]: Exit [Sword Stance] and swing the sword to the front left, dealing DMG equal to 135+72% ATK+6.5% of Max HP. You become unstoppable throughout. This attack counts as the final hit of Basic Attack. When this attack applies [Bingdi Lotus], it will always apply [Bingdi Lotus: Yin].
         `,

@@ -677,6 +677,11 @@ export const glossaryEn = {
     description:
       "A mark applied to enemies hit by Resonance Skills and Support Skills that forces enemies to attack Sylus. Enemies with a [Devour Mark] enter a charge-up state when marked again. During the charge-up, additional DMG is dealt based on the total DMG from certain skills.",
   },
+  "Harrier 700": {
+    title: "Harrier 700",
+    description:
+      "Your weapon",
+  },
   "Shattering Burst": {
     title: "Shattering Burst",
     description: "Sylus's Support Skill.",

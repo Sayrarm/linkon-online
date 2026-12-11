@@ -1386,73 +1386,74 @@ When [Crimson Bond] ends, [Bloodrose Wreath] is removed.
     weaponName: "Fiend Reaper",
     specialityMC: "DPS | Heal | Single-target",
     supportSkill: "Fiendish Claw",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_yg_2302_02.png",
     supportSkillText: `
-Sylus summons the [Fiendish Claw] to launch enemies into the air, dealing DMG equal to 508+271% ATK+24.4% of Max HP. You and Sylus recover 5% of Max HP.
-Fiendish Claw: [Empowered]: When [Fiendish Claw] lands, trigger an additional energy explosion. Deal total AoE DMG equal to 705+376% ATK+33.9% of Max HP to enemies.
+Сайлус призывает [Fiendish Claw], чтобы подбросить врагов в воздух, нанося урон в размере 508 + 271% от АТК + 24,4% от макс. здоровья. Вы с Сайлусом восстанавливаете 5% от макс. здоровья.
+Fiendish Claw [Empowered]: при приземлении [Fiendish Claw] вызывает дополнительный взрыв энергии. Наносит врагам суммарный урон по области в размере 705 + 376% от АТК + 33,9% от макс. здоровья.
         `,
     resonanceSkill: "Wrath Judgment",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_yg_2302_03.png",
     resonanceSkillText: `
-Plunge [Fiend Reaper] into the ground and channel abyssal energy with Sylus to hit enemies, dealing AoE DMG equal to 1024+546% ATK+49.2% of Max HP, plus 1 [Protocore DMG]. Wrath Judgment: Greed: Hold the Resonance Skill button to activate, switching you and Sylus from [Abyssal Feast] into [Abyssal Fury]. 
-[Abyssal Fury]: When you and Sylus hit enemies with Basic Attack, Active Skill, or Support Skill, consume HP to increase DMG dealt. HP consumption is capped at 20% Higher remaining HP grants higher DMG boost. Cannot be triggered when HP is < 25%.
-[Abyssal Fury] lasts for 11s before reverting to [Abyssal Feast].
+Вбейте [Fiend Reaper] в землю и направьте энергию Бездны с помощью Сайлуса, чтобы поразить врагов, нанеся им урон по области, равный 1024 + 546 % от АТК + 49,2 % от макс. здоровья, плюс 1 [Protocore DMG]. 
+[Wrath Judgment: Greed]: удерживайте кнопку Навыка Резонанса, чтобы активировать его и переключиться с [Abyssal Feast] на [Abyssal Fury]. 
+[Abyssal Fury]: когда вы и Сайлус наносите врагам урон Базовой атакой, Активным Навыком или Навыком Поддержки, вы расходуете здоровье, чтобы увеличить наносимый урон. Максимальный расход здоровья составляет 20 %. Чем больше осталось здоровья, тем выше прирост урона. Не срабатывает, если здоровья осталось меньше 25%.
+[Abyssal Fury] длится 11 секунд, после чего вы возвращаетесь к [Abyssal Feast].
         `,
     ardentOath: "Insatiable Eye",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_yg_2302_04.png",
     ardentOathText: `
-Sylus summons the Insatiable Eye to crush enemies, while you charge forward with your [Fiend Reaper] to cleave through the Insatiable Eye, dealing DMG equal to 1440+780% ATK+69.4% of Max HP to all enemies.
+Сайлус призывает Ненасытный взор, чтобы сокрушить врагов, а вы бросаетесь вперед со своим [Fiend Reaper], чтобы рассечь Ненасытный взор, нанося всем врагам урон в размере 1440 + 780% от АТК + 69,4% от макс. здоровья.
         `,
     passiveSkill: "Sanguine Feast",
     passiveSkillImg: "../assets/battle-icons/a2_skill_yg_2302_01.png",
     passiveSkillText: `
-Upon entering battle, you and Sylus lose 50% of current HP and enter [Abyssal Feast] state.
-[Abyssal Feast]: When you and Sylus hit enemies with Basic Attacks (except Charged Attacks), Active Skills, or Support Skills, recover some lost HP.
+Вступив в бой, вы с Сайлусом теряете 50% текущего запаса здоровья и переходите в состояние [Abyssal Feast]. 
+[Abyssal Feast]: когда вы с Сайлусом наносите врагам урон Базовыми атаками (кроме заряженных), Активными или Навыками Поддержки, вы восстанавливаете часть потерянного здоровья.
         `,
     basicAttack: "Dream Breaker",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_02_yg_2302.png",
     basicAttackText: `
-Swing the [Fiend Reaper] to perform a 4-hit combo, dealing total DMG equal to 647+346% ATK+31.1% of Max HP.
+Взмахните [Fiend Reaper], чтобы выполнить комбо из 4 ударов, наносящих суммарный урон в размере 647 + 346% от АТК + 31,1% от макс. здоровья. 
 
-Charged Attack deals DMG equal to 204+109% ATK+9.8% of Max HP to nearby enemies. Recover 10% of Max HP for each enemy hit.
-Cannot use Charged Attack while in [Abyssal Fury] state.
+Заряженная атака наносит урон в размере 204 + 109% от АТК + 9,8% от макс. здоровья ближайшим врагам. Восстанавливает 10% от макс. здоровья за каждого пораженного врага. 
+Нельзя использовать заряженную атаку в состоянии [Abyssal Fury].
         `,
     activeSkill: "Life Sacrifice",
-    activeSkillCooldown: "5.5 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "5.5 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_03_yg_2302.png",
     activeSkillText: `
-Hold to charge the [Fiend Reaper]. Release to attack enemies in front of you.
-While charging, you take reduced DMG and recover HP when hit by enemies. The first hit taken during charging will be nullified and instantly complete the charge.
-Uncharged: Deal DMG equal to 397+212% ATK+19.1% of Max HP.
-Fully Charged: Deal DMG equal to 632+337% ATK+30.3% of Max HP.
+Удерживайте, чтобы зарядить [Fiend Reaper]. Отпустите, чтобы атаковать врагов перед собой.
+Во время зарядки вы получаете меньше урона и восстанавливаете здоровье при получении урона от врагов. Первый удар, полученный во время зарядки, обнуляет заряд и мгновенно завершает его. 
+Без зарядки: наносят урон в размере 397 + 212% от АТК + 19,1% от макс. здоровья. 
+Полная зарядка: наносят урон в размере 632 + 337% от АТК + 30,3% от макс. здоровья.
         `,
     passiveMCSkill: "Soul Pact",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_01_yg_2302.png",
     passiveMCText: `
-[Fiend Reaper] grants DMG reduction to you and Sylus that increases as HP decreases: for every 1% of Max HP lost, reduce DMG taken by 0.7%. This effect applies to you and Sylus independently. Gain increased interrupt resistance while attacking enemies.
-[Abyssal Feast] provides more HP recovery.
+[Fiend Reaper] снижает получаемый вами и Сайлусом урон, и это снижение увеличивается по мере уменьшения вашего здоровья: за каждый потерянный 1% от макс. здоровья урон снижается на 0,7%. Этот эффект действует на вас и Сайлуса независимо друг от друга. Повышается устойчивость к прерываниям при атаке врагов.
+[Abyssal Feast] ускоряет восстановление здоровья.
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG. 
-After [Abyssal Fury] ends, you and Sylus recover 20% of Max HP.        
+Команда наносит на 8% больше урона и получает на 8% меньше урона.  
+После окончания [Abyssal Fury] вы и Сайлус восстанавливаете 20% от макс. здоровья.
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%. 
-After using [Fiendish Claw], your next 3 basic attacks on-hit deal DMG equal to 121+64.8% ATK+5.8% Max HP to surrounding enemies centered on you.
-While [Abyssal Fury] is active [Fiendish Claw] cooldown is reduced.
+Увеличивает заряд Пламенной Клятвы на 20%. 
+После использования [Fiendish Claw] ваши следующие 3 базовые атаки наносят урон по области, равный 121 + 64,8% от АТК + 5,8% от макс. здоровья, по окружающим вас врагам.
+Пока активна [Abyssal Fury], время восстановления [Fiendish Claw] сокращается.
         `,
     eidolon2: `
-Energy Charge limit is raised by 1. 
-After using [Wrath Judgment] or [Wrath Judgment: Greed], your Energy Charge recovery speed is increased for 15s.
+Предел запаса зарядов энергии увеличен на 1.
+После использования [Wrath Judgment] или [Wrath Judgment: Greed] скорость восстановления заряда энергии увеличивается на 15 сек.
         `,
     eidolon3: `
-The team deals 8% more DMG. 
-When using [Wrath Judgment: Greed], you and Sylus recover 50% of Max HP. While [Abyssal Fury] is active, [Life Sacrifice] requires no charging and your Active Skills deal 30% increased DMG.
+Команда наносит на 8% больше урона.  
+При использовании [Wrath Judgment: Greed] вы и Сайлус восстанавливаете 50% от макс. здоровья. Пока активна [Abyssal Fury], [Life Sacrifice] не требует перезарядки, а ваши Активные Навыки наносят на 30% больше урона.
         `,
   },
   {
@@ -1466,69 +1467,69 @@ When using [Wrath Judgment: Greed], you and Sylus recover 50% of Max HP. While [
     weaponName: "Harrier 700",
     specialityMC: "DPS | Sustained | AoE",
     supportSkill: "Conqueror's Confinement",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_yg_2301_02.png",
     supportSkillText: `
-Sylus releases Boundless Energy to deal 239+318% ATK DMG to the target. The target is then immobilized and pulled toward him.
-[Empowered] Conqueror's Confinement: As the enemy is pulled, Boundless Energy explodes and deals 72+95% ATK DMG to targets within the area.
+Сайлус высвобождает Безграничную энергию, наносящую 239 + 318% урона от АТК. Цель обездвиживается и притягивается к нему. 
+[Empowered] Conqueror's Confinement: когда враг притягивается, Безграничная энергия взрывается и наносит 72 + 95% урона от АТК по целям в радиусе действия.
         `,
     resonanceSkill: "Boundless Protection",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_yg_2301_03.png",
     resonanceSkillText: `
-You shoot enemies with 3 instances of damage while Sylus stands before you to release Boundless Energy, dealing 1094+1458% ATK DMG and 1 [Protocore DMG].
+Вы наносите врагам урон 3 раза, а Сайлус стоит перед вами и высвобождает Безграничную энергию, нанося 1094 + 1458% урона от атаки и 1 [Protocore DMG].
         `,
     ardentOath: "Doomsday Trial",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_yg_2301_04.png",
     ardentOathText: `
-You and Sylus attack together to unleash Boundless Energy and deal DMG equal to 1440+1920% ATK to the target.
+Вы с Сайлусом атакуете вместе, чтобы высвободить Безграничную энергию и нанести противнику урон в размере 1440 + 1920% от АТК.
         `,
     passiveSkill: "Devouring Mark",
     passiveSkillImg: "../assets/battle-icons/a2_skill_yg_2301_01.png",
     passiveSkillText: `
-Your Resonance Skill and Support Skill apply [Devour Mark] to enemies, which lasts for 8s. Marked enemies can drop [Dark Energy] when you damage them. Picking up [Dark Energy] recovers a small amount of HP for you and Sylus.
-[Devour Mark]: The target is infused with energy from Sylus and is forced to attack him. Applying [Devour Mark] again on an enemy who already has it will cause the mark to enter a charging state that lasts for 8s. When the charging state ends, [Devour Mark] will deal real DMG equal to 80% of the total DMG you have dealt to the target during the charging state (including the damage dealt by basic attacks, charged attacks, active skills and Resonance Skill). Applying [Devour Mark] again during the charging state will not extend its duration.
+Ваш Навык Резонанса и Навык Поддержки накладывают на врагов [Devour Mark], которая действует в течение 8 сек. С поверженных врагов при нанесении урона может выпасть [Dark Energy]. Подбирая [Dark Energy], вы и Сайлус восстанавливаете небольшое количество здоровья. 
+[Devour Mark]: цель наполняется энергией Сайлуса и вынуждена атаковать его. Повторное применение [Devour Mark] к врагу, на котором она уже есть, переводит метку в состояние накопления, которое длится 8 секунд. По окончании этого состояния [Devour Mark] наносит реальный урон, равный 80% от общего урона, нанесенного вами цели за время накопления (включая урон от базовых атак, заряженных атак, Активных Навыков и Навыка Резонанса). Повторное применение [Devour Mark] во время накопления не продлевает ее действие.
         `,
     basicAttack: "Relentless Barrage",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1901_02_yg_2301.png",
     basicAttackText: `
-Wield the Harrier 700 to start a 4-hit combo to deal DMG. 
-First Strike: 59+79% ATK DMG
-Second Strike: 67+89% ATK DMG 
-Third Strike: 89+119% ATK DMG 
-Fourth Strike: 107+143% ATK DMG
+Используйте [Harrier 700], чтобы начать комбо из 4 ударов и нанести урон.  
+Первый удар: 59 + 79% урона от АТК.
+Второй удар: 67 + 89% урона от АТК.
+Третий удар: 89 + 119% урона от АТК.
+Четвертый удар: 107 + 143% урона от АТК.
 
-Charged Attacks will unleash a [Dark Energy] Bullet, which explodes upon hitting the target and deals 160+213% ATK DMG.
+Заряженные атаки выпускают пулю [Dark Energy], которая взрывается при попадании в цель и наносит 160 + 213% урона от АТК.
         `,
     activeSkill: "Boundless Gunfire",
-    activeSkillCooldown: "10 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "10 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1901_03_yg_2301.png",
     activeSkillText: `
-Move the joystick to sprint and quickly spin, dealing a total of 342+456% ATK DMG to nearby enemies.
+Двигайте джойстик, чтобы бежать и быстро вращаться, нанося ближайшим врагам в общей сложности 342 + 456% урона от атаки.
         `,
     passiveMCSkill: "Limitless Recovery",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1901_01_yg_2301.png",
     passiveMCText: `
-When an Active Skill hits a target with [Devour Mark], there is a 50% chance to reduce Active Skill cooldown by 1s and recover a small amount of Energy Charge.
+Когда Активный Навык поражает цель с меткой [Devour Mark], с вероятностью 50% время восстановления Активного Навыка сокращается на 1 сек., а заряд энергии восстанавливается на небольшую величину.
         `,
-    eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG. 
-When picking up [Dark Energy], your ATK is increased by 3.5% for 5s. This effect can stack up to 3 times.        
+    eidolon0: `     
+Команда наносит на 8% больше урона и получает на 8% меньше урона.  
+При получении [Dark Energy] ваша АТК увеличивается на 3,5% на 5 сек. Этот эффект может суммироваться до 3 раз. 
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%. 
-When you pick up [Dark Energy], you gain an additional effect that applies [Devour Mark] to the next enemy you damage.
+Увеличивает заряд Пламенной клятвы на 20%.  
+Когда вы подбираете [Dark Energy], вы получаете дополнительный эффект, который накладывает [Devour Mark] на следующего поражённого вами врага.
         `,
     eidolon2: `
-Energy Charge limit raised by 1. 
-When you pick up [Dark Energy], a small amount of Energy Charge is restored.
+Предел запаса зарядов энергии увеличен на 1.
+При получении [Dark Energy] восстанавливается небольшое количество заряда энергии.
         `,
     eidolon3: `
-The team deals 8% more DMG. 
-When applying [Devour Mark] to an enemy that already has a [Devour Mark], directly deal 60+80% ATK DMG.
+Команда наносит на 8% больше урона.  
+При наложении [Devour Mark] на противника, на котором уже есть [Devour Mark], урон напрямую увеличивается на 60 + 80% от АТК.
         `,
   },
   {
@@ -1538,31 +1539,31 @@ When applying [Devour Mark] to an enemy that already has a [Devour Mark], direct
     companionName: "Sylus: Visitor",
     speciality: "DPS | Single-target",
     supportSkill: "Shattering Burst",
-    supportSkillCooldown: "14 sec.",
+    supportSkillCooldown: "14 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_yg_2303_02.png",
     supportSkillText: `
-Sylus jumps closer to the target and punches the ground to deal DMG equal to 228+304% ATK.
-[Empowered] Shattering Burst: Sylus jumps closer to the target and punches the ground. He infuses Dark Energy into the earth and makes it explode, dealing DMG equal to 321+429% ATK and creating a [Synchronous Force Field].
-[Synchronous Force Field]: Increases your and Sylus's ATK by 8% and [Synergy] recovery rate by 30% for 12s.
+Сайлус подпрыгивает ближе к цели и ударяет кулаком по земле, нанося урон, равный 228 + 304% от АТК. 
+[Empowered] Shattering Burst: Сайлус подпрыгивает ближе к цели и ударяет кулаком по земле. Он наполняет землю темной энергией, и она взрывается, нанося урон, равный 321 + 429% от АТК, и создавая [Synchronous Force Field]. 
+[Synchronous Force Field]: повышает вашу АТК и АТК Сайлуса на 8% и скорость восстановления [Synergy] на 30% на 12 сек.
         `,
     resonanceSkill: "Shadowy Duo Strike",
-    resonanceSkillCooldown: "18 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "18 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_yg_2303_03.png",
     resonanceSkillText: `
-You and Sylus perform a multi-hit melee combo on the target to deal 950+1266% ATK DMG and 1 [Protocore DMG].        
+Вы с Сайлусом наносите по цели серию ударов в ближнем бою, нанося 950 + 1266% урона от атаки и 1 [Protocore DMG].      
         `,
     ardentOath: "Thunderous Cryshock",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_yg_2303_04.png",
     ardentOathText: `
-Your and Sylus's Evols resonate before you attack the enemy together and deal 1200+1600% ATK DMG.
+Вы с Сайлусом резонируете перед тем, как вместе атаковать врага, и наносите 1200 + 1600% урона от атаки.
         `,
     passiveSkill: "Team Attack",
     passiveSkillImg: "../assets/battle-icons/a2_skill_yg_2303_01.png",
     passiveSkillText: `
-When your and Sylus's attacks hit enemy targets, you gain [Synergy]. When [Synergy] is full, using [Shattering Burst] will consume all [Synergy] to transform it into [Empowered Shattering Burst].
-After you stop dealing DMG for 3s. [Synergy] will start to decrease.
+Когда ваши атаки и атаки Сайлуса поражают вражеские цели, вы получаете [Synergy]. Когда [Synergy] полностью восстановлена, использование [Shattering Burst] расходует всю [Synergy], превращая ее в [Empowered Shattering Burst].
+Через 3 секунды после того, как вы перестанете наносить урон, [Synergy] начнет уменьшаться.
         `,
   },
   {
@@ -1618,12 +1619,6 @@ Netherseal Slash [Empowered]: наносит повышенный урон в р
     basicAttack: "Azure Cleave",
     basicAttackImg: "../assets/battle-icons/basic-attack.png",
     basicAttackText: `
-Wield Azuregaze to attack enemies.
-First Strike: 74+39% ATK+3.5% of Max HP DMG.
-Second Strike: 66+34% ATK+3.2% of Max HP DMG.
-Third Strike: Thrust Azuregaze upward, dealing DMG equal to 135+72% ATK+6.5% of Max HP. This attack is not considered the final hit of Basic Attack. After the upward strike, you enter [Sword Stance]. While in [Sword Stance], different attacks can be derived based on [Paired Knot].
-Charged Attack slashes forward, dealing DMG equal to 174+93% ATK+8.4% of Max HP.
-
 Используйте [Azuregaze], чтобы атаковать врагов. 
 Первый удар: 74 + 39% от АТК + 3,5% от макс. здоровья. 
 Второй удар: 66+34% от АТК + 3,2% от макс. здоровья. 
@@ -1642,6 +1637,7 @@ Charged Attack slashes forward, dealing DMG equal to 174+93% ATK+8.4% of Max HP.
     passiveMCSkillImg: "../assets/battle-icons/mc-passive-skill.png",
     passiveMCText: `
 После выполнения определенных атак вы переходите в [Sword Stance]. Это состояние заканчивается при движении, атаке или в определенных обстоятельствах. Пока оно длится, вас невозможно остановить. В это время НАЖМИТЕ кнопку Базовая атака, чтобы выполнить [Paired Knot: Yang] или УДЕРЖИВАЙТЕ кнопку Базовая атака, чтобы выполнить [Paired Knot: Yin].
+
 [Paired Knot: Yang]: вы выходите из состояния [Sword Stance] и взмахиваете мечом вправо перед собой, нанося урон в размере 135 + 72% от АТК + 6,5% от макс. здоровья. Пока вы находитесь в этом состоянии, вас невозможно остановить. Эта атака считается завершающим ударом Базовой атаки. Если эта атака накладывает [Bingdi Lotus], то всегда накладывает [Bingdi Lotus: Yang].
 [Paired Knot: Yin]: вы выходите из состояния [Sword Stance] и взмахиваете мечом влево перед собой, нанося урон в размере 135 + 72% от АТК + 6,5% от макс. здоровья. Пока вы находитесь в этом состоянии, вас невозможно остановить. Эта атака считается завершающим ударом Базовой атаки. Если эта атака накладывает [Bingdi Lotus], то всегда накладывает [Bingdi Lotus: Yin].
         `,
@@ -1661,11 +1657,6 @@ Charged Attack slashes forward, dealing DMG equal to 174+93% ATK+8.4% of Max HP.
 В бою вместе с Повелителем Преисподней (Caleb: Netherlord) вы начинаете с 42% энергии Клятвы, а время действия ослабления противника увеличивается на 1 сек. Урон, наносимый при повторном применении [Ghost], увеличивается на 10%.
         `,
     eidolon3: `
-The team deals 8% more DMG.
-During [Yin-Yang Union], when your Active Skill hits, you gain [Lotus Seed]. This effect can trigger only once per Active Skill. When your Charged Attack hits an enemy, it consumes [Lotus Seed] to unleash an additional shockwave at the target's location, dealing AoE DMG equal to 327+175% ATK+15.7% of Max HP. If the shockwave hits during [Yin-Yang Union], enemies struck are marked as [Ghost]. This effect can trigger only once per Charged Attack.
-When [Yin-Yang Rift] appears, you restore an additional 11% Oath Energy. This effect is not affected by Oath Recovery Boost.
-DMG dealt by Ardent Oath [Fate Unforgotten] can trigger critical hits.
-
 Команда наносит на 8% больше урона. 
 Во время [Yin-Yang Union], когда ваш Активный Навык наносит удар, вы получаете [Lotus Seed]. Этот эффект может срабатывать только один раз за использование Активного Навыка. Когда ваша заряженная атака попадает по врагу, она расходует [Lotus Seed], создавая дополнительную ударную волну в месте нахождения цели и нанося урон по области в размере 327 + 175% от АТК + 15,7% от макс. здоровья. Если ударная волна попадает по врагу во время [Yin-Yang Union], то враг помечается как [Ghost]. Этот эффект может сработать только один раз за заряженную атаку. 
 Когда появляется [Yin-Yang Rift], вы восстанавливаете дополнительно 11% энергии Клятвы (этот эффект не может быть увеличен с помощью Oath Recovery Boost). 
