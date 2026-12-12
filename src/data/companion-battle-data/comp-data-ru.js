@@ -574,7 +574,7 @@ Enemies hit by [Terminus Arrow] or [Divine Sever] take 30% more DMG for 4s. When
     weaponName: "Sacred Rainfall",
     specialityMC: "DPS | Burst | Single-target",
     supportSkill: "Return Unto Oblivion",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 ctr.",
     supportSkillImg: "../assets/battle-icons/a2_skill_ys_2204_02.png",
     supportSkillText: `
 Zayne forms hand seals to gather power, summoning 4 talismans to attack the enemy, dealing 260+348% ATK DMG in total.
@@ -651,67 +651,67 @@ This effect can trigger only once per use of Piercing Rain.
     weaponName: "Everlasting Song",
     specialityMC: "Support | AoE | Heal",
     supportSkill: "Ward of Curses",
-    supportSkillCooldown: "15 sec.",
+    supportSkillCooldown: "15 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_ys_2202_02.png",
     supportSkillText: `
-Zayne wields his scepter and begins an incantation, granting you and himself Ward of Curses.
-Ward of Curses can absorb DMG up to 240% of its target's DEF.
-[Empowered] Ward of Curses: Zayne gains 1 stack of [Divine Prayer] and triggers [Eternal sin] at your location.
+Зейн взмахивает скипетром и начинает произносить заклинание, наделяющее вас и его самого защитой от проклятий. 
+Защита от проклятий может поглощать урон в размере до 240% от защиты цели. 
+[Empowered] Ward of Curses: Зейн получает 1 заряд [Divine Prayer] и активирует [Eternal sin] в том месте, где вы находитесь.
         `,
     resonanceSkill: "Thorny Punishment",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ys_2202_03.png",
     resonanceSkillText: `
-Zayne uses magic to summon brambles to ensnare his target, dealing AoE DMG equal to 790+421% ATK+1670% DEF and 1 [Protocore DMG]. He also gains 1 stack of [Divine Prayer].
+Зейн использует магию, чтобы призвать заросли ежевики и опутать ею свою цель, нанося урон по области в размере 790 + 421% от АТК + 1670% от защиты и 1 [Protocore DMG]. Он также получает 1 заряд [Divine Prayer].
         `,
     ardentOath: "Verglas Cage",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_ys_2202_04.png",
     ardentOathText: `
-You and Zayne use a scepter to summon a loveless, harsh frost energy, then strike the ground, causing ice to explode and dealing massive DMG equal to 1440+780% of your combined ATK+3060% combined DEF.
+Вы с Зейном используете скипетр, чтобы призвать суровую ледяную энергию, лишенную любви, а затем ударяете по земле, вызывая взрыв и нанося огромный урон, равный 1440 + 780% от АТК + 3060% от защиты.
         `,
     passiveSkill: "Divine Prayer",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ys_2202_01.png",
     passiveSkillText: `
-Upon entering battle, Zayne gains a stack of [Divine Prayer], up to 5 stacks.
-When your last Basic Attack in a combo hits the target, Zayne gains 1 stack of [Divine Prayer].
-When your Charged Attack hits an enemy, Zayne consumes 1 stack of [Divine Prayer] to trigger Eternal Sin.
-Eternal Sin: Deals DMG to enemies within range equal to Zayne's 192+102% ATK + 406% DEF.
+В начале боя Зейн получает заряд [Divine Prayer], до 5 зарядов. 
+Когда ваша последняя базовая атака в комбо поражает цель, Зейн получает 1 заряд [Divine Prayer]. 
+Когда ваша заряженная атака поражает врага, Зейн расходует 1 заряд [Divine Prayer], чтобы активировать [Eternal Sin]. 
+[Eternal Sin]: наносит врагам урон в радиусе, равном 192 + 102% от АТК + 406% от защиты Зейна.
         `,
     basicAttack: "Offering From On High",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1903_02_YS_2202.png",
     basicAttackText: `
-Wield a wand to start a combo up to 4 hits. Deals DMG equal to 288+154% ATK +609% DEF.
-Charged Attack forces the enemy into the air, dealing DMG equal to 167+89% ATK + 353% DEF.
+Используйте жезл, чтобы начать комбо из 4 ударов. Наносит урон, равный 288 + 154% от АТК + 609% от защиты.
+Заряженная атака подбрасывает противника в воздух, нанося урон, равный 167 + 89% от АТК + 353% от защиты.
         `,
     activeSkill: "Sacred Signs",
-    activeSkillCooldown: "10 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "10 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1903_03_YS_2202.png",
     activeSkillText: `
-Create a Sacred Sign at the target location that inflicts 6 instances of DMG on enemies within its range, each dealing 52+28% ATK+111% DEF DMG.
+Создайте священный знак в указанном месте, который наносит врагам в радиусе действия урон 6 раз, каждый из которых составляет 52 + 28% от АТК + 111% от защиты.
         `,
     passiveMCSkill: "Divine Precerm",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1903_01_YS_2202.png",
     passiveMCText: `
-During a Dodge, you can use your basic attack. When you use an Active Skill, Zayne gains 1 stack of [Divine Prayer] restoring both of your HP equal to 1000+2.5% of your Max HP in 5s.
+Во время уклонения вы можете использовать базовую атаку. При использовании Активного Навыка Зейн получает 1 заряд [Divine Prayer], который восстанавливает 1000 + 2,5 % от вашего макс. здоровья за 5 сек.
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG. 
-When fighting alongside Foreseer, [Eternal Sin] DMG is increased by 25%.        
+Команда наносит на 8% больше урона и получает на 8% меньше урона.  
+При сражении вместе с Провидцем (Zayne: Foreseer) урон от [Eternal Sin] увеличивается на 25%.
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%. 
-When you and Foreseer are under [Ward of Curses], DMG dealt is increased by 12%.
+Увеличивает заряд Пламенной Клятвы на 20%.  
+Когда вы и Провидец находитесь под действием [Ward of Curses], наносимый урон увеличивается на 12%.
         `,
     eidolon2: `
-Energy Charge limit is raised by 1. 
-When using a Resonance Skill, Foreseer additionally gains 1 stack of [Divine Prayer], and your DMG is increased by 10% for 10s.
+Предел запаса зарядов энергии увеличен на 1.  
+При использовании Навыка Резонанса Провидец (Zayne: Foreseer) дополнительно получает 1 заряд [Divine Prayer], а ваш урон увеличивается на 10% на 10 сек.
         `,
     eidolon3: `
-The team deals 8% more DMG. 
-Every 6 seconds Foreseer gains 1 stack of [Divine Prayer].
+Команда наносит на 8% больше урона.  
+Каждые 6 секунд Провидец (Zayne: Foreseer) получает 1 заряд [Divine Prayer].
         `,
   },
   {
@@ -721,31 +721,31 @@ Every 6 seconds Foreseer gains 1 stack of [Divine Prayer].
     companionName: "Zayne: Medic of the Arctic",
     speciality: "Support | Dispel",
     supportSkill: "Snowfall",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_ys_2206_02.png",
     supportSkillText: `
-Zayne summons Snowfall at the center of enemy area, dealing AoE DMG equal to 208+275% ATK to surrounding enemies.
-[Empowered] Snowfall: Attack frequency of Snowfall increases.
-Upon hitting target(s), Snowfall will freeze them for 4s.
+Зейн призывает Снегопад в центр вражеской территории, нанося окружающим врагам урон по области, равный 208 + 275% от АТК. 
+[Empowered] Snowfall: частота атак Снегопада увеличивается. 
+При попадании по цели(ям) Снегопад замораживает ее(их) на 4 секунды.
         `,
     resonanceSkill: "Guardian of Snow",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ys_2206_03.png",
     resonanceSkillText: `
-Zayne returns to your side and attacks the target with you, dealing AoE DMG equal to 362+482% ATK and 1 [Protocore DMG].
-After using a Resonance Skill, your attacks will have a 40% DMG buff for 8s.
+Зейн возвращается к вам и атакует цель вместе с вами, нанося урон по площади, равный 362 + 482 % от АТК и 1 [Protocore DMG]. 
+После использования Навыка Резонанса ваши атаки будут наносить на 40% больше урона в течение 8 сек.
         `,
     ardentOath: "Relentless Snow",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_ys_2206_04.png",
     ardentOathText: `
-Zayne's Evol field explodes into numerous ice shards to pierce enemies. You use Winter's Bow to fire frost projectiles at them, dealing AoE DMG equal to 1200+1600% of your ATK.
+Поле Эвола Зейна взрывается, разлетаясь на множество ледяных осколков, которые пронзают врагов. Вы стреляете в них ледяными снарядами из лука Зимы, нанося урон по площади в размере 1200 + 1600% от вашей АТК.
         `,
     passiveSkill: "Wintery Immortality",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ys_2206_01.png",
     passiveSkillText: `
-When fighting alongside Zayne, you recover 0.4% HP every second, and your Energy Recovery SPD is increased by 25%. Zayne regularly eliminates all your debuff.   
+Сражаясь бок о бок с Зейном, вы восстанавливаете 0,4% здоровья в секунду, а скорость восстановления [Energy Charge] увеличивается на 25%. Зейн регулярно снимает с вас все дебаффы.
         `,
   },
   {
@@ -755,34 +755,32 @@ When fighting alongside Zayne, you recover 0.4% HP every second, and your Energy
     companionName: "Zayne: Dawnbreaker",
     speciality: "Burst | Single-target",
     supportSkill: "Dawnfrost Scythe",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_ys_2205_02.png",
     supportSkillText: `
-Zayne creates an ice spear that quickly stretches forward, dealing 626+835% AoE DMG along its path. 
-[Empowered] Dawnfrost Scythe: The ice spear will explode after a short while, dealing an additional 54+72% ATK DMG.
+Зейн создает ледяное копье, которое быстро устремляется вперед, нанося по пути 626 + 835% урона по области.  
+[Empowered] Dawnfrost Scythe: через некоторое время ледяное копье взрывается, нанося дополнительный урон в размере 54 + 72% от АТК.
         `,
     resonanceSkill: "Ghostly Reverberation",
-    resonanceSkillCooldown: "20 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "20 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ys_2205_03.png",
     resonanceSkillText: `
-You and Zayne conjure ice spears to impale the enemy. After the spears explode, they deal 252 + 336% ATK.
-DMG to each enemy in the area, along with 1 point of [Protocore DMG]. Additionally, you and Zayne gain Reverberation of the departed souls allowing for immediate HP recovery.
+Вы с Зейном создаёте ледяные копья, чтобы пронзить ими врага. После взрыва копий они наносят 252 + 336% урона от АТК каждому противнику в радиусе действия, а также 1 очко [Protocore DMG]. Кроме того, вы с Зейном получаете [Reverberation] ушедших душ, что позволяет вам мгновенно восстанавливать здоровье. 
 
-Reverberation:
-During Reverberation, Zayne will be empowered, bolstering his resilience to interruptions, but he will no longer dodge enemy attacks. He deals increased DMG as the target's HP decreases. The lower the HP, the greater the DMG.
-With Reverberation, your resilience to interruptions is strengthened, and the final hit of your basic combo inflicts increased DMG. The lower the target's HP, the greater your DMG.
+[Reverberation]: во время [Reverberation] Зейн получает усиление, повышающее его устойчивость к прерываниям, но он больше не уклоняется от вражеских атак. По мере уменьшения здоровья цели он наносит всё больший урон. Чем меньше здоровья, тем больше урон. 
+С [Reverberation] ваша устойчивость к прерываниям повышается, а последний удар вашего базового комбо наносит повышенный урон. Чем меньше здоровья цели, тем больше урон.
         `,
     ardentOath: "Chilling Blossom",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_ys_2205_04.png",
     ardentOathText: `
-You resonate with Zayne's Evol. As he creates numerous ice spears to impale the enemy, you gather ice and snow with your Frost Longbow, shooting it towards the enemy from mid-air. Together, you deal AoE DMG of 1200 + 1600% ATK.
+Вы резонируете с Эволом Зейна. Пока он создает множество ледяных копий, чтобы пронзить врага, вы собираете лед и снег с помощью своего Ледяного лука и стреляете ими во врага с высоты. Вместе вы наносите урон по области в размере 1200 + 1600% от АТК.
         `,
     passiveSkill: "Frostborne",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ys_2205_01.png",
     passiveSkillText: `
-When you and Zayne are granted [Reverberation] and defeat an enemy, recover 0.3 [Energy Charge] and reduce the cooldown of Resonance Skills by 2s. This effect can only be triggered once every 3s.    
+Когда вы с Зейном получаете [Reverberation] и побеждаете врага, вы восстанавливаете 0,3 [Energy Charge] и сокращаете время восстановления Навыка Резонанса на 2 секунды. Этот эффект может срабатывать не чаще одного раза в 3 секунды.
         `,
   },
   {
@@ -792,30 +790,30 @@ When you and Zayne are granted [Reverberation] and defeat an enemy, recover 0.3 
     companionName: "Zayne: Linkon doctor",
     speciality: "Heal | Control",
     supportSkill: "Healing Rime",
-    supportSkillCooldown: "15 sec.",
+    supportSkillCooldown: "15 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_ys_2201_02.png",
     supportSkillText: `
-Zayne releases rime at your location healing the target and inflicting AoE DMG equal to 75+100% ATK to surrounding enemies.
-The healing potency of the rime is 121+161% of Zayne's ATK.
-[Empowered] Healing Rime: When the rime hits surrounding enemies, it will Freeze them for 4s.
+Зейн выпускает иней в том месте, где вы находитесь, исцеляя цель и нанося окружающим врагам урон по площади, равный 75 + 100% от АТК. 
+Сила исцеления инея составляет 121 + 161% от АТК Зейна. 
+[Empowered] Healing Rime: когда иней поражает окружающих врагов, он замораживает их на 4 секунды.
         `,
     resonanceSkill: "Icy Bolt",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ys_2201_03.png",
     resonanceSkillText: `
-Your Evol resonates with Zayne's. Summon Winter's Bow before firing at enemies. Upon hitting its first target, the arrow explodes, dealing AoE DMG equal to 296+394% ATK and Freezes your enemies for 4s. Then, Zayne teleports to the targets' Iodation and deals AoE DMG equal to 296+394% ATK and 1 [Protocore DMG].      
+Ваш Эвол резонирует с Эволом Зейна. Призовите Зимний лук и выстрелите во врагов. При попадании в первую цель стрела взрывается, нанося урон по площади в размере 296 + 394% от АТК и замораживая врагов на 4 секунды. Затем Зейн телепортируется к месту появления цели и наносит урон по площади в размере 296 + 394% от АТК и 1 [Protocore DMG].
         `,
     ardentOath: "Hoarfrost Saber",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_ys_2201_04.png",
     ardentOathText: `
-Zayne's Evol field produces numerous ice shards to pierce enemies. You use Winter's Bow to fire frost projectiles at them, dealing massive DMG equal to 1200+1600% ATK DMG.
+Поле Эвола Зейна выпускает множество ледяных осколков, которые пронзают врагов. Вы стреляете в них ледяными снарядами из лука Зимы, нанося огромный урон в размере 1200 + 1600% от урона от АТК.
         `,
     passiveSkill: "Verglas",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ys_2201_01.png",
     passiveSkillText: `
-When attacking Frozen enemies with Zayne, deal 20% more DMG.
+Когда вы атакуете замороженых врагов с помощью Зейна, вы наносите на 20% больше урона.
         `,
   },
   {

@@ -678,8 +678,8 @@ You and Zayne use a scepter to summon a loveless, harsh frost energy, then strik
     passiveSkillText: `
 Upon entering battle, Zayne gains a stack of [Divine Prayer], up to 5 stacks.
 When your last Basic Attack in a combo hits the target, Zayne gains 1 stack of [Divine Prayer].
-When your Charged Attack hits an enemy, Zayne consumes 1 stack of [Divine Prayer] to trigger Eternal Sin.
-Eternal Sin: Deals DMG to enemies within range equal to Zayne's 192+102% ATK + 406% DEF.
+When your Charged Attack hits an enemy, Zayne consumes 1 stack of [Divine Prayer] to trigger [Eternal Sin].
+[Eternal Sin]: Deals DMG to enemies within range equal to Zayne's 192+102% ATK + 406% DEF.
         `,
     basicAttack: "Offering From On High",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1903_02_YS_2202.png",
@@ -747,7 +747,7 @@ Zayne's Evol field explodes into numerous ice shards to pierce enemies. You use 
     passiveSkill: "Wintery Immortality",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ys_2206_01.png",
     passiveSkillText: `
-When fighting alongside Zayne, you recover 0.4% HP every second, and your Energy Recovery SPD is increased by 25%. Zayne regularly eliminates all your debuff.   
+When fighting alongside Zayne, you recover 0.4% HP every second, and your [Energy Charge] Recovery SPD is increased by 25%. Zayne regularly eliminates all your debuff.   
         `,
   },
   {
@@ -768,12 +768,10 @@ Zayne creates an ice spear that quickly stretches forward, dealing 626+835% AoE 
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ys_2205_03.png",
     resonanceSkillText: `
-You and Zayne conjure ice spears to impale the enemy. After the spears explode, they deal 252 + 336% ATK.
-DMG to each enemy in the area, along with 1 point of [Protocore DMG]. Additionally, you and Zayne gain Reverberation of the departed souls allowing for immediate HP recovery.
+You and Zayne conjure ice spears to impale the enemy. After the spears explode, they deal 252 + 336% ATK DMG to each enemy in the area, along with 1 point of [Protocore DMG]. Additionally, you and Zayne gain [Reverberation] of the departed souls allowing for immediate HP recovery.
 
-Reverberation:
-During Reverberation, Zayne will be empowered, bolstering his resilience to interruptions, but he will no longer dodge enemy attacks. He deals increased DMG as the target's HP decreases. The lower the HP, the greater the DMG.
-With Reverberation, your resilience to interruptions is strengthened, and the final hit of your basic combo inflicts increased DMG. The lower the target's HP, the greater your DMG.
+[Reverberation]: During [Reverberation], Zayne will be empowered, bolstering his resilience to interruptions, but he will no longer dodge enemy attacks. He deals increased DMG as the target's HP decreases. The lower the HP, the greater the DMG.
+With [Reverberation], your resilience to interruptions is strengthened, and the final hit of your basic combo inflicts increased DMG. The lower the target's HP, the greater your DMG.
         `,
     ardentOath: "Chilling Blossom",
     ardentOathCost: "100% Oath Energy",
