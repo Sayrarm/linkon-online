@@ -574,70 +574,70 @@ Enemies hit by [Terminus Arrow] or [Divine Sever] take 30% more DMG for 4s. When
     weaponName: "Sacred Rainfall",
     specialityMC: "DPS | Burst | Single-target",
     supportSkill: "Return Unto Oblivion",
-    supportSkillCooldown: "10 ctr.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_ys_2204_02.png",
     supportSkillText: `
-Zayne forms hand seals to gather power, summoning 4 talismans to attack the enemy, dealing 260+348% ATK DMG in total.
-[Empowered] Return Unto Oblivion: The number of talismans is increased to 6, dealing 372+492% ATK DMG in total.
+Зейн складывает руки в рунах, чтобы собрать силу, и призывает 4 талисмана для атаки противника, нанося в общей сложности 260 + 348% урона от АТК. 
+[Empowered] Return Unto Oblivion: количество талисманов увеличивается до 6, нанося в общей сложности 372 + 492% урона от АТК.
         `,
     resonanceSkill: "Orchid Metamorphosis",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ys_2204_03.png",
     resonanceSkillText: `
-Zayne teleports to you and resonates to expand the Orchid Field, dealing 632+842% ATK DMG and 1 [Protocore DMG] to enemies in a large area, and applies [Shattered Jade] to enemies hit.
+Зейн телепортируется к вам и резонирует, расширяя Поле Орхидеи, нанося врагам в большой области 632 + 842% урона от АТК и 1 [Protocore DMG], а также накладывает на пораженных врагов эффект [Shattered Jade].
         `,
     ardentOath: "Bamboo Mirage",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_ys_2204_04.png",
     ardentOathText: `
-You and Zayne cast a spell together, gathering heavenly and earthly energy to create a mirage of bamboo. In the mirage, many talismans will attack the enemy, dealing 1440+1920% ATK DMG in total.
+Вы с Зейном вместе произносите заклинание, собирая небесную и земную энергию, чтобы создать мираж из бамбука. В этом мираже множество талисманов атакуют врага, нанося в общей сложности 1440 + 1920% урона от АТК.
         `,
     passiveSkill: "Jadesunder",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ys_2204_01.png",
     passiveSkillText: `
-When you and Zayne strike an enemy in [Shattered Jade] state, [Jadesunder Intention] will be inflicted on the enemy. When [Jadesunder Intention] reaches the upper limit, [Jadesunder] is triggered, dealing 233+310% ATK DMG to the enemy. The effect can be triggered for multiple times when the enemy is under [Shattered Jade] state.
+Когда вы с Зейном наносите удар по врагу в состоянии [Shattered Jade], на него накладывается [Jadesunder Intention]. Когда [НJadesunder Intention] достигает верхнего предела, активируется [Jadesunder], наносящий врагу 233 + 310% урона от АТК. Эффект может срабатывать несколько раз, пока враг находится в состоянии [Shattered Jade].
         `,
     basicAttack: "Wind Leaf",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1904_02_YS_2204.png",
     basicAttackText: `
-Wield a sword for a multi-hit combo to deal DMG. 
-First Strike: 75+100% ATK DMG
-Second Strike: 75+100% ATK DMG 
-Third Strike: 90+121% ATK DMG 
-Fourth Strike: 121+161% ATK DMG
+Используйте меч для нанесения нескольких ударов подряд, чтобы нанести урон.  
+Первый удар: 75 + 100% урона от АТК.
+Второй удар: 75+100% урона от АТК.
+Третий удар: 90+121% урона от АТК.
+Четвертый удар: 121+161% урона от АТК.
 
-Charged Attack will unleash a single slash, inflicting AoE DMG equal to 141+188% ATK.
+Заряженная атака наносит один удар, наносящий урон по площади в размере 141 + 188% от АТК.
         `,
     activeSkill: "Spiritual Sword",
-    activeSkillCooldown: "8 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "8 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1904_03_YS_2204.png",
     activeSkillText: `
-Raise the sword to summon multiple spiritual swords, then thrust them all forward to deal multiple segments of DMG equal to 404+539% ATK.
+Поднимите меч, чтобы призвать несколько духовных мечей, а затем направьте их все вперед, чтобы нанести несколько ударов, каждый из которых наносит урон в размере 404 + 539% от АТК.
         `,
     passiveMCSkill: "Piercing Rain",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1904_01_YS_2204.png",
     passiveMCText: `
-Within 13s after using [Orchid Metamorphosis], [Orchid Metamorphosis] will be replaced by [Piercing Rain]. When the skill is replaced, [Piercing Rain] can be used for up to 3 times.
-[Piercing Rain]: Use a sword to perform two consecutive attacks, dealing 205+273% ATK DMG in total. The damage dealt will be counted as Resonance Skill DMG.
+Через 13 секунд после использования [Orchid Metamorphosis], [Orchid Metamorphosis] будет заменена на [Piercing Rain]. После замены навыка [Piercing Rain] можно использовать до 3 раз.
+[Piercing Rain]: нанесите два последовательных удара мечом, наносящих в общей сложности 205 + 273% урона от АТК. Нанесенный урон будет засчитан как урон от Навыка Резонанса.
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG. 
-Enemies inflicted with [Shattered Jade] have their DEF reduced by 10%.        
+Команда наносит на 8% больше урона и получает на 8% меньше урона.  
+У врагов, пораженных [Shattered Jade], защита снижена на 10%.  
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%. 
-When fighting alongside Master of Fate, the enemy's weakened state is extended by 2 seconds Each time an enemy in weakened state is hit, the damage it sustains increases by 0.5%, up to a maximum of 10%.
+Увеличивает заряд Пламенной Клятвы на 20%.  
+При сражении вместе с Повелителем судьбы (Zayne: Master of Fate) ослабленное (weakness) состояние противника продлевается на 2 секунды. При каждом ударе по противнику в ослабленном состоянии получаемый им урон увеличивается на 0,5%, но не более чем на 10 %.
         `,
     eidolon2: `
-Energy Charge limit is raised by 1. 
-When triggering [Jadesunder], a small amount of Energy Charge is restored.
+Предел запаса зарядов энергии увеличен на 1.
+При активации [Jadesunder] восстанавливается небольшое количество [Energy Charge].
         `,
     eidolon3: `
-The team deals 8% more DMG. 
-[Jadesunder] DMG is increased by 100%. During skill replacement, [Piercing Rain] can be used 1 additional time. When Piercing Rain hits enemies, its cooldown is reduced by 0.5s.
-This effect can trigger only once per use of Piercing Rain.
+Команда наносит на 8% больше урона.  
+[Jadesunder] Урон увеличен на 100%. Во время смены навыка [Piercing Rain] может быть использован на 1 раз больше. При попадании [Piercing Rain] по врагам время восстановления навыка сокращается на 0,5 сек. 
+Этот эффект может срабатывать только один раз за использование [Piercing Rain].
         `,
   },
   {
