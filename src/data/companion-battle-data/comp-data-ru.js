@@ -829,25 +829,26 @@ When attacking Frozen enemies with Zayne, deal 20% more DMG.
     weaponName: "Ballad of Ebbs",
     specialityMC: "DPS | Burst | Single-target",
     supportSkill: "Tide Cleaver",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_ry_2507_02.png",
     supportSkillText: `
-Rafayel throws his Tidebreaker Trident at a target and then recalls it, dealing DMG equal to 360+192% ATK+761% DEF to enemies in range. During the skill, Rafayel becomes unstoppable throughout.
-When a Charged Attack empowered by [Sea God Mark] hits an enemy, it reduces the Support Skill cooldown by 1.5s. This effect can only be triggered once per attack.
-[Empowered] Tide Cleaver: Rafayel's Tidebreaker Trident is enhanced with lightning, increasing DMG to 468+249% ATK+989% DEF.
+Рафаэль бросает свой Трезубец Разрушителя Вод в цель, а затем отзывает его, нанося врагам в радиусе действия урон в размере 360 + 192% от АТК + 761% от защиты. Во время действия навыка Рафаэля невозможно остановить. 
+Когда заряженная атака, усиленная [Sea God Mark], поражает врага, время восстановления Навыка Поддержки сокращается на 1,5 сек. Этот эффект может быть активирован только один раз за атаку. 
+
+[Empowered] Tide Cleaver: Трезубец Разрушителя Вод Рафаэля заряжается молнией, увеличивая урон до 468 + 249% от АТК + 989% от защиты.
         `,
     resonanceSkill: "Cerulean Verdict",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ry_2507_03.png",
     resonanceSkillText: `
-You and Rafayel resonate with the power of the ocean together, unleash towering waves infused with lightning that gather enemies in range, and command the tides to deal massive DMG equal to 1311+699% ATK+2773% DEF in total and 1 [Protocore DMG] to enemies in range.
+Вы с Рафаэлем вместе резонируете с силой океана, обрушиваете на врагов огромные волны, пронизанные молниями, и повелеваете приливами, наносящими огромный урон, равный 1311 + 699 % от АТК + 2773 % от защиты, а также 1 [Protocore DMG] врагам в радиусе действия.
         `,
     ardentOath: "Deluge Covenant",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_ry_2507_04.png",
     ardentOathText: `
-You resonate with Rafayel's Evol, summoning tides and lightning to attack the enemy, dealing massive DMG equal to 1800+960% ATK+3820% DEF.
+Вы резонируете с Эволом Рафаэля, призывая волны и молнии для атаки противника и нанося огромный урон, равный 1800 + 960 % от АТК + 3820 % от защиты.
         `,
     passiveSkill: "Deepfall Rite",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2507_01.png",
@@ -857,6 +858,12 @@ When Rafayel uses his Support Skill or [Empowered] Support Skill, he accumulates
 While [Divine Favor] is active, your Active Skill generates a [Lightning Crystal] when it hits an enemy. This effect can only be triggered once per skill use.
 While [Divine Favor] is active, your Dodge is empowered by waves, allowing you to activate [Lightning Crystals] along the path and deal DMG equal to 32+17% ATK+68% DEF. 
 [Lightning Crystal]: When activated, restores 0.3 Energy Charge, reduces Active Skill cooldown by 3.3s, and generates [Lightning Tide]. [Lightning Tide] deals DMG equal to 450+240% ATK+951% DEF and activates other nearby [Lightning Crystals]. When [Divine Favor] ends, all [Lightning Crystals] are immediately activated.
+
+Вступив в бой, Рафаэль наделяет вас [Sea God Mark]. При выполнении заряженной атаки [Sea God Mark] расходуется, усиливая атаку, увеличивая урон на 50% и делая вас неуязвимым на время действия эффекта. Через 8 секунд после того, как [Знак морского бога] будет израсходован, Рафаэль снова наделит вас [Знаком морского бога]. Использование активного умения немедленно восстанавливает [Знак морского бога].
+Когда Рафаэль использует свое умение поддержки или [усиленное] умение поддержки, он накапливает [Бушующий прилив]. Когда ваша базовая или заряженная атака попадает по врагу, вы накапливаете [Волнообразное дыхание]. Эти эффекты могут срабатывать только один раз за атаку. Когда [Волнообразное дыхание] и [Бушующий прилив] полностью заряжены, становится доступно умение [Спуск в океан]. При его использовании поле боя заполняется водой, вы получаете [Божественную милость] и становитесь неуязвимым на время действия эффекта. [Божественная милость] действует 11 секунд.
+Пока действует [Божественная милость], при попадании по врагу ваше активное умение создает [Кристалл молнии]. Этот эффект может срабатывать только один раз за использование умения.
+Пока действует [Божественная милость], ваш «Уклон» усиливается волнами, что позволяет вам активировать [Кристаллы молнии] на своем пути и наносить урон в размере 32+17% от АТК+68% от ЗАЩ.  
+[Кристалл молнии]: при активации восстанавливает 0,3 ед. энергии, сокращает время восстановления активного навыка на 3,3 с и создает [Прилив молний]. [Прилив молний] наносит урон в размере 450+240% от АТК+951% от ЗАЩ и активирует другие ближайшие [Кристаллы молнии]. Когда [Божественная милость] заканчивается, все [Кристаллы молнии] активируются немедленно.
         `,
     basicAttack: "Wave Chase",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1904_01_RY_2507.png",
@@ -1173,119 +1180,127 @@ Aria: Reprise: после завершения Арии остается Реп�
     imgSync: "../assets/companions/rafayel-sync-skills.png",
     companionName: "Rafayel: Vermilion Martial God",
     speciality: "DPS | Single-target | Empower",
-    weaponName: "Twilight's End",
+    weaponName: "Twilight Haze",
     specialityMC: "DPS | Single-target | Empower",
     supportSkill: "Sweeping Clouds",
-    supportSkillCooldown: "14 sec.",
+    supportSkillCooldown: "14 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_ry_2508_02.png",
     supportSkillText: `
-Rafayel swiftly moves to the target and slashes, dealing 300 + 400% ATK DMG. Casting it charges up [Vermilion Visage].
-[Empowered] Sweeping Clouds: Increases DMG, dealing 360 + 480% ATK DMG. Applies 1 stack(s) of [Suppression] to enemies on hit and deals an extra [Suppression Weakness DMG] equal to 150+200% ATK. This skill cannot be triggered by Perfect Dodge. It is triggered when your Active Skill empowered by [Martial Intent] hits an enemy.
+Рафаэль стремительно приближается к цели и наносит удар, нанося урон в размере 300 + 400% от АТК. Заклинание заряжает [Vermilion Visage].
+[Empowered] Sweeping Clouds: Увеличивает урон, нанося 360 + 480% от АТК. Применяет 1 стак(ы) [Suppression] к врагам при попадании и наносит дополнительный урон [Suppression Weakness DMG], равный 150 + 200% от АТК. Этот навык не может быть активирован с помощью идеального уклонения. Он срабатывает, когда ваш Активный Навык, усиленный с помощью [Martial Intent], поражает врага.
         `,
     resonanceSkill: "Skyfire Sweep",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ry_2508_03.png",
     resonanceSkillText: `
-You wield [Twilight Haze] while Rafayel wields his blades. The two of you leap into the air in tandem, unleashing blazing torrents toward the enemy, drawing in enemies within range and dealing a total of 852 + 1136% ATK DMG and 1 point(s) of [Protocore DMG].
+Вы используете [Twilight Haze], а Рафаэль — свои клинки. Вы оба одновременно взмываете в воздух и обрушиваете на врага потоки пламени, притягивая противников в радиусе действия и нанося в общей сложности 852 + 1136 % урона от АТК и 1 очко(и) [Protocore DMG].
         `,
     ardentOath: "Ashen Tempest",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_ry_2508_04.png",
     ardentOathText: `
-You resonate with Rafayel. A mid the clash of blades, Rafayel seizes the momentum to soar skyward as [Ashen Pair] cleaves through the setting sun. The vermilion light transforms into countless blade tips that rain down upon the earth, dealing 1800 + 2400% ATK DMG.
-You start with 15% Oath Energy.
+Вы резонируете с Рафаэлем. В разгар битвы Рафаэль, воспользовавшись моментом, взмывает в небо, а [Ashen Pair] рассекает заходящее солнце. Алый свет превращается в бесчисленные клинки, которые обрушиваются на землю, нанося 1800 + 2400% урона от АТК. 
+Вы начинаете с 15% энергии Клятвы.
         `,
     passiveSkill: "Rally Drum",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2508_01.png",
     passiveSkillText: `
-Charged Attacks accumulate [Martial Intent] on hit. This effect can only trigger once per Charged Attack. When you cast an Active Skill while [Martial Intent] is full, all [Martial Intent] is consumed to empower the Active Skill, increasing its DMG by 50%.
-When fighting alongside the Vermilion Martial God, you gain [Vermilion Visage]. Using your Active Skill charges up the [Vermilion Visage].
-Once the [Vermilion Visage] is fully charged, [Martial God's Descent] becomes available. Upon activation, you place [Vermilion Visage] on Rafayel, merging your souls and channeling the [Martial Soul], with all [Martial Intent] cleared. You command him while under his protection - his hands become yours, his body an extension of your will. While [Martial Soul] is active, a new combat style and new skills become available.
-When [Martial Soul] is activated, Rafayel recovers all HP.
-While [Martial Soul] is active, some effects will not apply to you.
+Заряженные атаки накапливают [Martial Intent] при каждом попадании. Этот эффект может сработать только один раз за одну заряженную атаку. Когда вы применяете Активный Навык, когда [Martial Intent] полностью накоплен, весь [Martial Intent] расходуется на усиление Активного Навыка, увеличивая наносимый им урон на 50%.
+Сражаясь бок о бок с Алым Боевым Богом (Rafayel: Vermilion Martial God), вы получаете [Vermilion Visage]. Использование Активного Навыка заряжает [Vermilion Visage].
+
+Когда [Vermilion Visage] полностью заряжен, становится доступен [Martial God's Descent]. При активации вы накладываете [Vermilion Visage] на Рафаэля, объединяя ваши души и направляя [Martial Soul] так, чтобы весь [Martial Intent] был израсходован. Вы управляете им, находясь под его защитой: его руки становятся вашими, а тело — продолжением вашей воли. Пока активно состояние [Martial Soul], вам становятся доступны новый стиль боя и новые навыки.
+Когда активирована [Martial Soul], Рафаэль полностью восстанавливает здоровье.
+Пока активна [Martial Soul], некоторые эффекты на вас не действуют.
         `,
     basicAttackSync: "Rimefall Dance",
     basicAttackSyncImg: "../assets/battle-icons/a2_skill_ry_2508_07.png",
     basicAttackSyncText: `
-While [Martial Soul] is active, Rafayel's Basic Attacks and Charged Attacks are empowered with increased DMG. Basic Attack: Wield [Ashen Pair] to perform up to four consecutive strikes, dealing DMG. 
-First Strike: 113 + 150% ATK DMG 
-Second Strike: 222 + 297% ATK DMG 
-Third Strike: 235 + 313% ATK DMG 
-Fourth Strike: 253 + 337% ATK DMG
-Charged Attack: Leap forward to strike, dealing 356 + 475% ATK DMG.
+Пока активно состояние [Martial Soul], базовые и заряженные атаки Рафаэля наносят повышенный урон. 
+
+Базовая атака: используйте [Ashen Pair], чтобы нанести до четырех последовательных ударов, наносящих урон.  
+Первый удар: 113 + 150% от АТК.
+Второй удар: 222 + 297% от АТК.
+Третий удар: 235 + 313% от АТК.
+Четвертый удар: 253 + 337% от АТК.
+
+Заряженная атака: прыгните вперед и нанесите удар, наносящий 356 + 475% от АТК.
         `,
     activeSkillSync_I: "Sundering Thrust",
-    activeSkillSyncCooldown_I: "5 sec.",
+    activeSkillSyncCooldown_I: "5 сек.",
     activeSkillSyncImg_I: "../assets/battle-icons/a2_skill_ry_2508_08.png",
     activeSkillSyncText_I: `
-Thrust forward with [Ashen Pair], dealing 471 + 628% ATK DMG. When casting this skill, Rafayel becomes unstoppable for 4s and accumulates [Vermilion Flare].
+Нанесите удар [Ashen Pair], нанося 471 + 628% урона от АТК. При использовании этого навыка Рафаэль становится неостановимым на 4 секунды и накапливает [Vermilion Flare].
         `,
     activeSkillSync_II: "Warflame Cleave",
-    activeSkillSyncCost_II: "3 special points",
+    activeSkillSyncCost_II: "3 спец. очка",
     activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_ry_2508_09.png",
     activeSkillSyncText_II: `
-Casting this skill consumes 3 points of [Vermilion Flare]. Leap into the air and charge up, then land with a slashing attack, dealing a total of 488 + 650% ATK DMG. When the landing strike hits an enemy, [Martial Fall] descends, dealing Single-target DMG equal to 281+375% ATK. This effect can only trigger once per skill cast. He becomes unstoppable for the duration.
+Использование этого навыка расходует 3 очка [Vermilion Flare]. Подпрыгните и взлетите вверх, а затем обрушьтесь вниз рубящим ударом, наносящим в общей сложности 488 + 650% урона от АТК. Когда удар при приземлении приходится на врага, активируется [Martial Fall], наносящее урон по одной цели в размере 281 + 375% от АТК. Этот эффект может сработать только один раз за применение навыка. На время действия навыка Рафаэля невозможно остановить.
         `,
     activeSkillSync_III: "Crushing Descent",
-    activeSkillSyncCooldown_III: "3 sec.",
+    activeSkillSyncCooldown_III: "3 сек.",
     activeSkillSyncImg_III: "../assets/battle-icons/a2_skill_ry_2508_10.png",
     activeSkillSyncText_III: `
-Rafayel swiftly moves to the target and throws [Ashen Pair] gathering enemies within range before slamming [Twilight Haze] into the ground, dealing 632 + 840% ATK DMG. [Martial Soul] then dissipates.
-When the ground slam hits an enemy, [Martial Fall] descends upon them. This effect can only trigger once per skill cast. If [Vermilion Visage] still has energy, [Martial Fall] is replaced with [Ashen Duskfall], dealing 505 + 675% ATK AoE DMG. When enemies take multiple hits from [Ashen Duskfall], the first hit deals full DMG while the rest are reduced to 30%.
-Casting this skill pauses the stage timer and enemy Weakness duration for a period of time. During the skill Rafayel is invincible and [Vermilion Visage] energy does not decrease.
-When [Martial Soul] is activated, this skill starts with a 3s cooldown.
+Рафаэль стремительно приближается к цели и бросает [Ashen Pair], собирающую врагов в пределах досягаемости, а затем швыряет [Twilight Haze] на землю, нанося урон в 632 + 840% от АТК. Затем [Martial Soul] рассеивается.
+Когда удар по земле попадает по врагу, на него обрушивается [Martial Fall]. Этот эффект может сработать только один раз за использование навыка. Если у [Vermilion Visage] все еще есть энергия, [Martial Fall] заменяется на [Ashen Duskfall], нанося 505 + 675% урона от АТК по области. Когда враги получают несколько ударов от [Ashen Duskfall], первый удар наносит полный урон, в то время как остальные снижаются до 30%.
+Использование этого навыка приостанавливает действие таймера этапа и время действия слабости противника на некоторое время. Во время действия навыка Рафаэль неуязвим, а энергия [Vermilion Visage] не уменьшается.
+Когда [Martial Soul] активирована, восстановление навыка начинается с 3 секунд.
         `,
     passiveSkillSync: "Song of Rout",
     passiveSkillSyncImg: "../assets/battle-icons/a2_skill_ry_2508_06.png",
     passiveSkillSyncText: `
-Activating [Martial Soul] fully restores [Vermilion Visage]. After you and Rafayel merge souls and channel [Martial Soul], [Vermilion Visage] energy is continuously consumed, increasing DMG by 25%. When [Vermilion Visage] runs out of energy, no DMG Boost is granted.
-When [Martial Soul] is activated, Rafayel gains full [Vermilion Flare]. [Vermilion Flare] is a special combat resource capped at 3 points. Rafayel's Basic Attacks or Charged Attacks that hit enemies accumulate [Vermilion Flare]. The third and fourth strikes of Basic Attacks accumulate additional [Vermilion Flare]. These effects can only trigger once per Basic Attack or Charged Attack. [Warflame Cleave] consumes [Vermilion Flare] to cast. When [Martial Soul] dissipates, all [Vermilion Flare] and [Vermilion Visage] energy are cleared.
+Активация [Martial Soul] полностью восстанавливает [Vermilion Visage]. После того как вы с Рафаэлем объедините души и активируете [Martial Soul], энергия [Vermilion Visage] будет непрерывно расходоваться, увеличивая урон на 25%. Когда энергия [Vermilion Visage] иссякнет, усиление урона прекратится.
+
+При активации [Martial Soul] Рафаэль получает полный заряд [Vermilion Flare]. 
+[Vermilion Flare] — это особый боевой ресурс, максимальное количество которого составляет 3 единицы. При нанесении урона по врагам базовые и заряженные атаки Рафаэля накапливают [Vermilion Flare]. Третий и четвертый удары при нанесении базовых атак накапливают дополнительное [Vermilion Flare]. Эти эффекты могут срабатывать только один раз за базовую или заряженную атаку. [Warflame Cleave] расходует [Vermilion Flare]. Когда [Martial Soul] рассеивается, вся энергия [Vermilion Flare] и [Vermilion Visage] исчезает.
         `,
     basicAttack: "Twilight's End",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_01_ry_2508.png",
     basicAttackText: `
-You swing [Twilight Haze] to perform up to three consecutive strikes. For a short time after your Basic Attack, you can continue your Basic Attack combo. 
-First Strike: 140 + 186% ATK DMG 
-Second Strike: 181 + 241% ATK DMG 
-Third Strike: 295 + 394% ATK DMG
-Each strike can be charged by holding. Upon reaching full charge, Dusk Energy is fired forward to perform a Ranged Attack and you become unstoppable, taking 40% less damage. Charged strikes are considered Charged Attacks and deal 50% increased DMG. When [Martial Soul] is activated, Dusk Energy dissipates immediately.
-Hitting an enemy with a Charged Attack restores 0.3 Energy Charge(s). This effect triggers once per Charged Attack.
+Вы взмахиваете [Twilight Haze], чтобы нанести до трех последовательных ударов. В течение короткого времени после вашей Базовой Атаки вы можете продолжить свою основную комбинацию атак. 
+
+Первый удар: 140 + 186% от АТК. 
+Второй удар: 181 + 241% от АТК.
+Третий удар: 295 + 394% от АТК.
+Каждый удар может быть заряжен с помощью удерживания кнопки Базовой Атаки. При достижении полного заряда энергия Сумерек выбрасывается вперед для выполнения дальней атаки, и вас невозможно остановить, вы получаете на 40% меньше урона. Заряженные удары считаются заряженными атаками и увеличивают урон на 50%. Когда активируется [Martial Soul], энергия сумерек немедленно рассеивается.
+
+Попадание по врагу заряженной атакой восстанавливает 0,3 заряда энергии. Этот эффект срабатывает один раз за каждую заряженную атаку.
         `,
     activeSkill: "Severed Grace",
-    activeSkillCooldown: "7 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "7 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_03_ry_2508.png",
     activeSkillText: `
-You swing [Twilight Haze] to slash forward, dealing 415 + 553% ATK DMG.
-When [Martial Intent] is full, your Active Skill is empowered into a powerful leap slash, dealing 662 + 883% ATK DMG. You become unstoppable throughout the cast.
+Вы наносите удар с помощью [Twilight Haze], нанося 415 + 553% урона от АТК. 
+Когда [Martial Intent] полностью заряжен, ваш Активный Навык превращается в мощный удар в прыжке, наносящий 662 + 883% урона от АТК. Вас невозможно остановить на протяжении всего применения навыка.
         `,
     passiveMCSkill: "Lingering Haze",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_04_ry_2508.png",
     passiveMCText: `
-Casting an Active Skill causes the next 3 Charged Attack(s) on hit to accumulate additional [Martial Intent]. Casting another Active Skill resets this count. Any remaining count is cleared when [Martial Soul] is activated.
-When the third Charged Strike hits an enemy, it applies 1 stack(s) of [Suppression] and deals additional Suppression Weakness DMG equal to 150 + 200% of ATK. Each of the above effects can trigger at most once per attack per enemy.
+Использование Активного Навыка приводит к тому, что следующие 3 заряженных атаки при попадании накапливают дополнительный [Martial Intent]. Использование следующего Активного Навыка сбрасывает это количество. Все оставшиеся значения сбрасываются при активации [Martial Soul].
+Когда третий заряженный удар попадает по врагу, он накладывает 1 стак(-а) [Подавления] и наносит [Suppression Weakness DMG], равный 150 + 200% от ATK. Каждый из вышеперечисленных эффектов может срабатывать не более одного раза за атаку на одного врага.
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG.
-When [Warflame Cleave]'s landing strike hits an enemy, it additionally calls down [Martial Fall] on up to 2 enemies on the field.
-If [Vermilion Visage] still has energy when [Sundering Thrust] is cast, [Vermilion Visage] will be charged.
+Команда наносит на 8% больше урона и забирает на 8% меньше урона.
+Когда приземляющийся удар [Warflame Cleave] попадает по врагу, он дополнительно наносит урон [Martial Fall] максимум двум врагам на поле.
+Если [Vermilion Visage] все еще обладает энергией во время применения [Sundering Thrust], [Vermilion Visage] будет заряжен.
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%.
-[Martial Intent] is fully charged at the start of combat or when [Martial Soul] dissipates.
-[Martial Fall] DMG is increased by 60%.
-On hit, [Sundering Thrust] gathers enemies within range and calls down another [Martial Fall] on them. These effects trigger only once per skill cast.
+Увеличивает заряд Пламенной Клятвы на 20%.
+[Martial Intent] полностью заряжен в начале боя или после рассеивания [Martial Soul].
+Урон [Martial Fall] увеличен на 60%.
+При попадании [Sundering Thrust] собирает врагов в радиусе действия и обрушивает на них еще одно [Martial Fall]. Эти эффекты срабатывают только один раз за применение навыка.
         `,
     eidolon2: `
-Energy Charge limit is raised by 1.
-When fighting alongside Vermilion Martial God, enemy Weakness duration is extended by 1s.
-Each time you cast an Active Skill empowered by [Martial Intent], [Vermilion Visage]'s DMG increase effect during your next [Martial Soul] activation is increased by 5%, up to 10%.
+Предел запаса зарядов энергии увеличен на 1.
+При сражении бок о бок с Алым Боевым Богом (Rafayel: Vermilion Martial God) продолжительность слабости противника (weakness) увеличивается на 1 с. 
+Каждый раз, когда вы применяете Активный Навык, усиленный [Martial Intent], эффект увеличения урона от [Vermilion Visage] при следующей активации [Martial Soul] увеличивается на 5%, но не более чем на 10%.
         `,
     eidolon3: `
-The team deals 8% more DMG.
-The cooldown of [Sundering Thrust] is reduced by 2s. For 1.5s after casting [Sundering Thrust] Rafayel accumulates [Vermilion Flare] over time, and tapping Basic Attack directly performs the third strike of Basic Attack.
-[Ashen Duskfall] DMG is increased by 10%. While [Vermilion Visage] has energy, [Martial Fall] generated by [Sundering Thrust] or [Warflame Cleave] is replaced with [Ashen Duskfall].
+Команда наносит на 8% больше урона. 
+Время восстановления [Sundering Thrust] сокращено на 2 сек. В течение 1,5 сек. после применения [Sundering Thrust] Рафаэль накапливает [Vermilion Flare], и при нажатии на кнопку базовой атаки наносится третий удар базовой атаки. 
+Урон от [Ashen Duskfall] увеличен на 10%.  Пока [Vermilion Visage] заряжен, [Martial Fall], генерируемый [Sundering Thrust] или [Warflame Cleave], заменяется на [Ashen Duskfall].
         `,
   },
   {

@@ -679,8 +679,7 @@ export const glossaryEn = {
   },
   "Harrier 700": {
     title: "Harrier 700",
-    description:
-      "Your weapon",
+    description: "Your weapon",
   },
   "Shattering Burst": {
     title: "Shattering Burst",
@@ -689,6 +688,10 @@ export const glossaryEn = {
   Synergy: {
     title: "Synergy",
     description: "",
+  },
+  "Twilight Haze": {
+    title: "Twilight Haze",
+    description: "Your weapon",
   },
   "Warflame Cleave": {
     title: "Warflame Cleave",

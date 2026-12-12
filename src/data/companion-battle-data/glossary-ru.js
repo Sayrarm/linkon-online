@@ -700,6 +700,10 @@ export const glossaryRu = {
     title: "Synergy",
     description: "",
   },
+  "Twilight Haze": {
+    title: "Twilight Haze",
+    description: "Твое оружие",
+  },
   "Warflame Cleave": {
     title: "Warflame Cleave",
     description: "Активный Навык II Рафаэля, пока активна [Martial Soul].",
