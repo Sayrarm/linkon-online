@@ -455,6 +455,10 @@ export const glossaryEn = {
     description:
       "When activated, restores 0.3 Energy Charge, reduces Active Skill cooldown by 3.3s, and generates [Lightning Tide]",
   },
+  "Ballad of Ebbs": {
+    title: "Ballad of Ebbs",
+    description: "Your weapon",
+  },
   "Raging Tide": {
     title: "Raging Tide",
     description: "",

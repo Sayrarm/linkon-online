@@ -853,56 +853,52 @@ When attacking Frozen enemies with Zayne, deal 20% more DMG.
     passiveSkill: "Deepfall Rite",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2507_01.png",
     passiveSkillText: `
-Upon entering the battle, Rafayel grants you [Sea God Mark]. When you perform a Charged Attack, it consumes [Sea God Mark] to empower that attack, increasing DMG by 50% and making you unstoppable throughout its duration. 8s after [Sea God Mark] has been consumed, Rafayel will grant [Sea God Mark] to you again. Using your Active Skill immediately refreshes [Sea God Mark].
-When Rafayel uses his Support Skill or [Empowered] Support Skill, he accumulates [Raging Tide]. When your Basic Attack or Charged Attack hits an enemy, you accumulate [Ripple Breath]. These effects can only be triggered once per attack. When both [Ripple Breath] and [Raging Tide] are fully charged, the skill [Ocean's Descent] is unlocked. Using it floods the battlefield, granting you [Divine Favor] and making you unstoppable throughout its duration. [Divine Favor] lasts for 11s.
-While [Divine Favor] is active, your Active Skill generates a [Lightning Crystal] when it hits an enemy. This effect can only be triggered once per skill use.
-While [Divine Favor] is active, your Dodge is empowered by waves, allowing you to activate [Lightning Crystals] along the path and deal DMG equal to 32+17% ATK+68% DEF. 
-[Lightning Crystal]: When activated, restores 0.3 Energy Charge, reduces Active Skill cooldown by 3.3s, and generates [Lightning Tide]. [Lightning Tide] deals DMG equal to 450+240% ATK+951% DEF and activates other nearby [Lightning Crystals]. When [Divine Favor] ends, all [Lightning Crystals] are immediately activated.
+Вступив в бой, Рафаэль наделяет вас [Sea God Mark]. При выполнении заряженной атаки [Sea God Mark] расходуется, усиливая атаку, увеличивая урон на 50% и делая вас неостановимым на время действия эффекта. Через 8 сек. после того, как [Sea God Mark] будет израсходован, Рафаэль снова наделит вас [Sea God Mark]. Использование Активного Навыка немедленно восстанавливает [Sea God Mark].
 
-Вступив в бой, Рафаэль наделяет вас [Sea God Mark]. При выполнении заряженной атаки [Sea God Mark] расходуется, усиливая атаку, увеличивая урон на 50% и делая вас неуязвимым на время действия эффекта. Через 8 секунд после того, как [Знак морского бога] будет израсходован, Рафаэль снова наделит вас [Знаком морского бога]. Использование активного умения немедленно восстанавливает [Знак морского бога].
-Когда Рафаэль использует свое умение поддержки или [усиленное] умение поддержки, он накапливает [Бушующий прилив]. Когда ваша базовая или заряженная атака попадает по врагу, вы накапливаете [Волнообразное дыхание]. Эти эффекты могут срабатывать только один раз за атаку. Когда [Волнообразное дыхание] и [Бушующий прилив] полностью заряжены, становится доступно умение [Спуск в океан]. При его использовании поле боя заполняется водой, вы получаете [Божественную милость] и становитесь неуязвимым на время действия эффекта. [Божественная милость] действует 11 секунд.
-Пока действует [Божественная милость], при попадании по врагу ваше активное умение создает [Кристалл молнии]. Этот эффект может срабатывать только один раз за использование умения.
-Пока действует [Божественная милость], ваш «Уклон» усиливается волнами, что позволяет вам активировать [Кристаллы молнии] на своем пути и наносить урон в размере 32+17% от АТК+68% от ЗАЩ.  
-[Кристалл молнии]: при активации восстанавливает 0,3 ед. энергии, сокращает время восстановления активного навыка на 3,3 с и создает [Прилив молний]. [Прилив молний] наносит урон в размере 450+240% от АТК+951% от ЗАЩ и активирует другие ближайшие [Кристаллы молнии]. Когда [Божественная милость] заканчивается, все [Кристаллы молнии] активируются немедленно.
+Когда Рафаэль использует свой Навык Поддержки или [Empowered] (усиленный) Навык Поддержки, он накапливает [Raging Tide]. Когда ваша базовая или заряженная атака попадает по врагу, вы накапливаете [Ripple Breath]. Эти эффекты могут срабатывать только один раз за атаку. Когда [Ripple Breath] и [Raging Tide] полностью заряжены, становится доступен навык [Ocean's Descent]. При его использовании поле боя заполняется водой, вы получаете [Divine Favor] и становитесь неостановимы на время действия эффекта. [Divine Favor] действует 11 сек.
+Пока действует [Divine Favor], при попадании по врагу ваш Активый Навык создает [Lightning Crystal]. Этот эффект может сработать только один раз за использование навыка.
+Пока действует [Divine Favor], ваше уклонение усиливается волнами, что позволяет вам активировать [Lightning Crystals] на своем пути и наносить урон в размере 32 + 17% от АТК + 68% от защиты.  
+
+[Lightning Crystal]: при активации восстанавливает 0,3 ед. заряда энергии, сокращает время восстановления Активного Навыка на 3,3 с и создает [Lightning Tide]. [Lightning Tide] наносит урон в размере 450 + 240% от АТК + 951% от защиты и активирует другие ближайшие [Lightning Crystals]. Когда [Divine Favor] заканчивается, все [Lightning Crystals] активируются немедленно.
         `,
     basicAttack: "Wave Chase",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1904_01_RY_2507.png",
     basicAttackText: `
-Wield Ballad of Ebbs to perform a combo up to 4 hits
-First Strike: 49+26% ATK+104% DEF 
-Second Strike: 53+28% ATK+112% DEF 
-Third Strike: 83+44% ATK+175% DEF 
-Fourth Strike: 137+73% ATK+290% DEF
+Используйте [Ballad of Ebbs], чтобы выполнить комбо из 4 ударов.
+Первый удар: 49 + 26% АТК + 104% от защиты.
+Второй удар: 53 + 28% АТК + 112% от защиты.
+Третий удар: 83 + 44% АТК + 175% от защиты.
+Четвертый удар: 137 + 73% АТК + 290% от защиты.
 
-Charged Attack summons a wave that envelops your sword for a powerful slash, dealing DMG equal to 174+93% ATK+368% DEF.
+Заряженная атака вызывает волну, которая окутывает ваш меч и наносит мощный удар, причиняя урон в размере 174 + 93% АТК + 368% от защиты.
         `,
     activeSkill: "Riptide Rend",
-    activeSkillCooldown: "10 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "10 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1904_02_RY_2507.png",
     activeSkillText: `
-Your Charged Attack is empowered by [Sea God Mark] to become a forward thrust, dealing DMG equal to 265+141% ATK+560% DEF and restoring 0.5 Energy Charge. Energy restoration can only be triggered once per attack.
+Ваша заряженная атака усилена с помощью [Sea God Mark] и превращается в мощный удар, наносящий урон в размере 265 + 141% от АТК + 560% от защиты и восстанавливающий 0,5 заряда энергии. Восстановление энергии может происходить только один раз за атаку.
         `,
     passiveMCSkill: "Tide's Return",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1904_03_RY_2507.png",
     passiveMCText: `
-Dash forward with a swimming motion, dealing DMG equal to 312+166% ATK+660% DEF to enemies hit. You are invincible while using this Active Skill.
+Резко рванитесь вперед, нанося врагам урон, равный 312 + 166% от АТК + 660% от защиты. Во время использования этого Активного Навыка вы неуязвимы.
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG. 
-When your basic attack hits, [Sea God Mark] cooldown is reduced by 0.8s. This effect can trigger once per attack. When [Lightning Tide] hits Weakened enemies, extends the Weakened duration by 0.5s. This effect can trigger up to 2 times per enemy.       
+Команда наносит на 8% больше урона и получает на 8% меньше урона.  
+При попадании вашей базовой атакой время восстановления [Sea God Mark] сокращается на 0,8 сек. Этот эффект может срботать один раз за атаку. При попадании [Lightning Tide] по ослабленным врагам время действия ослабления (weakness) увеличивается на 0,5 сек. Этот эффект может сработать до 2 раз за врага.
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%. 
-While [Divine Favor] is active, when Rafayel throws his Tidebreaker Trident, it generates an additional vortex that continuously pulls nearby enemies toward its center. While [Divine Favor] is active, lightning will randomly strike the battlefield to assist you in battle, dealing DMG equal to 270+144% ATK+571% DEF with each hit.
+Увеличивает заряд Пламенной клятвы на 20%. 
+Пока активна [Divine Favor], когда Рафаэль бросает свой Трезубец Разрушителя Вод, он создает дополнительный вихрь, который постоянно притягивает ближайших врагов к своему центру. Пока активна [Divine Favor], молния случайным образом ударяет по полю боя, чтобы помочь вам в битве, нанося урон, равный 270 + 144% от АТК + 571% от защиты при каждом попадании.
         `,
     eidolon2: `
-Energy Charge limit is raised by 1. 
-DMG boost from [Sea God Mark] is increased by 50%. While [Divine Favor] is active, you gain 40% DMG Reduction.
+Предел запаса зарядов энергии увеличен на 1. 
+Урон от [Sea God Mark] увеличен на 50%. Пока активна [Divine Favor], вы получаете 40% снижения урона.
         `,
     eidolon3: `
-The team deals 8% more DMG. 
-While [Divine Favor] is active, when your basic attack hits, Active Skill cooldown is reduced by 0.5s. While [Divine Favor] is active, when Charged Attacks empowered by [Sea God Mark] hit, [Lightning Tide] is triggered for 70% DMG. These effects can trigger once per attack.
+Команда наносит на 8% больше урона.  
+Пока действует [Divine Favor], при каждом попадании базовой атаки время восстановления Активного Навыка сокращается на 0,5 сек. Пока действует [Divine Favor], при каждом попадании заряженной атаки, усиленной с помощью [Sea God Mark], срабатывает [Lightning Tide], наносящий 70% урона. Эти эффекты могут срабатывать один раз за атаку.
         `,
   },
   {

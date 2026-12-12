@@ -855,15 +855,17 @@ You resonate with Rafayel's Evol, summoning tides and lightning to attack the en
     passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2507_01.png",
     passiveSkillText: `
 Upon entering the battle, Rafayel grants you [Sea God Mark]. When you perform a Charged Attack, it consumes [Sea God Mark] to empower that attack, increasing DMG by 50% and making you unstoppable throughout its duration. 8s after [Sea God Mark] has been consumed, Rafayel will grant [Sea God Mark] to you again. Using your Active Skill immediately refreshes [Sea God Mark].
+
 When Rafayel uses his Support Skill or [Empowered] Support Skill, he accumulates [Raging Tide]. When your Basic Attack or Charged Attack hits an enemy, you accumulate [Ripple Breath]. These effects can only be triggered once per attack. When both [Ripple Breath] and [Raging Tide] are fully charged, the skill [Ocean's Descent] is unlocked. Using it floods the battlefield, granting you [Divine Favor] and making you unstoppable throughout its duration. [Divine Favor] lasts for 11s.
 While [Divine Favor] is active, your Active Skill generates a [Lightning Crystal] when it hits an enemy. This effect can only be triggered once per skill use.
 While [Divine Favor] is active, your Dodge is empowered by waves, allowing you to activate [Lightning Crystals] along the path and deal DMG equal to 32+17% ATK+68% DEF. 
+
 [Lightning Crystal]: When activated, restores 0.3 Energy Charge, reduces Active Skill cooldown by 3.3s, and generates [Lightning Tide]. [Lightning Tide] deals DMG equal to 450+240% ATK+951% DEF and activates other nearby [Lightning Crystals]. When [Divine Favor] ends, all [Lightning Crystals] are immediately activated.
         `,
     basicAttack: "Wave Chase",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1904_01_RY_2507.png",
     basicAttackText: `
-Wield Ballad of Ebbs to perform a combo up to 4 hits
+Wield [Ballad of Ebbs] to perform a combo up to 4 hits
 First Strike: 49+26% ATK+104% DEF 
 Second Strike: 53+28% ATK+112% DEF 
 Third Strike: 83+44% ATK+175% DEF 

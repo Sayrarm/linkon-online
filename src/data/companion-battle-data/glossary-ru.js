@@ -463,6 +463,10 @@ export const glossaryRu = {
     description:
       "При активации восстанавливает 0,3 ед. заряда энергии, сокращает время восстановления Активного Навыка на 3,3 сек. и создает [Lightning Tide].",
   },
+  "Ballad of Ebbs": {
+    title: "Ballad of Ebbs",
+    description: "Твое оружие",
+  },
   "Raging Tide": {
     title: "Raging Tide",
     description: "",
