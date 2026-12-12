@@ -12,7 +12,7 @@ export const glossaryRu = {
   "Energy Charge": {
     title: "Energy Charge",
     description:
-      "Заряд используется для применения Активного Навыка и Навыка Резонанса",
+      "Заряд Энергии - используется для применения ваших Навыков и Навыков Компаньона",
   },
   "Oath DMG": {
     title: "Oath DMG",

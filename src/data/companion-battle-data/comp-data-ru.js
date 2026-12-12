@@ -485,82 +485,88 @@ Empowered Radiant Chorus: Тень Жизни расширяет радиус а
     weaponName: "Divine Grip",
     specialityMC: "DPS | Burst | Single-target",
     supportSkill: "Endbringer Arrow",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_ys_2207_02.png",
     supportSkillText: `
-Zayne fires a piercing arrow forward, dealing DMG equal to 98+52% ATK+4.7% of Max HP. The piercing arrow explodes upon hitting the first enemy, dealing total DMG equal to 272+143% ATK+13.1% of Max HP.
-[Empowered] Endbringer Arrow: Explosion damage is increased, dealing total DMG equal to 368+195% ATK+17.7% of Max HP. This skill cannot be triggered during the [Deity of Niava] state.
-During the [Deity of Niava] state, [Endbringer Arrow] will be replaced by [Divine Sever]
-[Divine Sever]: Fires multiple beams of energy that sever connections with the world, dealing total DMG equal to 852+456% ATK+40.8% of Max HP. This damage counts as Charged Attack damage. [Divine Sever] cannot be cast directly. You can refresh this skill by shattering an enemy's [Soul Rift]. This skill is not considered a Support Skill and cannot be cast consecutively within a short period of time.
+Зейн выпускает пронзающую стрелу, наносящую урон в размере 98 + 52% от АТК + 4,7% от макс. здоровья. Пронзающая стрела взрывается при попадании в первого врага, нанося общий урон в размере 272 + 143% от АТК + 13,1% от макс. здоровья.
+[Empowered] Endbringer Arrow: урон от взрыва увеличен, общий урон составляет 368 + 195% от АТК + 17,7% от макс. здоровья. Этот навык не может быть активирован в состоянии [Deity of Niava].
+
+В состоянии [Deity of Niava], [Endbringer Arrow] заменяется на [Divine Sever].
+[Divine Sever]: выпускает несколько энергетических лучей, которые разрывают связь с миром, нанося общий урон в размере 852 + 456% от АТК + 40,8% от макс. здоровья. Этот урон считается уроном от заряженной атаки. [Divine Sever] нельзя применить напрямую. Вы можете обновить этот навык, разрушив [Soul Rift] противника. Этот навык не считается Навыком Поддержки и не может применяться несколько раз подряд в течение короткого промежутка времени.
         `,
     resonanceSkill: "Divinity Order",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ys_2207_03.png",
     resonanceSkillText: `
-Zayne unleashes divine power to continuously gather nearby enemies while you ready your [Divine Grip], resonating with him. The power of Resonance transforms into divine arrows that strike enemies, dealing AoE DMG equal to 1262+674% ATK+60.6% of Max HP and 1 [Protocore DMG].
+Зейн высвобождает божественную силу, чтобы непрерывно собирать врагов поблизости, пока вы готовите [Divine Grip], резонируя с ним. Сила резонанса преобразуется в божественные стрелы, которые поражают врагов, нанося урон по площади, равный 1262 + 674% от АТК + 60,6% от макс. здоровья и 1 [Protocore DMG].
         `,
     ardentOath: "Aengru Radiance",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_ys_2207_04.png",
     ardentOathText: `
-Zayne and you enter the Aengru Field, channeling the divine power of creation and annihilation to form a divine golden bow. [Divine Grip] transforms into an arrow, and together with countless Golden Aenzus, you unleash a final devastating strike, dealing DMG equal to 1800+960% ATK+86% of Max HP to all enemies.
-The deity knows neither birth nor death, bound to all that is set, until He develops desires of His own.
+Вы с Зейном входите в Поле Энгру, направляя божественную силу созидания и разрушения на создание божественного золотого лука. [Divine Grip] превращается в стрелу, и вместе с бесчисленными золотыми Аэнзус вы наносите последний сокрушительный удар, наносящий урон в размере 1800 + 960% от АТК + 86% от макс. здоровья всем врагам. 
+Божество не знает ни рождения, ни смерти, оно связано со всем сущим, пока у него не появляются собственные желания.
         `,
     passiveSkill: "Fateful Bond",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ys_2207_01.png",
     passiveSkillText: `
-When entering battle, Zayne will be bound by 3 stacks of [Divine Shackles]. You can remove [Divine Shackles] using [Golden Arrows].
-When your Basic Attack hits an enemy, Zayne will load 1 [Golden Arrow] for you. This effect can trigger only once per Basic Attack. You can hold up to 4 [Golden Arrows] at once.
-When your Charged Attack hits the first enemy, all [Golden Arrows] will be fired at the target, with each [Golden Arrow] dealing DMG equal to 88+47% ATK+4.3% of Max HP. Each [Golden Arrow] fired will leave behind a [Remnant Feather] that lasts for 5s. Obtaining a [Remnant Feather] refreshes the duration of all [Remnant Feathers]. [Remnant Feathers] share the same maximum capacity as [Golden Arrows]. When your Active Skill hits, all [Remnant Feathers] will convert into [Golden Arrows]. This effect can trigger only once per Active Skill cast.
-When [Golden Arrows] hit an enemy, they leave an [Arrow Mark]. [Arrow Mark] can stack up to 4 times. At maximum stacks, [Arrow Mark] will be consumed, removing 1 stack of [Divine Shackles] and restoring 0.35 [Energy Charge]. When [Arrow Mark] reaches maximum stacks, Zayne will also fire a [Terminus Arrow] as a follow-up attack, dealing DMG equal to 354+189% ATK+17% of Max HP and restoring HP equal to 5% of Max HP to both you and your Companion.
-When all [Divine Shackles] are removed, you can cast [Bind Gaze].
-[Bind Gaze]: You remove the Hidden Divinity covering Zayne's eyes. Zayne opens his divine eyes, clearing all [Golden Arrows], [Remnant Feathers], and [Arrow Marks].
-You and Zayne awaken as the [Deity of Niava] for 10s During this time, enemies' [Soul Rifts] are revealed.
-[Soul Rift]: Your Charged Attack will shatter an enemy's [Soul Rift] on hit, dealing DMG equal to 315+168% ATK+15.1% of Max HP. During the [Deity of Niava] state, enemies' [Soul Rifts] will be revealed again 6s after being shattered. Additionally, when your Active Skill hits an enemy for the first time, if that enemy has no [Soul Rift], the interval before its [Soul Rift] is revealed again will be reduced by 0.5s.
-After [Deity of Niava] ends, Zayne will once again have 3 stacks of [Divine Shackles], and all [Soul Rifts] will be cleared.
+В начале боя на Зейна накладываются 3 [Divine Shackles]. Вы можете снять [Divine Shackles] с помощью [Golden Arrows].
+Когда ваша базовая атака поражает врага, Зейн заряжает для вас 1 [Golden Arrow]. Этот эффект может срабатывать только один раз за базовую атаку. Вы можете держать в руках до 4 [Golden Arrows] одновременно.
+Когда ваша заряженная атака поражает первого врага, все [Golden Arrows] летят в цель, при этом каждая [Golden Arrow] наносит урон в размере 88 + 47% от АТК + 4,3% от макс. здоровья. 
+
+После каждой выпущенной [Golden Arrow] остается [Remnant Feather], которое действует 5 сек. Получение [Remnant Feather] обновляет время действия всех [Remnant Feathers]. [Remnant Feathers] имеют ту же максимальную вместимость, что и [Golden Arrows]. Когда ваш Активный Навык наносит удар, все [Remnant Feathers] превращаются в [Golden Arrows]. Этот эффект может сработать только один раз за применение Активного Навыка.
+
+Когда [Golden Arrows] попадают во врага, они оставляют [Arrow Mark]. [Arrow Mark] может накладываться до 4 раз. При максимальном количестве зарядов [Arrow Mark] расходуется, снимая 1 заряд [Divine Shackles] и восстанавливая 0,35 [Energy Charge]. Когда [Arrow Mark] достигает максимального количества зарядов, Зейн в качестве последующей атаки выпускает [Terminus Arrow], наносящую урон в размере 354 + 189% от АТК + 17% от макс. здоровья и восстанавливающую 5% от макс. здоровья вам и вашему спутнику. 
+
+Когда все [Divine Shackles] будут сняты, вы сможете применить [Bind Gaze].
+[Bind Gaze]: вы снимаете Скрытую Божественную защиту с глаз Зейна. Зейн открывает свои божественные глаза, избавляясь от всех [Golden Arrows], [Remnant Feathers] и [Arrow Marks].
+
+Вы с Зейном пробуждаетесь как [Deity of Niava] на 10 секунд. В течение этого времени вы видите [Soul Rifts] врагов. 
+[Soul Rift]: ваша заряженная атака при попадании разрушает [Soul Rift] врага, нанося урон в размере 315 + 168% от АТК + 15,1% от макс. здоровья. Во время действия состояния [Deity of Niava], [Soul Rifts] врагов снова станут видны через 6 секунд после разрушения. Кроме того, если ваш Активный Навык впервые поражает врага, у которого нет [Soul Rift], интервал до следующего появления [Soul Rift] сократится на 0,5 сек. 
+После окончания действия [Deity of Niava] на Зейна снова накладываются 3 [Divine Shackles], и все [Soul Rifts] исчезают.
         `,
     basicAttack: "Order Rupture",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_01_YS_2207.png",
     basicAttackText: `
-Wield [Divine Grip] to perform up to four consecutive attacks.
-First Strike: 105+56% ATK+5.1% of Max HP 
-Second Strike: 116+62% ATK+5.6% of Max HP 
-Third Strike: 116+62% ATK+5.6% of Max HP 
-Fourth Strike: 147+78% ATK+7.1% of Max HP
+Используйте [Divine Grip], чтобы нанести до четырех последовательных ударов. 
+Первый удар: 105 + 56% от АТК + 5,1% от макс. здоровья. 
+Второй удар: 116 + 62% от АТК + 5,6% от макс. здоровья.  
+Третий удар: 116 + 62% от АТК + 5,6% от макс. здоровья.  
+Четвертый удар: 147 + 78% от АТК + 7,1% от макс. здоровья. 
 
-Charged Attack delivers two consecutive slashes, dealing total DMG equal to 112+60% ATK+5.3% of Max HP. The second slash on hit applies [Rupture Mark] to the enemy. This effect cannot stack.
-[Rupture Mark]: Deals DMG equal to 83+44% ATK+4% of Max HP every 1s for 2s.
+Заряженная атака наносит два последовательных удара, общий урон составляет 112 + 60% от АТК + 5,3% от макс. здоровья. Второй удар при попадании накладывает на противника [Rupture Mark]. Этот эффект не суммируется. 
+[Rupture Mark]: наносит урон в размере 83 + 44% от АТК + 4% от макс. здоровья каждые 1 сек. в течение 2 сек.
         `,
     activeSkill: "Divine Jugment",
-    activeSkillCooldown: "10 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "10 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_02_YS_2207.png",
     activeSkillText: `
-Concentrate divine power to thrust forward, dealing DMG equal to 338+180% ATK+16.2% of Max HP to the target. After thrusting, immediately hold the Basic Attack button to chain into a Charged Attack.
+Сосредоточьте божественную силу, чтобы нанести удар, который нанесет цели урон в размере 338 + 180% от АТК + 16,2% от макс. здоровья. После нанесения удара немедленно нажмите кнопку базовой атаки, чтобы перейти к заряженной атаке.
         `,
     passiveMCSkill: "Divine Slash",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_04_YS_2207.png",
     passiveMCText: `
-You are more resistant to interruption while attacking enemies. While unleashing Active Skills, you become unstoppable and take 40% less damage. Within 4s after [Divine Judgment] is cast, [Divine Judgment] will be replaced by the Active Skill [Divine Slash], which does not consume [Energy Charge].
-[Divine Slash]: Swing [Divine Grip] forward, then leap into the air and slam it into the ground, dealing total AoE DMG equal to 389+207% ATK+18.7% of Max HP. While leaping, you will also fire all your [Golden Arrows] at the target.
+Вы становитесь более устойчивыми к прерыванию атаки при нападении на врагов. При использовании Активного Навыка вас невозможно остановить и вы получаете на 40% меньше урона. Через 4 сек. после применения [Divine Judgment], [Divine Judgment] будет заменен Активным Навыком [Divine Slash], которое не расходует [Energy Charge].
+[Divine Slash]: взмахните [Divine Grip] вперед, затем подпрыгните и обрушьте ее на землю, нанося общий урон по области, равный 389 + 207% от АТК + 18,7% от макс. здоровья. Во время прыжка вы также выпускаете все свои [Golden Arrows] в цель.
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG.
-When fighting alongside God of Annihilation, you become unstoppable during Charged Attacks and take 40% less DMG.
-While awakened as [Deity of Niava], you and Zayne deal 8% additional DMG.
+Команда наносит на 8% больше урона и получает на 8% меньше урона. 
+В бою вместе с Богом Уничтожения (Zayne: God of Annihilation) вас невозможно остановить во время заряженных атак и вы получаете на 40% меньше урона. 
+В состоянии [Deity of Niava] вы с Зейном наносите на 8% больше урона.
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%. 
-During the [Deity of Niava] state, your Basic Attacks can also shatter enemies' [Soul Rifts] on hit. Additionally, when your Active Skill hits an enemy for the first time, if that enemy has no [Soul Rift], their [Soul Rift] will be revealed again. [Divine Sever] creates an additional array that continuously pulls in nearby enemies. After a period of time, the array explodes, dealing AoE DMG equal to 242+129% ATK+11.6% of Max HP.
+Увеличивает заряд Пламенной Клятвы на 20%. 
+В состоянии [Deity of Niava] ваши базовые атаки могут разрушать [Soul Rifts] врагов при попадании. Кроме того, когда ваш Активный Навык впервые поражает врага, если у него нет [Soul Rift], его [Soul Rift] снова становится видимым. [Divine Sever] создает дополнительный массив, который непрерывно притягивает к себе ближайших врагов. Через некоторое время массив взрывается, нанося урон по площади, равный 242 + 129% от АТК + 11,6% от макс. здоровья.
         `,
     eidolon2: `
-Energy Charge limit is raised by 1.
-When fighting alongside God of Annihilation, your Active Skill DMG is increased by 20%. When you shatter [Soul Rifts], you and Zayne each restore HP equal to 5% of Max HP.
+Предел запаса зарядов энергии увеличен на 1.
+Когда вы сражаетесь бок о бок с Богом Уничтожения (Zayne: God of Annihilation), урон от вашего Активного Навыка увеличивается на 20%. Когда вы разрушаете [Soul Rifts], вы и Зейн восстанавливаете по 5% от макс. здоровья.
         `,
     eidolon3: `
-The team deals 8% more DMG.
-Enemies hit by [Terminus Arrow] or [Divine Sever] take 30% more DMG for 4s. When you load [Golden Arrows] with Basic Attacks, you will gain 1 additional [Golden Arrow].
+Команда наносит на 8% больше урона. 
+Враги, пораженные [Terminus Arrow] или [Divine Sever], получают на 30% больше урона в течение 4 сек. При использовании [Golden Arrows] с обычными атаками вы получаете 1 дополнительную [Golden Arrow].
         `,
   },
   {

@@ -492,6 +492,7 @@ When casting [Radiant Union] the King of Elvenlume will additionally condense el
     supportSkillText: `
 Zayne fires a piercing arrow forward, dealing DMG equal to 98+52% ATK+4.7% of Max HP. The piercing arrow explodes upon hitting the first enemy, dealing total DMG equal to 272+143% ATK+13.1% of Max HP.
 [Empowered] Endbringer Arrow: Explosion damage is increased, dealing total DMG equal to 368+195% ATK+17.7% of Max HP. This skill cannot be triggered during the [Deity of Niava] state.
+
 During the [Deity of Niava] state, [Endbringer Arrow] will be replaced by [Divine Sever]
 [Divine Sever]: Fires multiple beams of energy that sever connections with the world, dealing total DMG equal to 852+456% ATK+40.8% of Max HP. This damage counts as Charged Attack damage. [Divine Sever] cannot be cast directly. You can refresh this skill by shattering an enemy's [Soul Rift]. This skill is not considered a Support Skill and cannot be cast consecutively within a short period of time.
         `,
@@ -514,10 +515,15 @@ The deity knows neither birth nor death, bound to all that is set, until He deve
     passiveSkillText: `
 When entering battle, Zayne will be bound by 3 stacks of [Divine Shackles]. You can remove [Divine Shackles] using [Golden Arrows].
 When your Basic Attack hits an enemy, Zayne will load 1 [Golden Arrow] for you. This effect can trigger only once per Basic Attack. You can hold up to 4 [Golden Arrows] at once.
-When your Charged Attack hits the first enemy, all [Golden Arrows] will be fired at the target, with each [Golden Arrow] dealing DMG equal to 88+47% ATK+4.3% of Max HP. Each [Golden Arrow] fired will leave behind a [Remnant Feather] that lasts for 5s. Obtaining a [Remnant Feather] refreshes the duration of all [Remnant Feathers]. [Remnant Feathers] share the same maximum capacity as [Golden Arrows]. When your Active Skill hits, all [Remnant Feathers] will convert into [Golden Arrows]. This effect can trigger only once per Active Skill cast.
+When your Charged Attack hits the first enemy, all [Golden Arrows] will be fired at the target, with each [Golden Arrow] dealing DMG equal to 88+47% ATK+4.3% of Max HP. 
+
+Each [Golden Arrow] fired will leave behind a [Remnant Feather] that lasts for 5s. Obtaining a [Remnant Feather] refreshes the duration of all [Remnant Feathers]. [Remnant Feathers] share the same maximum capacity as [Golden Arrows]. When your Active Skill hits, all [Remnant Feathers] will convert into [Golden Arrows]. This effect can trigger only once per Active Skill cast.
+
 When [Golden Arrows] hit an enemy, they leave an [Arrow Mark]. [Arrow Mark] can stack up to 4 times. At maximum stacks, [Arrow Mark] will be consumed, removing 1 stack of [Divine Shackles] and restoring 0.35 [Energy Charge]. When [Arrow Mark] reaches maximum stacks, Zayne will also fire a [Terminus Arrow] as a follow-up attack, dealing DMG equal to 354+189% ATK+17% of Max HP and restoring HP equal to 5% of Max HP to both you and your Companion.
+
 When all [Divine Shackles] are removed, you can cast [Bind Gaze].
 [Bind Gaze]: You remove the Hidden Divinity covering Zayne's eyes. Zayne opens his divine eyes, clearing all [Golden Arrows], [Remnant Feathers], and [Arrow Marks].
+
 You and Zayne awaken as the [Deity of Niava] for 10s During this time, enemies' [Soul Rifts] are revealed.
 [Soul Rift]: Your Charged Attack will shatter an enemy's [Soul Rift] on hit, dealing DMG equal to 315+168% ATK+15.1% of Max HP. During the [Deity of Niava] state, enemies' [Soul Rifts] will be revealed again 6s after being shattered. Additionally, when your Active Skill hits an enemy for the first time, if that enemy has no [Soul Rift], the interval before its [Soul Rift] is revealed again will be reduced by 0.5s.
 After [Deity of Niava] ends, Zayne will once again have 3 stacks of [Divine Shackles], and all [Soul Rifts] will be cleared.
