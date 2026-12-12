@@ -1038,10 +1038,10 @@ While [Divine Favor] is active, when your basic attack hits, Active Skill cooldo
     supportSkillCooldown: "10 sec.",
     supportSkillImg: "../assets/battle-icons/a2_skill_ry_2504_02.png",
     supportSkillText: `
-Rafayel comes to your side and summons a Sea Spirit in front of you to assist in combat.
-[Empowered] Tidal Summoning: Restores 10% [Faith] and temporarily increases DMG dealt by the Sea Spirit by 10%.
+Rafayel comes to your side and summons a [Sea Spirit] in front of you to assist in combat.
+[Empowered] Tidal Summoning: Restores 10% [Faith] and temporarily increases DMG dealt by the [Sea Spirit] by 10%.
 
-Sea Spirit: A marine creature summoned by Rafayel to aid you in combat. It attacks enemies with water and lasts for 10 seconds. The Sea Spirits can be upgraded with skills. 
+[Sea Spirit]: A marine creature summoned by Rafayel to aid you in combat. It attacks enemies with water and lasts for 10 seconds. The [Sea Spirits] can be upgraded with skills. 
 Level 1: Each attack deals DMG equal to 47+25% ATK+2.2% of Max HP.
 Level 2: ATK SPD is increased by 20%. 
 Level 3: DMG is increased by 25%.
@@ -1063,7 +1063,7 @@ The sound of Rafayel's flute reverberates the ocean, and the creatures of the se
     passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2504_01.png",
     passiveSkillText: `
 When you and Rafayel, as well as [Sea Spirits], hit the enemy with a basic attack, Rafayel's [Faith] will be restored.
-When [Faith] is fully restored, Rafayel will manifest a miracle, invoking [Heavenly Rain] within 10s, which increases the DMG dealt by you and allied units by 30%, and boosts the level of all Sea Spirits by 1.
+When [Faith] is fully restored, Rafayel will manifest a miracle, invoking [Heavenly Rain] within 10s, which increases the DMG dealt by you and allied units by 30%, and boosts the level of all [Sea Spirits] by 1.
         `,
     basicAttack: "Waves",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1903_02_RY_2504.png",
@@ -1098,7 +1098,7 @@ During [Heavenly Rain], Energy Charge recovery speed is increased by 30%.
         `,
     eidolon3: `
 The team deals 8% more DMG. 
-[Surging Tides] restores 30% [Faith] for each enemy hit. This effect can trigger at most 3 times during Surging Tides.
+[Surging Tides] restores 30% [Faith] for each enemy hit. This effect can trigger at most 3 times during [Surging Tides].
         `,
   },
   {
@@ -1125,7 +1125,7 @@ You can pick up the [Fishtail Beacon] to restore 2 [Potential]
     resonanceSkillCost: "2 energy charges",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ry_2503_03.png",
     resonanceSkillText: `
-Uses [Phantasy Chains] to pull in enemies. After a short delay, Rafayel summons a Fantasia Shark that bites and [Burns] enemies, dealing DMG equal to 785+1047% of your combined ATK and 1 Protocore DMG.
+Uses [Phantasy Chains] to pull in enemies. After a short delay, Rafayel summons a Fantasia Shark that bites and [Burns] enemies, dealing DMG equal to 785+1047% of your combined ATK and 1 [Protocore DMG].
         `,
     ardentOath: "Four Scourges",
     ardentOathCost: "100% Oath Energy",

@@ -909,70 +909,73 @@ While [Divine Favor] is active, when your basic attack hits, Active Skill cooldo
     weaponName: "Tidal Embrace",
     specialityMC: "Sustained | Buff | AoE",
     supportSkill: "Tidal Summoning",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_ry_2504_02.png",
     supportSkillText: `
-Rafayel comes to your side and summons a Sea Spirit in front of you to assist in combat.
-[Empowered] Tidal Summoning: Restores 10% [Faith] and temporarily increases DMG dealt by the Sea Spirit by 10%.
+Рафаэль встает на вашу сторону и призывает [Sea Spirit], который будет помогать вам в бою. 
+[Empowered] Tidal Summoning: восстанавливает 10% [Faith] и временно увеличивает урон, наносимый [Sea Spirit], на 10%. 
 
-Sea Spirit: A marine creature summoned by Rafayel to aid you in combat. It attacks enemies with water and lasts for 10 seconds. The Sea Spirits can be upgraded with skills. 
-Level 1: Each attack deals DMG equal to 47+25% ATK+2.2% of Max HP.
-Level 2: ATK SPD is increased by 20%. 
-Level 3: DMG is increased by 25%.
+[Sea Spirit]: морское существо, призванное Рафаэлем, чтобы помочь вам в бою. Атакует врагов водой и действует в течение 10 секунд. [Sea Spirits] можно улучшать с помощью навыков.  
+Уровень 1: каждая атака наносит урон в размере 47 + 25% от АТК + 2,2% от макс. здоровья. 
+Уровень 2: скорость атаки увеличивается на 20%.  
+Уровень 3: урон увеличивается на 25%.
         `,
     resonanceSkill: "Surging Tides",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ry_2504_03.png",
     resonanceSkillText: `
-Rafayel holds your hand, summoning tides around you. As you descend with the tides, a massive wave surges outward dealing DMG equal to 995 +531% ATK+47.8% of Max HP to enemies within the area, along with 1 [Protocore DMG].
+Рафаэль держит вас за руку, призывая волны вокруг вас. Когда вы погружаетесь в приливы, огромная волна устремляется вперед, нанося врагам в радиусе действия урон в размере 995 + 531% от АТК + 47,8% от макси. здоровья, а также 1 [Protocore DMG].
         `,
     ardentOath: "Oceanic Harmony",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_ry_2504_04.png",
     ardentOathText: `
-The sound of Rafayel's flute reverberates the ocean, and the creatures of the sea respond with a hymn. You ride atop a floating whale, joining forces with the sea creatures to launch a powerful attack against the enemy, dealing massive DMG equal to 1440 + 780% ATK + 69.4% of Max HP.
+Звуки флейты Рафаэля разносятся над океаном, и морские обитатели отвечают гимном. Вы восседаете на спине плывущего кита и вместе с морскими существами обрушиваете на врага мощную атаку, нанося огромный урон, равный 1440 + 780% от АТК + 69,4% от макс. здоровья.
         `,
     passiveSkill: "Frenzy Surge",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2504_01.png",
     passiveSkillText: `
-When you and Rafayel, as well as [Sea Spirits], hit the enemy with a basic attack, Rafayel's [Faith] will be restored.
-When [Faith] is fully restored, Rafayel will manifest a miracle, invoking [Heavenly Rain] within 10s, which increases the DMG dealt by you and allied units by 30%, and boosts the level of all Sea Spirits by 1.
+Когда вы и Рафаэль, а также [Sea Spirits], наносите противнику базовую атаку, [Faith] Рафаэля восстанавливается. 
+Когда [Faith] полностью восстановится, Рафаэль сотворит чудо, призвав [Heavenly Rain], который в течение 10 сек. увеличивает урон, наносимый вами и союзными юнитами, на 30%, а уровень всех [Sea Spirits] повышает на 1.
         `,
     basicAttack: "Waves",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1903_02_RY_2504.png",
     basicAttackText: `
-Wield a wand to start a multi-hit combo, up to 4 attacks Deal DMG equal to 398+211% ATK+19% of Max HP.
+Используйте жезл, чтобы начать комбо из нескольких ударов, наносящих урон в размере 398 + 211% от АТК + 19% от макс. здоровья. 
 
-Charged Attack forces the enemy into the air, dealing DMG equal to 182+97% ATK + 9% of Max HP.
+Заряженная атака подбрасывает противника в воздух, нанося урон в размере 182 + 97% от АТК + 9% от макс. здоровья.
         `,
     activeSkill: "Tides",
-    activeSkillCooldown: "10 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "10 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1903_03_RY_2504.png",
     activeSkillText: `
-After reciting a short incantation, you create waves that push back nearby enemies, dealing DMG equal to 73+39% ATK + 3.5% of Max HP and leaving behind a Tidal Field. Tidal Field gives allies within its range one stack of Tidal Strength, which increases CRIT Rate by 10%. For each ally in Tidal Field, an additional stack of Tidal Strength is granted, up to 3 stacks.
+Прочитав короткое заклинание, вы создаете волны, которые отбрасывают ближайших врагов, нанося урон в размере 73 + 39% от АТК + 3,5% от макс. здоровья и оставляя после себя Приливное поле. Приливное поле дает союзникам в радиусе действия один заряд Приливной силы, который повышает шанс критического удара на 10%. За каждого союзника в Приливном поле дается дополнительный заряд Приливной силы, всего до 3 зарядов.
         `,
     passiveMCSkill: "Limitless Recovery",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1903_01_RY_2504.png",
     passiveMCText: `
-When using [Tides], summon a [Sea Spirit] in front of you.
+При использовании [Tides] перед вами появляется [Sea Spirit].
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG. 
-When fighting near a [Sea Spirit], CRIT DMG is increased by 10%.        
+Команда наносит на 8% больше урона и получает на 8% меньше урона.  
+При сражении рядом с [Sea Spirit] критический урон увеличивается на 10%.     
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%. 
-The [Sea Spirit] starts at Lv. 2 and its duration is extended by 5 seconds.
+Увеличивает заряд Пламенной клятвы на 20%.  
+[Sea Spirit] появляется на 2-м уровне, а его продолжительность увеличивается на 5 секунд.
         `,
     eidolon2: `
-Energy Charge limit is raised by 1. 
-During [Heavenly Rain], Energy Charge recovery speed is increased by 30%.
+Предел запаса зарядов энергии увеличен на 1.
+Во время [Heavenly Rain] скорость восстановления заряда энергии увеличивается на 30%.
         `,
     eidolon3: `
 The team deals 8% more DMG. 
 [Surging Tides] restores 30% [Faith] for each enemy hit. This effect can trigger at most 3 times during Surging Tides.
+
+Команда наносит на 8% больше урона.  
+[Surging Tides] восстанавливают 30% [Faith] за каждое попадание по врагу. Этот эффект может срабатывать не более 3 раз во время действия [Surging Tides].
         `,
   },
   {
@@ -986,74 +989,74 @@ The team deals 8% more DMG.
     weaponName: "Phantasma Sands",
     specialityMC: "DPS | Single-target | Sustained",
     supportSkill: "Eclipse Rend",
-    supportSkillCooldown: "14 sec.",
+    supportSkillCooldown: "14 cек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_ry_2503_02.png",
     supportSkillText: `
-Rafayel unleashes a series of attacks, ending with a ground attack that leaves 1 [Fishtail Beacon] for 10s.
-You can pick up the [Fishtail Beacon] to restore 2 [Potential]
-[Empowered] Eclipse Rend: Deals increased DMG equal to 306+408% ATK and [Burns] enemies.
-[Burn]: Deals 23+31% ATK DMG to the target for 5s.
+Рафаэль проводит серию атак, завершающуюся наземной атакой, которая оставляет 1 [Fishtail Beacon] на 10 сек. 
+Вы можете подобрать [Fishtail Beacon], чтобы восстановить 2 [Potential]. 
+[Empowered] Eclipse Rend: наносит повышенный урон в размере 306 + 408% от АТК и [Burns] на врагов. 
+[Burn]: наносит 23 + 31% урона от АТК по цели в течение 5 сек.
         `,
     resonanceSkill: "Fantasia Shark",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_ry_2503_03.png",
     resonanceSkillText: `
-Uses [Phantasy Chains] to pull in enemies. After a short delay, Rafayel summons a Fantasia Shark that bites and [Burns] enemies, dealing DMG equal to 785+1047% of your combined ATK and 1 Protocore DMG.
+Использует [Phantasy Chains], чтобы притянуть врагов. После небольшой задержки Рафаэль призывает Фантастическую акулу, которая кусает врагов и нанасит на них [Burns], нанося урон в размере 785 + 1047% от вашей суммарной атаки и 1 [Protocore DMG].
         `,
     ardentOath: "Four Scourges",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_ry_2503_04.png",
     ardentOathText: `
-Rafayel harnesses the power of a Protofield to bind enemies with [Phantasy Chains]. You and Rafayel work together, using your Evol to deal massive DMG equal to 1440+1920% of your combined ATK.
+Рафаэль использует силу Протополя, чтобы сковать врагов с помощью [Phantasy Chains]. Вы с Рафаэлем действуете сообща, используя свой Эвол, чтобы нанести огромный урон, равный 1440 + 1920% от АТК.
         `,
     passiveSkill: "Abyssal Beacon",
     passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2503_01.png",
     passiveSkillText: `
-Rafayel periodically applies [Beacon] on enemies. When you hit an enemy with [Beacon] using a Charged Attack, it triggers the mark and charges 1 point of [Potential], up to 6 stacks.
-When [Potential] is charging, your and Rafayel's ATK increases by 8% for 5s. Retriggering the mark refreshes the duration.
-When [Potential] is fully charged, you and Rafayel will gain [Deepsea Pursuit], increasing your CRIT Rate by 15% for 5s. Meanwhile, Rafayel will unleash a Searing Slash, dealing massive DMG.
-Searing Slash: After charging, Rafayel lunges forward, inflicting 540 + 720% ATK DMG on enemies in his path.
+Рафаэль периодически накладывает на врагов [Beacon]. Когда вы наносите врагу с [Beacon] удар с помощью заряженной атаки, на него накладывается метка, и вы накапливаете 1 очко [Potential], до 6 стаков.
+Когда [Potential] накапливается, ваша атака и атака Рафаэля увеличиваются на 8% на 5 секунд. Повторное наложение метки обновляет продолжительность эффекта.
+Когда [Potential] полностью накапливается, вы и Рафаэль получаете [Deepsea Pursuit], которое повышает ваш шанс критического удара на 15% на 5 секунд. В это время Рафаэль наносит сокрушительный удар, наносящий огромный урон.
+Searing Slash: после накопления заряда Рафаэль бросается вперед, нанося врагам на своем пути 540 + 720% урона от АТК.
         `,
     basicAttack: "Abyssal Rapid Fire",
     basicAttackImg: "../assets/battle-icons/a2_skill_pl_1901_02_RY_2503.png",
     basicAttackText: `
-Wield dual guns for a combo up to 5 hits, The final Basic Attack inflicts multiple instances of DMG. 
-First Strike: 53+71% ATK DMG
-Second Strike: 48+64% ATK DMG 
-Third Strike: 64+85% ATK DMG 
-Fourth Strike: 69+92% ATK DMG 
-Fifth Strike: 74+99% ATK DMG
+Используйте два пистолета для нанесения комбо из 5 ударов. Последняя базовая атака наносит множество единиц урона.  
+Первый удар: 53 + 71% урона от АТК.
+Второй удар: 48 + 64% урона от АТК.
+Третий удар: 64 + 85% урона от АТК.
+Четвертый удар: 69 + 92% урона от АТК.
+Пятый удар: 74 + 99% урона от АТК.
 
-Charged Attack will knock back nearby enemies, dealing AoE DMG equal to 144%+192% ATK.
+Заряженная атака отбрасывает ближайших врагов, нанося урон по площади в размере 144% + 192% от АТК.
         `,
     activeSkill: "Oceanic Traversal",
-    activeSkillCooldown: "8 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "8 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1901_03_RY_2503.png",
     activeSkillText: `
-Perform an enhanced linear attack, dealing 309+412% ATK DMG.
+Вы выполняете усиленную линейную атаку, наносящую 309 + 412% урона от АТК.
         `,
     passiveMCSkill: "Abyssal Shadow",
     passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1901_01_RY_2503.png",
     passiveMCText: `
-Basic attacks generate a stack of Pursuit, increasing your ATK SPD by 4% and CRIT Rate by 2%, up to 5 stacks. If attacks stop, the stacks will quickly disappear. Active Skills will inflict [Burn] on enemies.
+При базовых атаках накапливается эффект Преследование, который увеличивает вашу скорость атаки на 4% и шанс критического удара на 2%, но эффект действует не более 5 раз. Если вы перестанете атаковать, эффект быстро исчезнет. Активные Навыки накладывают на врагов [Burn].
         `,
     eidolon0: `
-The team deals 8% more DMG and takes 8% less DMG. 
-Abysswalker's [Deepsea Pursuit] gains 30% additional CRIT DMG.        
+Команда наносит на 8% больше урона и получает на 8% меньше урона.  
+[Deepsea Pursuit] Странник Бездны (Rafayel: Abysswalker) получает на 30% больше критического урона.
         `,
     eidolon1: `
-Increases Ardent Oath charge by 20%. 
-When fighting together with Abysswalker, increases DMG taken of enemies inflicted with [Burn] by 20%.
+Увеличивает заряд Пламенной клятвы на 20%.  
+Сражаясь вместе со Странником Бездны (Rafayel: Abysswalker) увеличивает получаемый урон от врагов, пораженных [Burn], на 20%.
         `,
     eidolon2: `
-Energy Charge limit is raised by 1. 
-When triggering [Potential] recovery, Energy Charge recovery speed is increased by 50% for 4s.
+Предел запаса зарядов энергии увеличен на 1.
+При активации восстановления [Potential] скорость восстановления зарядов энергии увеличивается на 50% на 4 сек.
         `,
     eidolon3: `
-The team deals 8% more DMG. 
-Abysswalker's [Searing Slash] deals 150% more DMG. When triggering [Beacon] additionally restore 1 [Potential].
+Команда наносит на 8% больше урона.  
+[Searing Slash] Странника Бездны (Rafayel: Abysswalker) наносит на 150% больше урона. При активации [Beacon] дополнительно восстанавливается 1 [Potential].
         `,
   },
   {
