@@ -2,7 +2,7 @@ export const glossaryRu = {
   Empowered: {
     title: "Empowered",
     description:
-      "При успешном уклонении Навык Поддержки мгновенно восстанавливается, также могут быть добавлены дополнительные улучшения в соответствии с описанием Навыка Поддержки.",
+      "При успешном уклонении Навык Поддержки мгновенно восстанавливается и становится Усиленным Навыком Поддержки, также могут быть добавлены дополнительные улучшения в соответствии с описанием Навыка Поддержки.",
   },
   "Protocore DMG": {
     title: "Protocore DMG",
@@ -847,5 +847,15 @@ export const glossaryRu = {
   Astrashade: {
     title: "Astrashade",
     description: "Твое оружие",
+  },
+  "Empowered Skybound Verdance": {
+    title: "Empowered Skybound Verdance",
+    description: `Усиленный Навык [Skybound Verdance]. Навык становится усиленным, когда Ксавье накапливает [Stellashade Leaves] и погружается в состояние [Starry Prayer].
+`,
+  },
+  "Empowered Radiant Chorus": {
+    title: "Empowered Radiant Chorus",
+    description: `Усиленный Навык [Radiant Chorus]. Навык становится усиленным, когда Ксавье накапливает [Stellashade Leaves] и погружается в состояние [Starry Prayer].
+`,
   },
 };

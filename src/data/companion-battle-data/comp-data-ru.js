@@ -1,5 +1,156 @@
 export const compDataRu = [
   {
+    id: 17,
+    cardIds: [444, 445],
+    link: "koe",
+    img: "../assets/companions/xavier-koe.png",
+    imgWeapon: "../assets/companions/astrashade.png",
+    imgSync: "../assets/companions/xavier-sync-skills.png",
+    companionName: "Xavier: King of Elvenlume",
+    speciality: "DPS | Burst | Buff",
+    weaponName: "Astrashade",
+    specialityMC: "DPS | Burst | Buff",
+    supportSkill: "Hymns",
+    supportSkillCooldown: "10 cек.",
+    supportSkillImg: "../assets/battle-icons/a2_skill_st_2107_02.png",
+    supportSkillText: `
+Ксавье приходит вам на помощь и наделяет вас [Stellar Power] на 10 секунд.
+Пока действует [Stellar Power], вас невозможно остановить, а получаемый урон снижается на 40%. Последний удар вашей базовой атаки дополнительно активирует [Bloom] и конденсирует 1 [Amber Droplet]. [Bloom] наносит 270 + 144% от АТК + 571% от защиты урон по площади и создает 2 [Glimmering Stars] при попадании. Каждый из этих эффектов может активироваться не более одного раза за применение умения.
+[Empowered] Hymns: наделяя вас [Stellar Power], Ксавье также призывает эльфийскую волю, которая помогает вам атаковать, нанося 152 + 80% от АТК + 316% от защиты.    
+        `,
+    resonanceSkill: "Elvenlume's Return",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
+    resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2107_03.png",
+    resonanceSkillText: `
+[Astrashade] проходит между вашими руками и руками Ксавье, притягивая к себе как лучи света, так и врагов. Когда поток света рассеивается, [Astrashade] опускается, притягивая ближайших врагов и нанося урон в размере 1308 + 698 % от АТК + 2766 % от защиты плюс 1 [Protocore DMG].    
+        `,
+    ardentOath: "Embrace of Stars",
+    ardentOathCost: "100% энергии Клятвы",
+    ardentOathImg: "../assets/battle-icons/a2_skill_st_2107_04.png",
+    ardentOathText: `
+Вы резонируете с Ксавье, пробуждая бесчисленные крупицы звёздной пыли и превращая их в бесконечную реку.
+Мерцающее сияние возвращает всё в объятия звёзд, нанося огромный урон, равный 1800 + 960% от АТК + 3820% от защиты.
+В начале боя у вас 15% энергии Клятвы.
+        `,
+    passiveSkill: "Luminous Focus",
+    passiveSkillImg: "../assets/battle-icons/a2_skill_st_2107_01.png",
+    passiveSkillText: `
+Когда второй или последний удар вашей обычной или заряженной атаки попадает по врагу, вы конденсируете 2 [Glimmering Stars], при этом эффект срабатывает не более одного раза за применение навыка. [Glimmering Stars] притягиваются к вам, каждая из них дает вам 5 единиц [Erelor's Blessing]. [Erelor's Blessing] может быть заряжено максимум на 90 единиц. 
+
+Когда Благословение полностью заряжено, ваш Активный Навык заменяется на [Darkling Dominion]. При использовании [Darkling Dominion] расходуется все [Erelor's Blessing]. Вы поднимаетесь в воздух под эльфийским руководством, и [Astrashade] обрушивается на врага, нанося урон в размере 795 + 424% от АТК + 1681% от защиты, накладывая на пораженных врагов 1 стак [Suppression] и нанося дополнительный урон от [Suppression Weakness DMG] в размере 150 + 80% от АТК + 317% от защиты. Ксавье вместе с вами применяет Активный Навык [Endless Radiance], собирая силы эльфов для уничтожения врага и нанося урон в размере 725 + 389% от АТК + 1535% от защиты. 
+При использовании [Darkling Dominion] и [Endless Radiance] вы и Ксавье становитесь неуязвимыми.
+
+Сражаясь бок о бок с Ксавье, вы можете конденсировать свои общие [Amber Droplets], до 4 штук. При использовании [Darkling Dominion] конденсируются 2 [Amber Droplets]. Этот эффект может срабатывать только один раз за применение навыка.
+Как только все [Amber Droplets] будут сконденсированы, вы сможете применить [King's Aegis]. В этот момент янтарь души сияет в гармонии, дыхание и сила сливаются воедино. Вы действуете от имени короля, используя его силу как свою собственную. Под защитой короля вы сражаетесь с его решимостью.
+
+При входе в [Royal Proxy] все [Glimmering Stars] и [Erelor's Blessing] исчезают, а Ксавье полностью восстанавливает здоровье.
+Во время [Royal Proxy] становятся доступны новые боевые способности и умения, а некоторые эффекты на вас не распространяются.
+        `,
+    basicAttackSync: "Dewleaf",
+    basicAttackSyncImg: "../assets/battle-icons/a2_skill_st_2107_08.png",
+    basicAttackSyncText: `
+Используйте Королевский скипетр, чтобы нанести до 4 ударов подряд.
+Первый удар: 143 + 76% от АТК + 303% от защиты.
+Второй удар: 143 + 76% от АТК + 303% от защиты.
+Третий удар: 213 + 114% от АТК + 451% от защиты.
+Четвертый удар: 399 + 213% от АТК + 844% от защиты.
+
+Заряженная атака создает глиф, наполненный сияющим светом, который наносит урон в размере 417 + 222% от АТК + 882% от защиты.
+        `,
+    activeSkillSync_I: "Skybound Verdance",
+    activeSkillSyncCooldown_I: "5 сек.",
+    activeSkillSyncImg_I: "../assets/battle-icons/a2_skill_st_2107_09.png",
+    activeSkillSyncText_I: `
+Ксавье сжимает в руке Королевский скипетр, позволяя свету и листьям рассеять весь хаос, нанося урон по одной цели в размере 316 + 168 % от АТК + 672 % от защиты.
+
+[Empowered Skybound Verdance]: листья и свет растут в тандеме, расцветая все больше и прорываясь сквозь пустоту, увеличивая наносимый урон еще на 100 %. Он становится неостановимым на 3 секунды. Использование этого навыка расходует [Starry Prayer] и уничтожает все [Stellashade Leaves].
+
+[Skybound Verdance] и [Radiant Chorus] иимеют общее время восстановления. Использование усиленного Активного Навыка сокращает время восстановления.
+        `,
+    activeSkillSync_II: "Radiant Chorus",
+    activeSkillSyncCooldown_II: "5 сек.",
+    activeSkillSyncCost_II: "нет",
+    activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_st_2107_11.png",
+    activeSkillSyncText_II: `
+Тень Жизни подчиняется приказу Короля, пробуждая жизненную силу во всем сущем и нанося урон по области в размере 242 + 129% от АТК + 511% от защиты.
+
+[Empowered Radiant Chorus]: Тень Жизни расширяет радиус атаки и притягивает ближайших врагов, увеличивая наносимый урон еще на 100%. Он становится неостановимым на 3 секунды. Использование этого умения расходует [Starry Prayer] и уничтожает все [Stellashade Leaves].
+
+[Radiant Chorus] и [Skybound Verdance] имеют общее время восстановления. Использование усиленного Активного Навыка сокращает время восстановления.
+        `,
+    activeSkillSync_III: "Radiant Union",
+    activeSkillSyncCooldown_III: "нет",
+    activeSkillSyncImg_III: "../assets/battle-icons/a2_skill_st_2107_13.png",
+    activeSkillSyncText_III: `
+Янтарь души подчиняется воле двух правителей и с радостью встречает их прибытие. Вы с Ксавье объединяете усилия, чтобы создать Высший глиф. Пока глиф активен, он наносит 5 ударов по врагам в радиусе действия, каждый из которых наносит урон в размере 32 + 17% от АТК + 67% от защиты. Когда действие глифа заканчивается, сияние обоих правителей расцветает, нанося урон в размере 630 + 336% от АТК + 1332% от защиты.
+
+Во время [Royal Proxy] некоторые атаки Ксавье при попадании конденсируют [Glimmering Stars] в количестве до 36 штук.
+Высший глиф поглощает [Glimmering Stars] на поле боя. Каждая из [Glimmering Stars] увеличивает итоговый урон глифа на 2%. Кроме того, за каждые 12 использованных [Glimmering Stars] глиф наносит на 5 ударов больше, пока активен. Когда [Glimmering Stars], использованные Высшим глифом, достигают максимального количества, [Radiant Union] увеличивает радиус атаки и наносит урон, игнорирующий 36% защиты противника.
+Применение этого навыка приостанавливает таймер этапа и время действия слабости врагов на определенный период времени. Вы и Ксавье неуязвимы на время действия навыка. 
+
+По окончании действия навыка вы и Ксавье выходите из состояния [Royal Proxy], убирая с поля все [Amber Droplets], [Stellashade Leaves] и [Elven Breath], а также все [Glimmering Stars].
+        `,
+    passiveSkillSync: "Endless Renewal",
+    passiveSkillSyncImg: "../assets/battle-icons/a2_skill_st_2107_07.png",
+    passiveSkillSyncText: `
+Во время [Royal Proxy] Ксавье будет конденсировать [Stellashade Leaves], подпитывая [Elven Breath].
+Максимальное количество [Stellashade Leaves] — 4. При каждой базовой или заряженной атаке Ксавье конденсирует [Stellashade Leaves], а при третьем и четвертом ударах базовой атаки может конденсировать дополнительные [Stellashade Leaves]; каждый из этих эффектов может срабатывать не более одного раза за применение навыка.
+
+Когда Ксавье конденсирует 4 [Stellashade Leaves], он погружается в [Starry Prayer] на 3 секунды.
+Во время [Starry Prayer] Активные Навыки [Skybound Verdance] и [Radiant Chorus] усиливаются, что повышает их атакующие эффекты и урон. По окончании [Starry Prayer] все [Stellashade Leaves] исчезают.
+
+Максимальное количество [Elven Breath] — 3. Когда [Stellashade Leaves] достигают максимального количества, появляется 1 [Elven Breath].
+Когда Ксавье применяет усиленный Активный Навык, каждое [Elven Breath] призывает эльфийскую волю, которая помогает в атаке, нанося 75 + 40% от АТК + 159% от защиты.
+        `,
+    basicAttack: "Starhold",
+    basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_01_st_2107.png",
+    basicAttackText: `
+Используйте [Astrashade], чтобы выполнить комбо из 4 ударов.
+Первый удар: 105 + 56% от АТК + 223% от защиты.
+Второй удар: 142 + 76% от АТК + 301% от защиты. 
+Третий удар: 111 + 60% от АТК + 234% от защиты. 
+Четвертый удар: 216 + 115% от АТК + 457% от защиты.
+
+Заряженная атака наносит врагам на своем пути урон в размере 292 + 156% от АТК + 617% от защиты.
+        `,
+    activeSkill: "Severed Grace",
+    activeSkillCooldown: "10 сек.",
+    activeSkillCost: "1 заряд энергии",
+    activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_02_st_2107.png",
+    activeSkillText: `
+Янтарь души сгущается, излучая яркий свет и нанося урон по области в размере 367 + 196% от АТК + 776% от защиты, накладывая 1 заряд [Suppression] на пораженных врагов и нанося дополнительный [Suppression Weakness DMG] в размере 150 + 80% от АТК + 317% от защиты.
+При ударе этот навык конденсирует 4 [Glimmering Stars]. Этот эффект может срабатывать только один раз за применение навыка.
+Пока у вас есть [Fluorescence], вы можете сразу после применения этого навыка нанести третий удар базовой атакой в течение короткого времени после применения навыка.
+        `,
+    passiveMCSkill: "Lingering Haze",
+    passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_03_st_2107.png",
+    passiveMCText: `
+Поглощение [Glimmering Stars] восстанавливает ваш заряд энергии. При активации [Bloom] время восстановления Активного Навыка сокращается на 3 секунды.
+        `,
+    eidolon0: `
+Команда наносит на 8% больше урона и получает на 8% меньше урона.
+Когда Король Эльвенлюма (Xavier: King of Elvenlume) применяет [Endless Radiance], оно дополнительно притягивает ближайших врагов. Когда Король Эльвенлюма (Xavier: King of Elvenlume) применяет усиленный Активный Навык, он получает снижение получаемого урона на 20% на 5 секунд.
+        `,
+    eidolon1: `
+Увеличивает заряд «Пламенной клятвы» на 20%.
+При использовании Активного Навыка вы получаете [Fluorescence] на 4 секунды. Пока активна [Fluorescence], урон от [Bloom] увеличивается на 100%, и [Bloom] накладывает 1 стак [Suppression] на пораженных врагов и наносит дополнительный урон [Suppression Weakness DMG] в размере 150 + 80% от АТК + 317% от защиты.
+Во время [Royal Proxy] максимальное количество [Elven Breath] Короля Эльвенлюма (King of Elvenlume) увеличивается на 1, и когда [Stellashade Leaves] достигают своего максимального количества, вы получаете дополнительное [Elven Breath].
+Когда [Glimmering Stars], используемые [Radiant Union], достигают максимального количества, навык дополнительно притягивает ближайших врагов.
+        `,
+    eidolon2: `
+Предел запаса зарядов энергии увеличен на 1.
+Пока активна [Stellar Power], ваш урон увеличен на 8%.
+Во время действия [Royal Proxy] урон Короля Эльвенлюма (Xavier: King of Elvenlume) увеличен на 8%.
+        `,
+    eidolon3: `
+Команда наносит на 8% больше урона.
+Пока Король Эльвенлюма (Xavier: King of Elvenlume) сражается бок о бок с союзниками, время действия слабости (weakness) врагов увеличивается на 1,5 сек.
+Когда Король Эльвенлюма (Xavier: King of Elvenlume) применяет усиленный Активный Навык, время восстановления соответствующего навыка сокращается, и он получает 4 дополнительных [Stellashade Leaves]. Усиленные Активные Навыки, примененные таким образом, больше не будут вызывать этот эффект.
+При использовании [Radiant Union] Король Эльвенлюма (Xavier: King of Elvenlume) дополнительно концентрирует эльфийскую силу, формируя глиф, который наносит урон в размере 900 + 480% от АТК + 1903% от защиты. Каждая [Glimmering Star] увеличивает этот урон на 2%.
+        `,
+  },
+  {
     id: 11,
     cardIds: [199, 200],
     link: "kod",
@@ -14,7 +165,8 @@ export const compDataRu = [
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2102_02.png",
     supportSkillText: `
 Ксавье пронзает врагов мечом, нанося урон в размере 364 + 194% от АТК + 17% от макс. здоровья и даруя вам 1 стак [Last Words]. Ксавье становится неостановимым на все время действия способности. Когда вы переходите в состояние [Darknight Reign] или когда [Darknight Reign] заканчивается, время восстановления [Royal Seal] сокращается до 5 секунд.
-[Empowered] (Усиленный) Royal Seal: Ксавье наносит удар мечом, высвобождая сияющий свет и сметая окружающие лепестки Люменфлоры, нанося дополнительный урон в размере 216 + 115% от АТК + 10% от макс. здоровья [Empowered] (Усиленные) Навыки Поддержки не срабатывают во время [Darknight Reign].
+
+[Empowered] Royal Seal: Ксавье наносит удар мечом, высвобождая сияющий свет и сметая окружающие лепестки Люменфлоры, нанося дополнительный урон в размере 216 + 115% от АТК + 10% от макс. здоровья. [Empowered] Навыки Поддержки не срабатывают во время [Darknight Reign].
         `,
     resonanceSkill: "Lumenflora Grace",
     resonanceSkillCooldown: "15 сек.",
@@ -33,7 +185,9 @@ export const compDataRu = [
     passiveSkillImg: "../assets/battle-icons/a2_skill_st_2102_01.png",
     passiveSkillText: `
 Вступая в бой, вы получаете дополнительный навык [Darknight Coronation]. После его применения вы с Ксавье переходите в состояние [Darknight Reign] на 9 секунд. Время восстановления [Darknight Coronation] составляет 30 секунд.
+
 Когда вы не в состоянии [Darknight Reign], со временем вы накапливаете [Last Words] до 3 стаков. При использовании вашего активного навыка расходуется 1 стак [Last Words], что сокращает время восстановления [Darknight Coronation] на 4 секунды и дает 1 [Lumenflora Stamen]. [Lumenflora Stamen] дают специальные эффекты во время [Darknight Reign]. Вы можете иметь их до 3х одновременно.
+
 Во время [Darknight Reign] атаки Ксавье усиливаются, а его вспомогательный навык [Royal Seal] расцветает дополнительным [Lumenflora], нанося урон по области, равный 720 + 384% к АТК + 35% от макс. здоровья.
 Во время [Darknight Reign] ваш активный навык заменяется на Активный Навык [The Chosen One's Blessing]. При использовании [The Chosen One's Blessing] под вашими ногами возникает [Radiant Ripples], наносящая урон по площади в размере 520 + 277% от АТК + 25% от макс. здоровья. Вы неуязвимы во время использования [The Chosen One's Blessing].
 [The Chosen One's Blessing] перезаряжается 13 секунд и может быть применен до 3 раз за время действия [Darknight Reign]. При переходе в состояние [Darknight Reign] каждая [Lumenflora Stamen], которой вы владеете, сокращает время перезарядки [The Chosen One's Blessing] на 3,4 сек.
@@ -50,7 +204,7 @@ export const compDataRu = [
 Заряженная атака выпускает луч ослепительного света, наносящий урон в размере 165 + 88% от АТК + 7,9% от макс. здоровья.
         `,
     activeSkill: "Final Elegy",
-    activeSkillCooldown: "12 sec.",
+    activeSkillCooldown: "12 сек.",
     activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1903_02_ST_2102.png",
     activeSkillText: `
@@ -110,7 +264,7 @@ export const compDataRu = [
     ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2106_04.png",
     ardentOathText: `
-Вы резонируете с Эволом Ксавье и вместе атакуете врага, разрывая пространство и время, обрушивая на противника бесчисленные лучи света и нанося урон в размере 1440 + 780% от АТК + 3060% от зашиты.
+Вы резонируете с Эволом Ксавье и вместе атакуете врага, разрывая пространство и время, обрушивая на противника бесчисленные лучи света и нанося урон в размере 1440 + 780% от АТК + 3060% от защиты.
         `,
     passiveSkill: "Moonfall",
     passiveSkillImg: "../assets/battle-icons/a2_skill_st_2106_01.png",
@@ -169,15 +323,15 @@ export const compDataRu = [
     weaponName: "Luminescence Blade",
     specialityMC: "DPS | Sustained | Empower",
     supportSkill: "Starlight Storm",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2103_02.png",
     supportSkillText: `
 Ксавье взмахивает мечом и наносит несколько ударов, нанося 300 + 400% урона от АТК по большой области.
 [Empowered] Starlight Storm: урон увеличен до 347 + 462% от АТК и заряжает 6% Пламенной Клятвы.
         `,
     resonanceSkill: "Luminescent Field",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2103_03.png",
     resonanceSkillText: `
 Вооружитесь мечом и резонируйте со светом, чтобы призвать [Radiant Blade].
@@ -185,7 +339,7 @@ export const compDataRu = [
 Если [Radiant Blade] пробивает щит врага, дополнительный урон команды увеличивается на 20% на 10 секунд.
         `,
     ardentOath: "Galactic Pulse",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2103_04.png",
     ardentOathText: `
 Вы с Ксавье одновременно взмахиваете клинками и наносите огромный урон, равный 1440 + 1920% от вашей суммарной АТК.
@@ -204,11 +358,12 @@ export const compDataRu = [
 Второй удар: 60 + 80% урона от АТК.
 Третий удар: 72 + 96% урона от АТК.
 Четвертый удар: 96 + 129% урона от АТК.
+
 Заряженная атака наносит один рубящий удар вперед, нанося урон по области в размере 118 + 157% от АТК.
         `,
     activeSkill: "Shining Blade's Swadow",
-    activeSkillCooldown: "10 sec.",
-    activeSkillCost: "1 energy charge",
+    activeSkillCooldown: "10 сек.",
+    activeSkillCost: "1 заряд энергии",
     activeSkillImg: "../assets/battle-icons/a2_skill_pl_1904_03_ST_2103.png",
     activeSkillText: `
 После короткой подготовки сделайте выпад вперед и нанесите рубящий удар по врагам впереди, нанося урон по области в размере 341 + 455% от АТК.
@@ -242,21 +397,21 @@ export const compDataRu = [
     companionName: "Xavier: Evol Police",
     speciality: "Support | Control",
     supportSkill: "Refulgent Shadow",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2104_02.png",
     supportSkillText: `
 С помощью своей световой ленты Ксавье быстро перекрывает доступ в локацию, нанося урон в размере 306 + 408% от своей АТК всем врагам в радиусе действия. 
 [Empowered] Refulgent Shadow: количество попыток атаки увеличивается, урон составляет 396 + 528% от АТК Ксавье. Последняя серия атак обездвиживает пораженных противников.
         `,
     resonanceSkill: "Refulgent Onsaulght",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2104_03.png",
     resonanceSkillText: `
 Вы быстро атакуете врага, нанося 1 [Protocore DMG]. Затем Ксавье преследует врага, чтобы нанести повторный удар, наносящий 726 + 968% урона от АТК.
         `,
     ardentOath: "Refulgent Resonantia",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2104_04.png",
     ardentOathText: `
 Ваш Эвол резонирует с Эволом Ксавье. Вы собираете энергию из Протополя и вместе наносите мощный удар, который наносит урон в размере 1200 + 1600% от АТК.
@@ -276,21 +431,21 @@ export const compDataRu = [
     companionName: "Xavier: Distant Youth",
     speciality: "Defend | Buff",
     supportSkill: "Paper Blade",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2105_02.png",
     supportSkillText: `
 Ксавье подпрыгивает и выпускает волну энергии меча, наносящую 340 + 453% урона по области.
 [Empowered] Paper Blade: энергия меча взрывается, нанося дополнительный урон по в размере 90 + 120% от АТК.
         `,
     resonanceSkill: "Fluttering Fireflies",
-    resonanceSkillCooldown: "18 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "18 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2105_03.png",
     resonanceSkillText: `
 Вы с Ксавье бросаетесь на врага и наносите три быстрых удара, в общей сложности наносящих 739 + 986% урона от АТК. При третьем ударе наносится дополнительный урон в размере 1 единицы [Protocore DMG].       
         `,
     ardentOath: "Starry Wish",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2105_04.png",
     ardentOathText: `
 Вы резонируете с Эволом Ксавье.
@@ -310,22 +465,22 @@ export const compDataRu = [
     companionName: "Xavier: Deepspace Hunter",
     speciality: "DPS | Single-target",
     supportSkill: "Hidden Star",
-    supportSkillCooldown: "10 sec.",
+    supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_st_2101_02.png",
     supportSkillText: `
 Ксавье ненадолго исчезает, а затем появляется снова и несколько раз атакует врага.  Набравшись сил, он подбрасывает врага в воздух и наносит урон по площади, равный 330 + 440% от АТК. 
 [Empowered] Hidden Star: количество атак увеличивается, урон составляет 420 + 560% от АТК.
         `,
     resonanceSkill: "Stella Sequor",
-    resonanceSkillCooldown: "15 sec.",
-    resonanceSkillCost: "2 energy charges",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
     resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2101_03.png",
     resonanceSkillText: `
 Ксавье телепортируется к цели и переходит в режим накопления энергии, после чего присоединяется к вам, чтобы пронзить врагов световым клинком, нанося 318 + 424% урона от атаки и 1 [Protocore DMG].
 При использовании этого Навыка Резонанса вы и Ксавье получаете усиление атаки на 20% на 8 секунд.
         `,
     ardentOath: "Supernova",
-    ardentOathCost: "100% Oath Energy",
+    ardentOathCost: "100% энергии Клятвы",
     ardentOathImg: "../assets/battle-icons/a2_skill_st_2101_04.png",
     ardentOathText: `
 Ваш Эвол резонирует с Эволом Ксавье. Вы собираете энергию из Протополя и вместе наносите мощный удар, который наносит урон в размере 1200 + 1600% от вашей суммарной АТК.
@@ -334,144 +489,6 @@ export const compDataRu = [
     passiveSkillImg: "../assets/battle-icons/a2_skill_st_2101_01.png",
     passiveSkillText: `
 Ваш с Ксавье Крит. Шанс увеличивается на 7%.
-        `,
-  },
-  {
-    id: 17,
-    cardIds: [444, 445],
-    link: "koe",
-    img: "../assets/companions/xavier-koe.png",
-    imgWeapon: "../assets/companions/astrashade.png",
-    imgSync: "../assets/companions/xavier-sync-skills.png",
-    companionName: "Xavier: King of Elvenlume",
-    speciality: "DPS | Burst | Buff",
-    weaponName: "Astrashade",
-    specialityMC: "DPS | Burst | Buff",
-    supportSkill: "Hymns",
-    supportSkillCooldown: "10 cек.",
-    supportSkillImg: "../assets/battle-icons/a2_skill_st_2107_02.png",
-    supportSkillText: `
-Ксавье приходит вам на помощь и наделяет вас [Stellar Power] на 10 секунд.
-Пока действует [Stellar Power], вас невозможно остановить, а получаемый урон снижается на 40%. Последний удар вашей базовой атаки дополнительно активирует [Bloom] и конденсирует 1 [Amber Droplet]. [Bloom] наносит 270 + 144% от АТК + 571% от защиты урон по площади и создает 2 [Glimmering Stars] при попадании. Каждый из этих эффектов может активироваться не более одного раза за применение умения.
-[Empowered] Hymns: наделяя вас [Stellar Power], Ксавье также призывает эльфийскую волю, которая помогает вам атаковать, нанося 152 + 80% от АТК + 316% от защиты.    
-        `,
-    resonanceSkill: "Elvenlume's Return",
-    resonanceSkillCooldown: "15 сек.",
-    resonanceSkillCost: "2 заряда энергии",
-    resonanceSkillImg: "../assets/battle-icons/a2_skill_st_2107_03.png",
-    resonanceSkillText: `
-[Astrashade] проходит между вашими руками и руками Ксавье, притягивая к себе как лучи света, так и врагов. Когда поток света рассеивается, [Astrashade] опускается, притягивая ближайших врагов и нанося урон в размере 1308 + 698 % от АТК + 2766 % от защиты плюс 1 [Protocore DMG].    
-        `,
-    ardentOath: "Embrace of Stars",
-    ardentOathCost: "100% энергии Клятвы",
-    ardentOathImg: "../assets/battle-icons/a2_skill_st_2107_04.png",
-    ardentOathText: `
-Вы резонируете с Ксавье, пробуждая бесчисленные крупицы звёздной пыли и превращая их в бесконечную реку.
-Мерцающее сияние возвращает всё в объятия звёзд, нанося огромный урон, равный 1800 + 960% от АТК + 3820% от защиты.
-В начале игры у вас 15% энергии Клятвы.
-        `,
-    passiveSkill: "Luminous Focus",
-    passiveSkillImg: "../assets/battle-icons/a2_skill_st_2107_01.png",
-    passiveSkillText: `
-Когда второй или последний удар вашей обычной или заряженной атаки попадает по врагу, вы конденсируете 2 [Glimmering Stars], при этом эффект срабатывает не более одного раза за применение навыка. [Glimmering Stars] притягиваются к вам, каждая из них дает вам 5 единиц [Erelor's Blessing]. 
-[Erelor's Blessing] может быть заряжено максимум на 90 единиц. Когда Благословение полностью заряжено, ваш активный навык заменяется на [Darkling Dominion]. При использовании [Darkling Dominion] расходуется все [Erelor's Blessing]. Вы поднимаетесь в воздух под эльфийским руководством, и [Astrashade] обрушивается на врага, нанося урон в размере 795 + 424% от АТК + 1681% от защиты, накладывая на пораженных врагов 1 стак [Suppression] и нанося дополнительный урон от [Suppression Weakness DMG] в размере 150 + 80% от АТК + 317% от защиты. Ксавье вместе с вами применяет Активный Навык [Endless Radiance], собирая силы эльфов для уничтожения врага и нанося урон в размере 725 + 389% от АТК + 1535% от защиты. 
-При использовании [Darkling Dominion] и [Endless Radiance] вы и Ксавье становитесь неуязвимыми.
-Сражаясь бок о бок с Ксавье, вы можете конденсировать свои общие [Amber Droplets], до 4 штук. При использовании [Darkling Dominion] конденсируются 2 [Amber Droplets]. Этот эффект может срабатывать только один раз за применение навыка.
-Как только все [Amber Droplets] будут сконденсированы, вы сможете применить [King's Aegis]. В этот момент янтарь души сияет в гармонии, дыхание и сила сливаются воедино. Вы действуете от имени короля, используя его силу как свою собственную. Под защитой короля вы сражаетесь с его решимостью.
-При входе в [Royal Proxy] все [Glimmering Stars] и [Erelor's Blessing] исчезают, а Ксавье полностью восстанавливает здоровье.
-Во время [Royal Proxy] становятся доступны новые боевые способности и умения, а некоторые эффекты на вас не распространяются.
-        `,
-    basicAttackSync: "Dewleaf",
-    basicAttackSyncImg: "../assets/battle-icons/a2_skill_st_2107_08.png",
-    basicAttackSyncText: `
-Используйте Королевский скипетр, чтобы нанести до 4 ударов подряд.
-Первый удар: 143 + 76% к атаке + 303% к защите
-Второй удар: 143 + 76% к атаке + 303% к защите
-Третий удар: 213 + 114% к атаке + 451% к защите
-Четвертый удар: 399 + 213% к атаке + 844% к защите
-Заряженная атака создает глиф, наполненный сияющим светом, который наносит урон в размере 417 + 222% к атаке + 882% к защите.
-        `,
-    activeSkillSync_I: "Skybound Verdance",
-    activeSkillSyncCooldown_I: "5 сек.",
-    activeSkillSyncImg_I: "../assets/battle-icons/a2_skill_st_2107_09.png",
-    activeSkillSyncText_I: `
-Ксавье сжимает в руке Королевский скипетр, позволяя свету и листьям рассеять весь хаос, нанося урон по одной цели в размере 316 + 168 % от АТК + 672 % от защиты.
-Empowered Skybound Verdance: листья и свет растут в тандеме, расцветая все больше и прорываясь сквозь пустоту, увеличивая наносимый урон еще на 100 %. Он становится неостановимым на 3 секунды. Использование этого навыка расходует [Starry Prayer] и уничтожает все [Stellashade Leaves].
-[Skybound Verdance] и [Radiant Chorus] иимеют общее время восстановления. Использование усиленного Активного Навыка сокращает время восстановления.
-        `,
-    activeSkillSync_II: "Radiant Chorus",
-    activeSkillSyncCooldown_II: "5 сек.",
-    activeSkillSyncCost_II: "нет",
-    activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_st_2107_11.png",
-    activeSkillSyncText_II: `
-Тень Жизни подчиняется приказу Короля, пробуждая жизненную силу во всем сущем и нанося урон по области в размере 242 + 129% от АТК + 511% от защиты.
-Empowered Radiant Chorus: Тень Жизни расширяет радиус атаки и притягивает ближайших врагов, увеличивая наносимый урон еще на 100%. Он становится неостановимым на 3 секунды. Использование этого умения расходует [Starry Prayer] и уничтожает все [Stellashade Leaves].
-[Radiant Chorus] и [Skybound Verdance] имеют общее время восстановления. Использование усиленного (Empowered) Активного Навыка сокращает время восстановления.
-        `,
-    activeSkillSync_III: "Radiant Union",
-    activeSkillSyncCooldown_III: "нет",
-    activeSkillSyncImg_III: "../assets/battle-icons/a2_skill_st_2107_13.png",
-    activeSkillSyncText_III: `
-Янтарь души подчиняется воле двух правителей и с радостью встречает их прибытие. Вы с Ксавье объединяете усилия, чтобы создать Высший глиф. Пока глиф активен, он наносит 5 ударов по врагам в радиусе действия, каждый из которых наносит урон в размере 32 + 17% от АТК + 67% от защиты. Когда действие глифа заканчивается, сияние обоих правителей расцветает, нанося урон в размере 630 + 336% от АТК + 1332% от защиты.
-Во время [Royal Proxy] некоторые атаки Ксавье при попадании конденсируют [Glimmering Stars] в количестве до 36 штук.
-Высший глиф поглощает [Glimmering Stars] на поле боя. Каждая из [Glimmering Stars] увеличивает итоговый урон глифа на 2%. Кроме того, за каждые 12 использованных [Glimmering Stars] глиф наносит на 5 ударов больше, пока активен. Когда [Glimmering Stars], использованные Высшим глифом, достигают максимального количества, [Radiant Union] увеличивает радиус атаки и наносит урон, игнорирующий 36% защиты противника.
-Применение этого навыка приостанавливает таймер этапа и время действия слабости врагов на определенный период времени. Вы и Ксавье неуязвимы на время действия навыка. 
-По окончании действия навыка вы и Ксавье выходите из состояния [Royal Proxy], убирая с поля все [Amber Droplets], [Stellashade Leaves] и [Elven Breath], а также все [Glimmering Stars].
-        `,
-    passiveSkillSync: "Endless Renewal",
-    passiveSkillSyncImg: "../assets/battle-icons/a2_skill_st_2107_07.png",
-    passiveSkillSyncText: `
-Во время [Royal Proxy] Ксавье будет конденсировать [Stellashade Leaves], подпитывая [Elven Breath].
-Максимальное количество [Stellashade Leaves] — 4. При каждой базовой или заряженной атаке Ксавье конденсирует [Stellashade Leaves], а при третьем и четвертом ударах базовой атаки может конденсировать дополнительные [Stellashade Leaves]; каждый из этих эффектов может срабатывать не более одного раза за применение навыка.
-Когда Ксавье конденсирует 4 [Stellashade Leaves], он погружается в [Starry Prayer] на 3 секунды.
-Во время [Starry Prayer] Активные Навыки [Skybound Verdance] и [Radiant Chorus] усиливаются, что повышает их атакующие эффекты и урон. По окончании [Starry Prayer] все [Stellashade Leaves] исчезают.
-Максимальное количество [Elven Breath] — 3. Когда [Stellashade Leaves] достигают максимального количества, появляется 1 [Elven Breath].
-Когда Ксавье применяет усиленный (Empowered) Активный Навык, каждое [Elven Breath] призывает эльфийскую волю, которая помогает в атаке, нанося 75 + 40% от АТК + 159% от защиты.
-        `,
-    basicAttack: "Starhold",
-    basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_01_st_2107.png",
-    basicAttackText: `
-Используйте [Astrashade], чтобы выполнить комбо из 4 ударов.
-Первый удар: 105 + 56% АТК + 223% от защиты.
-Второй удар: 142 + 76% АТК + 301% от защиты. 
-Третий удар: 111 + 60% АТК + 234% от защиты. 
-Четвертый удар: 216 + 115% АТК + 457% от защиты.
-Заряженная атака наносит врагам на своем пути урон в размере 292 + 156% АТК + 617% от защиты.
-        `,
-    activeSkill: "Severed Grace",
-    activeSkillCooldown: "10 сек.",
-    activeSkillCost: "1 заряд энергии",
-    activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_02_st_2107.png",
-    activeSkillText: `
-Янтарь души сгущается, излучая яркий свет и нанося урон по области в размере 367 + 196% от АТК + 776% от защиты, накладывая 1 заряд [Suppression] на пораженных врагов и нанося дополнительный [Suppression Weakness DMG] в размере 150 + 80% от АТК + 317% от защиты.
-При ударе этот навык конденсирует 4 [Glimmering Stars]. Этот эффект может срабатывать только один раз за применение навыка.
-Пока у вас есть [Fluorescence], вы можете сразу после применения этого навыка нанести третий удар базовой атакой в течение короткого времени после применения навыка.
-        `,
-    passiveMCSkill: "Lingering Haze",
-    passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_03_st_2107.png",
-    passiveMCText: `
-Поглощение [Glimmering Stars] восстанавливает ваш заряд энергии. При активации [Bloom] время восстановления Активного Навыка сокращается на 3 секунды.
-        `,
-    eidolon0: `
-Команда наносит на 8% больше урона и получает на 8% меньше урона.
-Когда Король Эльвенлюма (King of Elvenlume) применяет [Endless Radiance], оно дополнительно притягивает ближайших врагов. Когда Король Эльвенлюма (King of Elvenlume) применяет усиленный (Empowered) Активный Навык, он получает снижение получаемого урона на 20% на 5 секунд.
-        `,
-    eidolon1: `
-Увеличивает заряд «Пламенной клятвы» на 20%.
-При использовании активного навыка вы получаете [Fluorescence] на 4 секунды. Пока активна [Fluorescence], урон от [Bloom] увеличивается на 100%, и [Bloom] накладывает 1 стак [Suppression] на пораженных врагов и наносит дополнительный урон [Suppression Weakness DMG] в размере 150 + 80% от АТК + 317% от защиты.
-Во время [Royal Proxy] максимальное количество [Elven Breath] Короля Эльвенлюма (King of Elvenlume) увеличивается на 1, и когда [Stellashade Leaves] достигают своего максимального количества, вы получаете дополнительное [Elven Breath].
-Когда [Glimmering Stars], используемые [Radiant Union], достигают максимального количества, навык дополнительно притягивает ближайших врагов.
-        `,
-    eidolon2: `
-Предел запаса зарядов энергии увеличен на 1.
-Пока активна [Stellar Power], ваш урон увеличен на 8%.
-Во время действия [Royal Proxy] урон Короля Эльвенлюма (King of Elvenlume) увеличен на 8%.
-        `,
-    eidolon3: `
-Команда наносит на 8% больше урона.
-Пока Король Эльвенлюма (King of Elvenlume) сражается бок о бок с союзниками, время действия слабости (weakness) врагов увеличивается на 1,5 секунды.
-Когда Король Эльвенлюма (King of Elvenlume) применяет усиленный (Empowered) Активный Навык, время восстановления соответствующего навыка сокращается, и он получает 4 дополнительных [Stellashade Leaves]. Усиленные (Empowered) Активные Навыки, примененные таким образом, больше не будут вызывать этот эффект.
-При использовании [Radiant Union] Король Эльвенлюма (King of Elvenlume) дополнительно концентрирует эльфийскую силу, формируя глиф, который наносит урон в размере 900 + 480% от АТК + 1903% от защиты. Каждая [Glimmering Star] увеличивает этот урон на 2%.
         `,
   },
   {
@@ -823,6 +840,139 @@ Empowered Radiant Chorus: Тень Жизни расширяет радиус а
         `,
   },
   {
+    id: 37,
+    cardIds: [412, 413],
+    link: "vmg",
+    img: "../assets/companions/rafayel-vmg.png",
+    imgWeapon: "../assets/companions/twilight-end.png",
+    imgSync: "../assets/companions/rafayel-sync-skills.png",
+    companionName: "Rafayel: Vermilion Martial God",
+    speciality: "DPS | Single-target | Empower",
+    weaponName: "Twilight Haze",
+    specialityMC: "DPS | Single-target | Empower",
+    supportSkill: "Sweeping Clouds",
+    supportSkillCooldown: "14 сек.",
+    supportSkillImg: "../assets/battle-icons/a2_skill_ry_2508_02.png",
+    supportSkillText: `
+Рафаэль стремительно приближается к цели и наносит удар, нанося урон в размере 300 + 400% от АТК. Заклинание заряжает [Vermilion Visage].
+[Empowered] Sweeping Clouds: Увеличивает урон, нанося 360 + 480% от АТК. Применяет 1 стак(ы) [Suppression] к врагам при попадании и наносит дополнительный урон [Suppression Weakness DMG], равный 150 + 200% от АТК. Этот навык не может быть активирован с помощью идеального уклонения. Он срабатывает, когда ваш Активный Навык, усиленный с помощью [Martial Intent], поражает врага.
+        `,
+    resonanceSkill: "Skyfire Sweep",
+    resonanceSkillCooldown: "15 сек.",
+    resonanceSkillCost: "2 заряда энергии",
+    resonanceSkillImg: "../assets/battle-icons/a2_skill_ry_2508_03.png",
+    resonanceSkillText: `
+Вы используете [Twilight Haze], а Рафаэль — свои клинки. Вы оба одновременно взмываете в воздух и обрушиваете на врага потоки пламени, притягивая противников в радиусе действия и нанося в общей сложности 852 + 1136 % урона от АТК и 1 очко(и) [Protocore DMG].
+        `,
+    ardentOath: "Ashen Tempest",
+    ardentOathCost: "100% энергии Клятвы",
+    ardentOathImg: "../assets/battle-icons/a2_skill_ry_2508_04.png",
+    ardentOathText: `
+Вы резонируете с Рафаэлем. В разгар битвы Рафаэль, воспользовавшись моментом, взмывает в небо, а [Ashen Pair] рассекает заходящее солнце. Алый свет превращается в бесчисленные клинки, которые обрушиваются на землю, нанося 1800 + 2400% урона от АТК. 
+Вы начинаете с 15% энергии Клятвы.
+        `,
+    passiveSkill: "Rally Drum",
+    passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2508_01.png",
+    passiveSkillText: `
+Заряженные атаки накапливают [Martial Intent] при каждом попадании. Этот эффект может сработать только один раз за одну заряженную атаку. Когда вы применяете Активный Навык, когда [Martial Intent] полностью накоплен, весь [Martial Intent] расходуется на усиление Активного Навыка, увеличивая наносимый им урон на 50%.
+Сражаясь бок о бок с Алым Боевым Богом (Rafayel: Vermilion Martial God), вы получаете [Vermilion Visage]. Использование Активного Навыка заряжает [Vermilion Visage].
+
+Когда [Vermilion Visage] полностью заряжен, становится доступен [Martial God's Descent]. При активации вы накладываете [Vermilion Visage] на Рафаэля, объединяя ваши души и направляя [Martial Soul] так, чтобы весь [Martial Intent] был израсходован. Вы управляете им, находясь под его защитой: его руки становятся вашими, а тело — продолжением вашей воли. Пока активно состояние [Martial Soul], вам становятся доступны новый стиль боя и новые навыки.
+Когда активирована [Martial Soul], Рафаэль полностью восстанавливает здоровье.
+Пока активна [Martial Soul], некоторые эффекты на вас не действуют.
+        `,
+    basicAttackSync: "Rimefall Dance",
+    basicAttackSyncImg: "../assets/battle-icons/a2_skill_ry_2508_07.png",
+    basicAttackSyncText: `
+Пока активно состояние [Martial Soul], базовые и заряженные атаки Рафаэля наносят повышенный урон. 
+
+Базовая атака: используйте [Ashen Pair], чтобы нанести до четырех последовательных ударов, наносящих урон.  
+Первый удар: 113 + 150% от АТК.
+Второй удар: 222 + 297% от АТК.
+Третий удар: 235 + 313% от АТК.
+Четвертый удар: 253 + 337% от АТК.
+
+Заряженная атака: прыгните вперед и нанесите удар, наносящий 356 + 475% от АТК.
+        `,
+    activeSkillSync_I: "Sundering Thrust",
+    activeSkillSyncCooldown_I: "5 сек.",
+    activeSkillSyncImg_I: "../assets/battle-icons/a2_skill_ry_2508_08.png",
+    activeSkillSyncText_I: `
+Нанесите удар [Ashen Pair], нанося 471 + 628% урона от АТК. При использовании этого навыка Рафаэль становится неостановимым на 4 секунды и накапливает [Vermilion Flare].
+        `,
+    activeSkillSync_II: "Warflame Cleave",
+    activeSkillSyncCooldown_II: "нет",
+    activeSkillSyncCost_II: "3 спец. очка",
+    activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_ry_2508_09.png",
+    activeSkillSyncText_II: `
+Использование этого навыка расходует 3 очка [Vermilion Flare]. Подпрыгните и взлетите вверх, а затем обрушьтесь вниз рубящим ударом, наносящим в общей сложности 488 + 650% урона от АТК. Когда удар при приземлении приходится на врага, активируется [Martial Fall], наносящее урон по одной цели в размере 281 + 375% от АТК. Этот эффект может сработать только один раз за применение навыка. На время действия навыка Рафаэля невозможно остановить.
+        `,
+    activeSkillSync_III: "Crushing Descent",
+    activeSkillSyncCooldown_III: "3 сек.",
+    activeSkillSyncImg_III: "../assets/battle-icons/a2_skill_ry_2508_10.png",
+    activeSkillSyncText_III: `
+Рафаэль стремительно приближается к цели и бросает [Ashen Pair], собирающую врагов в пределах досягаемости, а затем швыряет [Twilight Haze] на землю, нанося урон в 632 + 840% от АТК. Затем [Martial Soul] рассеивается.
+Когда удар по земле попадает по врагу, на него обрушивается [Martial Fall]. Этот эффект может сработать только один раз за использование навыка. Если у [Vermilion Visage] все еще есть энергия, [Martial Fall] заменяется на [Ashen Duskfall], нанося 505 + 675% урона от АТК по области. Когда враги получают несколько ударов от [Ashen Duskfall], первый удар наносит полный урон, в то время как остальные снижаются до 30%.
+Использование этого навыка приостанавливает действие таймера этапа и время действия слабости противника на некоторое время. Во время действия навыка Рафаэль неуязвим, а энергия [Vermilion Visage] не уменьшается.
+Когда [Martial Soul] активирована, восстановление навыка начинается с 3 секунд.
+        `,
+    passiveSkillSync: "Song of Rout",
+    passiveSkillSyncImg: "../assets/battle-icons/a2_skill_ry_2508_06.png",
+    passiveSkillSyncText: `
+Активация [Martial Soul] полностью восстанавливает [Vermilion Visage]. После того как вы с Рафаэлем объедините души и активируете [Martial Soul], энергия [Vermilion Visage] будет непрерывно расходоваться, увеличивая урон на 25%. Когда энергия [Vermilion Visage] иссякнет, усиление урона прекратится.
+
+При активации [Martial Soul] Рафаэль получает полный заряд [Vermilion Flare]. 
+[Vermilion Flare] — это особый боевой ресурс, максимальное количество которого составляет 3 единицы. При нанесении урона по врагам базовые и заряженные атаки Рафаэля накапливают [Vermilion Flare]. Третий и четвертый удары при нанесении базовых атак накапливают дополнительное [Vermilion Flare]. Эти эффекты могут срабатывать только один раз за базовую или заряженную атаку. [Warflame Cleave] расходует [Vermilion Flare]. Когда [Martial Soul] рассеивается, вся энергия [Vermilion Flare] и [Vermilion Visage] исчезает.
+        `,
+    basicAttack: "Twilight's End",
+    basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_01_ry_2508.png",
+    basicAttackText: `
+Вы взмахиваете [Twilight Haze], чтобы нанести до трех последовательных ударов. В течение короткого времени после вашей Базовой Атаки вы можете продолжить свою основную комбинацию атак. 
+
+Первый удар: 140 + 186% от АТК. 
+Второй удар: 181 + 241% от АТК.
+Третий удар: 295 + 394% от АТК.
+Каждый удар может быть заряжен с помощью удерживания кнопки Базовой Атаки. При достижении полного заряда энергия Сумерек выбрасывается вперед для выполнения дальней атаки, и вас невозможно остановить, вы получаете на 40% меньше урона. Заряженные удары считаются заряженными атаками и увеличивают урон на 50%. Когда активируется [Martial Soul], энергия сумерек немедленно рассеивается.
+
+Попадание по врагу заряженной атакой восстанавливает 0,3 заряда энергии. Этот эффект срабатывает один раз за каждую заряженную атаку.
+        `,
+    activeSkill: "Severed Grace",
+    activeSkillCooldown: "7 сек.",
+    activeSkillCost: "1 заряд энергии",
+    activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_03_ry_2508.png",
+    activeSkillText: `
+Вы наносите удар с помощью [Twilight Haze], нанося 415 + 553% урона от АТК. 
+Когда [Martial Intent] полностью заряжен, ваш Активный Навык превращается в мощный удар в прыжке, наносящий 662 + 883% урона от АТК. Вас невозможно остановить на протяжении всего применения навыка.
+        `,
+    passiveMCSkill: "Lingering Haze",
+    passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_04_ry_2508.png",
+    passiveMCText: `
+Использование Активного Навыка приводит к тому, что следующие 3 заряженных атаки при попадании накапливают дополнительный [Martial Intent]. Использование следующего Активного Навыка сбрасывает это количество. Все оставшиеся значения сбрасываются при активации [Martial Soul].
+Когда третий заряженный удар попадает по врагу, он накладывает 1 стак(-а) [Подавления] и наносит [Suppression Weakness DMG], равный 150 + 200% от ATK. Каждый из вышеперечисленных эффектов может срабатывать не более одного раза за атаку на одного врага.
+        `,
+    eidolon0: `
+Команда наносит на 8% больше урона и забирает на 8% меньше урона.
+Когда приземляющийся удар [Warflame Cleave] попадает по врагу, он дополнительно наносит урон [Martial Fall] максимум двум врагам на поле.
+Если [Vermilion Visage] все еще обладает энергией во время применения [Sundering Thrust], [Vermilion Visage] будет заряжен.
+        `,
+    eidolon1: `
+Увеличивает заряд Пламенной Клятвы на 20%.
+[Martial Intent] полностью заряжен в начале боя или после рассеивания [Martial Soul].
+Урон [Martial Fall] увеличен на 60%.
+При попадании [Sundering Thrust] собирает врагов в радиусе действия и обрушивает на них еще одно [Martial Fall]. Эти эффекты срабатывают только один раз за применение навыка.
+        `,
+    eidolon2: `
+Предел запаса зарядов энергии увеличен на 1.
+При сражении бок о бок с Алым Боевым Богом (Rafayel: Vermilion Martial God) продолжительность слабости противника (weakness) увеличивается на 1 с. 
+Каждый раз, когда вы применяете Активный Навык, усиленный [Martial Intent], эффект увеличения урона от [Vermilion Visage] при следующей активации [Martial Soul] увеличивается на 5%, но не более чем на 10%.
+        `,
+    eidolon3: `
+Команда наносит на 8% больше урона. 
+Время восстановления [Sundering Thrust] сокращено на 2 сек. В течение 1,5 сек. после применения [Sundering Thrust] Рафаэль накапливает [Vermilion Flare], и при нажатии на кнопку базовой атаки наносится третий удар базовой атаки. 
+Урон от [Ashen Duskfall] увеличен на 10%.  Пока [Vermilion Visage] заряжен, [Martial Fall], генерируемый [Sundering Thrust] или [Warflame Cleave], заменяется на [Ashen Duskfall].
+        `,
+  },
+  {
     id: 31,
     cardIds: [389, 390],
     link: "lsg",
@@ -859,7 +1009,7 @@ Empowered Radiant Chorus: Тень Жизни расширяет радиус а
     passiveSkillText: `
 Вступив в бой, Рафаэль наделяет вас [Sea God Mark]. При выполнении заряженной атаки [Sea God Mark] расходуется, усиливая атаку, увеличивая урон на 50% и делая вас неостановимым на время действия эффекта. Через 8 сек. после того, как [Sea God Mark] будет израсходован, Рафаэль снова наделит вас [Sea God Mark]. Использование Активного Навыка немедленно восстанавливает [Sea God Mark].
 
-Когда Рафаэль использует свой Навык Поддержки или [Empowered] (усиленный) Навык Поддержки, он накапливает [Raging Tide]. Когда ваша базовая или заряженная атака попадает по врагу, вы накапливаете [Ripple Breath]. Эти эффекты могут срабатывать только один раз за атаку. Когда [Ripple Breath] и [Raging Tide] полностью заряжены, становится доступен навык [Ocean's Descent]. При его использовании поле боя заполняется водой, вы получаете [Divine Favor] и становитесь неостановимы на время действия эффекта. [Divine Favor] действует 11 сек.
+Когда Рафаэль использует свой Навык Поддержки или [Empowered] Навык Поддержки, он накапливает [Raging Tide]. Когда ваша базовая или заряженная атака попадает по врагу, вы накапливаете [Ripple Breath]. Эти эффекты могут срабатывать только один раз за атаку. Когда [Ripple Breath] и [Raging Tide] полностью заряжены, становится доступен навык [Ocean's Descent]. При его использовании поле боя заполняется водой, вы получаете [Divine Favor] и становитесь неостановимы на время действия эффекта. [Divine Favor] действует 11 сек.
 Пока действует [Divine Favor], при попадании по врагу ваш Активый Навык создает [Lightning Crystal]. Этот эффект может сработать только один раз за использование навыка.
 Пока действует [Divine Favor], ваше уклонение усиливается волнами, что позволяет вам активировать [Lightning Crystals] на своем пути и наносить урон в размере 32 + 17% от АТК + 68% от защиты.  
 
@@ -978,9 +1128,6 @@ Empowered Radiant Chorus: Тень Жизни расширяет радиус а
 Во время [Heavenly Rain] скорость восстановления заряда энергии увеличивается на 30%.
         `,
     eidolon3: `
-The team deals 8% more DMG. 
-[Surging Tides] restores 30% [Faith] for each enemy hit. This effect can trigger at most 3 times during Surging Tides.
-
 Команда наносит на 8% больше урона.  
 [Surging Tides] восстанавливают 30% [Faith] за каждое попадание по врагу. Этот эффект может срабатывать не более 3 раз во время действия [Surging Tides].
         `,
@@ -1169,138 +1316,6 @@ Aria: Reprise: после завершения Арии остается Реп�
 Когда ваши навыки и навыки Рафаэля поражают врага, Рафаэль призывает огненные лилии, которые атакуют, нанося урон по площади, равный 15 + 20% от АТК, каждые 2 сек. 
 На поле боя может находиться до 5 огненных лилий. Когда Рафаэль призывает 10 огненных лилий, он становится Пылающим, что увеличивает урон от его базовых атак и дальность атаки. Огненные лилии активны в течение 10 секунд, после чего их сменяют новорожденные лилии, которые взрываются, нанося урон, равный 188 + 250% от АТК, врагам в небольшом радиусе вокруг себя, а также накладывают эффект Горение. Это происходит и тогда, когда на поле боя оказывается максимальное количество огненных лилий. 
 Горение: наносит 20 + 26% урона от АТК каждые 0,5 сек. в течение 5 сек.
-        `,
-  },
-  {
-    id: 37,
-    cardIds: [412, 413],
-    link: "vmg",
-    img: "../assets/companions/rafayel-vmg.png",
-    imgWeapon: "../assets/companions/twilight-end.png",
-    imgSync: "../assets/companions/rafayel-sync-skills.png",
-    companionName: "Rafayel: Vermilion Martial God",
-    speciality: "DPS | Single-target | Empower",
-    weaponName: "Twilight Haze",
-    specialityMC: "DPS | Single-target | Empower",
-    supportSkill: "Sweeping Clouds",
-    supportSkillCooldown: "14 сек.",
-    supportSkillImg: "../assets/battle-icons/a2_skill_ry_2508_02.png",
-    supportSkillText: `
-Рафаэль стремительно приближается к цели и наносит удар, нанося урон в размере 300 + 400% от АТК. Заклинание заряжает [Vermilion Visage].
-[Empowered] Sweeping Clouds: Увеличивает урон, нанося 360 + 480% от АТК. Применяет 1 стак(ы) [Suppression] к врагам при попадании и наносит дополнительный урон [Suppression Weakness DMG], равный 150 + 200% от АТК. Этот навык не может быть активирован с помощью идеального уклонения. Он срабатывает, когда ваш Активный Навык, усиленный с помощью [Martial Intent], поражает врага.
-        `,
-    resonanceSkill: "Skyfire Sweep",
-    resonanceSkillCooldown: "15 сек.",
-    resonanceSkillCost: "2 заряда энергии",
-    resonanceSkillImg: "../assets/battle-icons/a2_skill_ry_2508_03.png",
-    resonanceSkillText: `
-Вы используете [Twilight Haze], а Рафаэль — свои клинки. Вы оба одновременно взмываете в воздух и обрушиваете на врага потоки пламени, притягивая противников в радиусе действия и нанося в общей сложности 852 + 1136 % урона от АТК и 1 очко(и) [Protocore DMG].
-        `,
-    ardentOath: "Ashen Tempest",
-    ardentOathCost: "100% энергии Клятвы",
-    ardentOathImg: "../assets/battle-icons/a2_skill_ry_2508_04.png",
-    ardentOathText: `
-Вы резонируете с Рафаэлем. В разгар битвы Рафаэль, воспользовавшись моментом, взмывает в небо, а [Ashen Pair] рассекает заходящее солнце. Алый свет превращается в бесчисленные клинки, которые обрушиваются на землю, нанося 1800 + 2400% урона от АТК. 
-Вы начинаете с 15% энергии Клятвы.
-        `,
-    passiveSkill: "Rally Drum",
-    passiveSkillImg: "../assets/battle-icons/a2_skill_ry_2508_01.png",
-    passiveSkillText: `
-Заряженные атаки накапливают [Martial Intent] при каждом попадании. Этот эффект может сработать только один раз за одну заряженную атаку. Когда вы применяете Активный Навык, когда [Martial Intent] полностью накоплен, весь [Martial Intent] расходуется на усиление Активного Навыка, увеличивая наносимый им урон на 50%.
-Сражаясь бок о бок с Алым Боевым Богом (Rafayel: Vermilion Martial God), вы получаете [Vermilion Visage]. Использование Активного Навыка заряжает [Vermilion Visage].
-
-Когда [Vermilion Visage] полностью заряжен, становится доступен [Martial God's Descent]. При активации вы накладываете [Vermilion Visage] на Рафаэля, объединяя ваши души и направляя [Martial Soul] так, чтобы весь [Martial Intent] был израсходован. Вы управляете им, находясь под его защитой: его руки становятся вашими, а тело — продолжением вашей воли. Пока активно состояние [Martial Soul], вам становятся доступны новый стиль боя и новые навыки.
-Когда активирована [Martial Soul], Рафаэль полностью восстанавливает здоровье.
-Пока активна [Martial Soul], некоторые эффекты на вас не действуют.
-        `,
-    basicAttackSync: "Rimefall Dance",
-    basicAttackSyncImg: "../assets/battle-icons/a2_skill_ry_2508_07.png",
-    basicAttackSyncText: `
-Пока активно состояние [Martial Soul], базовые и заряженные атаки Рафаэля наносят повышенный урон. 
-
-Базовая атака: используйте [Ashen Pair], чтобы нанести до четырех последовательных ударов, наносящих урон.  
-Первый удар: 113 + 150% от АТК.
-Второй удар: 222 + 297% от АТК.
-Третий удар: 235 + 313% от АТК.
-Четвертый удар: 253 + 337% от АТК.
-
-Заряженная атака: прыгните вперед и нанесите удар, наносящий 356 + 475% от АТК.
-        `,
-    activeSkillSync_I: "Sundering Thrust",
-    activeSkillSyncCooldown_I: "5 сек.",
-    activeSkillSyncImg_I: "../assets/battle-icons/a2_skill_ry_2508_08.png",
-    activeSkillSyncText_I: `
-Нанесите удар [Ashen Pair], нанося 471 + 628% урона от АТК. При использовании этого навыка Рафаэль становится неостановимым на 4 секунды и накапливает [Vermilion Flare].
-        `,
-    activeSkillSync_II: "Warflame Cleave",
-    activeSkillSyncCost_II: "3 спец. очка",
-    activeSkillSyncImg_II: "../assets/battle-icons/a2_skill_ry_2508_09.png",
-    activeSkillSyncText_II: `
-Использование этого навыка расходует 3 очка [Vermilion Flare]. Подпрыгните и взлетите вверх, а затем обрушьтесь вниз рубящим ударом, наносящим в общей сложности 488 + 650% урона от АТК. Когда удар при приземлении приходится на врага, активируется [Martial Fall], наносящее урон по одной цели в размере 281 + 375% от АТК. Этот эффект может сработать только один раз за применение навыка. На время действия навыка Рафаэля невозможно остановить.
-        `,
-    activeSkillSync_III: "Crushing Descent",
-    activeSkillSyncCooldown_III: "3 сек.",
-    activeSkillSyncImg_III: "../assets/battle-icons/a2_skill_ry_2508_10.png",
-    activeSkillSyncText_III: `
-Рафаэль стремительно приближается к цели и бросает [Ashen Pair], собирающую врагов в пределах досягаемости, а затем швыряет [Twilight Haze] на землю, нанося урон в 632 + 840% от АТК. Затем [Martial Soul] рассеивается.
-Когда удар по земле попадает по врагу, на него обрушивается [Martial Fall]. Этот эффект может сработать только один раз за использование навыка. Если у [Vermilion Visage] все еще есть энергия, [Martial Fall] заменяется на [Ashen Duskfall], нанося 505 + 675% урона от АТК по области. Когда враги получают несколько ударов от [Ashen Duskfall], первый удар наносит полный урон, в то время как остальные снижаются до 30%.
-Использование этого навыка приостанавливает действие таймера этапа и время действия слабости противника на некоторое время. Во время действия навыка Рафаэль неуязвим, а энергия [Vermilion Visage] не уменьшается.
-Когда [Martial Soul] активирована, восстановление навыка начинается с 3 секунд.
-        `,
-    passiveSkillSync: "Song of Rout",
-    passiveSkillSyncImg: "../assets/battle-icons/a2_skill_ry_2508_06.png",
-    passiveSkillSyncText: `
-Активация [Martial Soul] полностью восстанавливает [Vermilion Visage]. После того как вы с Рафаэлем объедините души и активируете [Martial Soul], энергия [Vermilion Visage] будет непрерывно расходоваться, увеличивая урон на 25%. Когда энергия [Vermilion Visage] иссякнет, усиление урона прекратится.
-
-При активации [Martial Soul] Рафаэль получает полный заряд [Vermilion Flare]. 
-[Vermilion Flare] — это особый боевой ресурс, максимальное количество которого составляет 3 единицы. При нанесении урона по врагам базовые и заряженные атаки Рафаэля накапливают [Vermilion Flare]. Третий и четвертый удары при нанесении базовых атак накапливают дополнительное [Vermilion Flare]. Эти эффекты могут срабатывать только один раз за базовую или заряженную атаку. [Warflame Cleave] расходует [Vermilion Flare]. Когда [Martial Soul] рассеивается, вся энергия [Vermilion Flare] и [Vermilion Visage] исчезает.
-        `,
-    basicAttack: "Twilight's End",
-    basicAttackImg: "../assets/battle-icons/a2_skill_pl_1902_01_ry_2508.png",
-    basicAttackText: `
-Вы взмахиваете [Twilight Haze], чтобы нанести до трех последовательных ударов. В течение короткого времени после вашей Базовой Атаки вы можете продолжить свою основную комбинацию атак. 
-
-Первый удар: 140 + 186% от АТК. 
-Второй удар: 181 + 241% от АТК.
-Третий удар: 295 + 394% от АТК.
-Каждый удар может быть заряжен с помощью удерживания кнопки Базовой Атаки. При достижении полного заряда энергия Сумерек выбрасывается вперед для выполнения дальней атаки, и вас невозможно остановить, вы получаете на 40% меньше урона. Заряженные удары считаются заряженными атаками и увеличивают урон на 50%. Когда активируется [Martial Soul], энергия сумерек немедленно рассеивается.
-
-Попадание по врагу заряженной атакой восстанавливает 0,3 заряда энергии. Этот эффект срабатывает один раз за каждую заряженную атаку.
-        `,
-    activeSkill: "Severed Grace",
-    activeSkillCooldown: "7 сек.",
-    activeSkillCost: "1 заряд энергии",
-    activeSkillImg: "../assets/battle-icons/a2_skill_pl_1902_03_ry_2508.png",
-    activeSkillText: `
-Вы наносите удар с помощью [Twilight Haze], нанося 415 + 553% урона от АТК. 
-Когда [Martial Intent] полностью заряжен, ваш Активный Навык превращается в мощный удар в прыжке, наносящий 662 + 883% урона от АТК. Вас невозможно остановить на протяжении всего применения навыка.
-        `,
-    passiveMCSkill: "Lingering Haze",
-    passiveMCSkillImg: "../assets/battle-icons/a2_skill_pl_1902_04_ry_2508.png",
-    passiveMCText: `
-Использование Активного Навыка приводит к тому, что следующие 3 заряженных атаки при попадании накапливают дополнительный [Martial Intent]. Использование следующего Активного Навыка сбрасывает это количество. Все оставшиеся значения сбрасываются при активации [Martial Soul].
-Когда третий заряженный удар попадает по врагу, он накладывает 1 стак(-а) [Подавления] и наносит [Suppression Weakness DMG], равный 150 + 200% от ATK. Каждый из вышеперечисленных эффектов может срабатывать не более одного раза за атаку на одного врага.
-        `,
-    eidolon0: `
-Команда наносит на 8% больше урона и забирает на 8% меньше урона.
-Когда приземляющийся удар [Warflame Cleave] попадает по врагу, он дополнительно наносит урон [Martial Fall] максимум двум врагам на поле.
-Если [Vermilion Visage] все еще обладает энергией во время применения [Sundering Thrust], [Vermilion Visage] будет заряжен.
-        `,
-    eidolon1: `
-Увеличивает заряд Пламенной Клятвы на 20%.
-[Martial Intent] полностью заряжен в начале боя или после рассеивания [Martial Soul].
-Урон [Martial Fall] увеличен на 60%.
-При попадании [Sundering Thrust] собирает врагов в радиусе действия и обрушивает на них еще одно [Martial Fall]. Эти эффекты срабатывают только один раз за применение навыка.
-        `,
-    eidolon2: `
-Предел запаса зарядов энергии увеличен на 1.
-При сражении бок о бок с Алым Боевым Богом (Rafayel: Vermilion Martial God) продолжительность слабости противника (weakness) увеличивается на 1 с. 
-Каждый раз, когда вы применяете Активный Навык, усиленный [Martial Intent], эффект увеличения урона от [Vermilion Visage] при следующей активации [Martial Soul] увеличивается на 5%, но не более чем на 10%.
-        `,
-    eidolon3: `
-Команда наносит на 8% больше урона. 
-Время восстановления [Sundering Thrust] сокращено на 2 сек. В течение 1,5 сек. после применения [Sundering Thrust] Рафаэль накапливает [Vermilion Flare], и при нажатии на кнопку базовой атаки наносится третий удар базовой атаки. 
-Урон от [Ashen Duskfall] увеличен на 10%.  Пока [Vermilion Visage] заряжен, [Martial Fall], генерируемый [Sundering Thrust] или [Warflame Cleave], заменяется на [Ashen Duskfall].
         `,
   },
   {
@@ -1853,9 +1868,6 @@ Netherseal Slash [Empowered]: наносит повышенный урон в р
 При использовании [Zerom] дополнительно восстанавливается 0,5 [Firepower].
         `,
     eidolon3: `
-The team deals 8% more DMG. 
-You and Caleb deal 5% increased DMG to enemies with Protocore Shield. Within [Battlefront], when the final hit of your basic attack lands, you gain an additional [Focus] mark. When Focus marks exceed the limit, excess marks unleash a gravity vortex at the target location, dealing 225+120% ATK+476% DEF DMG to enemies in range.        
-
 Команда наносит на 8% больше урона. 
 Вы с Калебом наносите на 5% больше урона врагам с Протоядерным Щитом. В режиме [Battlefront] после нанесения последнего удара вашей базовой атакой вы получаете дополнительную метку [Focus]. Когда количество меток [Focus] превышает лимит, лишние метки создают гравитационный вихрь в указанной точке, наносящий врагам в радиусе действия 225 + 120% от АТК + 476% от защиты.
         `,

@@ -2,7 +2,7 @@ export const glossaryEn = {
   Empowered: {
     title: "Empowered",
     description:
-      "When dodge is successful, Support Skill can be instantly restored and additional improvements can be added according to the description of the Support Skill.",
+      "When dodge is successful, Support Skill can be instantly restored and becomes an Enhanced Support Skill; additional improvements can be added according to the description of the Support Skill.",
   },
   "Protocore DMG": {
     title: "Protocore DMG",
@@ -839,6 +839,16 @@ Targets immune to [Protocore DMG] cannot be inflicted with [Suppression].
   Astrashade: {
     title: "Astrashade",
     description: `Your weapon
+`,
+  },
+  "Empowered Skybound Verdance": {
+    title: "Empowered Skybound Verdance",
+    description: `Empowered Skill [Skybound Verdance]. The skill becomes enhanced when Xavier accumulates [Stellashade Leaves] and enters the [Starry Prayer] state.
+`,
+  },
+  "Empowered Radiant Chorus": {
+    title: "Empowered Radiant Chorus",
+    description: `Empowered Skill [Radiant Chorus]. The skill becomes enhanced when Xavier accumulates [Stellashade Leaves] and enters the [Starry Prayer] state.
 `,
   },
 };
