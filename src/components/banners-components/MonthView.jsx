@@ -67,10 +67,14 @@ export default function MonthView({
     )
     .join(" ");
 
-  const monthName = new Date(year, month, 1).toLocaleString(i18n.language, {
-    month: "long",
-    year: "numeric",
-  });
+  const monthName = useMemo(() => {
+    const date = new Date(year, month, 1);
+    const monthStr = date.toLocaleString(i18n.language, { month: "long" });
+    const capitalized = monthStr.replace(/^./, (c) =>
+      c.toLocaleUpperCase(i18n.language),
+    );
+    return `${capitalized} ${date.getFullYear()}`;
+  }, [year, month, i18n.language]);
 
   return (
     <div className={styles.calendar}>
