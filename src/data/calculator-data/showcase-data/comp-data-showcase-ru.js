@@ -1,5 +1,5 @@
 export const compDataShowcaseDefault5starRu = {
-  eidolon0: "+ 8% урона Команде",
+  eidolon0: "+ 8% урона Команды",
   buffEidolon0Stats: {
     teamDMG: 8,
   },
@@ -8,14 +8,14 @@ export const compDataShowcaseDefault5starRu = {
     ardentOathCharge: 20,
   },
   eidolon2: "+ 1 запас зарядов энергии",
-  eidolon3: "+ 8% урона Команде",
+  eidolon3: "+ 8% урона Команды",
   buffEidolon3Stats: {
     teamDMG: 8,
   },
 };
 
 export const compDataShowcaseDefault4starRu = {
-  eidolon0: "+ 5% урона Команде",
+  eidolon0: "+ 5% урона Команды",
   buffEidolon0Stats: {
     teamDMG: 5,
   },
@@ -24,7 +24,7 @@ export const compDataShowcaseDefault4starRu = {
     ardentOathCharge: 10,
   },
   eidolon2: "reduces team DMG taken by 5%",
-  eidolon3: "+ 5% урона Команде",
+  eidolon3: "+ 5% урона Команды",
   buffEidolon3Stats: {
     teamDMG: 5,
   },
