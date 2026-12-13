@@ -9,7 +9,10 @@ const dataByLang = {
   ru: { compData: compDataRu, glossary: glossaryRu },
 };
 
+const normalizeLang = (lang) => (lang || "en").split("-")[0].toLowerCase();
+
 export function useCompanionData() {
   const { i18n } = useTranslation();
-  return dataByLang[i18n.language] ?? dataByLang.en;
+  const lang = normalizeLang(i18n.language);
+  return dataByLang[lang] ?? dataByLang.en;
 }

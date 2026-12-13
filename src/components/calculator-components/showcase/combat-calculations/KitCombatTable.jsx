@@ -7,6 +7,7 @@ import {
   findFullCompanionData,
   buildSkillDetailsMap,
 } from "@data";
+import { useCompanionData } from "@hooks"
 
 function KitCombatTable({
   stats,
@@ -19,6 +20,9 @@ function KitCombatTable({
     attributeBonus: 0,
     perfectMatchBonus: 0,
   };
+
+  // 1. Локализованные данные + язык (язык нужен для пересчёта useMemo)
+  const { compData } = useCompanionData();
 
   // Состояние раскрытых строк: Set ключей (уникальный id строки)
   const [expandedRows, setExpandedRows] = useState(new Set());
@@ -63,12 +67,13 @@ function KitCombatTable({
   );
 
   // Полная запись из compData (с текстами описаний)
+  // 2. Передаём compData + i18n.language в зависимости
   const fullCompanion = useMemo(
-    () => findFullCompanionData(companionData, weaponData),
-    [companionData, weaponData],
+    () => findFullCompanionData(companionData, weaponData, compData),
+    [companionData, weaponData, compData],
   );
 
-  // Карта { rowKey: текст } — считается один раз
+  // 3. skillDetailsMap пересчитается, т.к. зависит от fullCompanion
   const skillDetailsMap = useMemo(
     () => buildSkillDetailsMap(fullCompanion),
     [fullCompanion],

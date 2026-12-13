@@ -1,7 +1,6 @@
 import {
   compDataShowcaseSpecific,
   weaponDataShowcaseSpecific,
-  compDataEn,
   calculateAllDamageTypes,
   createDamageCalculator,
 } from "@data";
@@ -38,10 +37,11 @@ export const findWeaponData = (selectedMCWeapon) => {
  * @param {object} weaponData    — запись из weaponDataShowcaseSpecific
  * @returns {object|null}
  */
-export const findFullCompanionData = (companionData, weaponData) => {
+export const findFullCompanionData = (companionData, weaponData, compData) => {
   if (!companionData?.companionName) return null;
+  if (!Array.isArray(compData)) return null;
 
-  const candidates = compDataEn.filter(
+  const candidates = compData.filter(
     (c) => c.companionName === companionData.companionName,
   );
   if (candidates.length === 0) return null;

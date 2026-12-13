@@ -421,11 +421,11 @@ export const ru = {
     },
     PairBonusBlock4Star: {
       label: "Бонус Пары",
-      text1: "<zero>Оба Ранг 0:</zero> повышает урон команды на 5%",
+      text1: "<zero>Дуо Ранг 0:</zero> повышает урон команды на 5%",
       text2:
-        "<one>Оба Ранг 1:</one> повышает скорость восстановления Ardent Oath на 10%",
-      text3: "<two>Оба Ранг 2:</two> снижает полученный урон на 5%",
-      text4: "<three>Оба Ранг 3:</three> повышает урон команды на 5%",
+        "<one>Дуо Ранг 1:</one> повышает скорость восстановления Ardent Oath на 10%",
+      text3: "<two>Дуо Ранг 2:</two> снижает полученный урон на 5%",
+      text4: "<three>Дуо Ранг 3:</three> повышает урон команды на 5%",
     },
     LevelCardBlock: {
       notAvailableButton: "Нет в наличии",
@@ -509,9 +509,9 @@ export const ru = {
       defaultBuffs: "Бонусы по умолчанию",
       companionBuffs: "Бонусы Компаньона",
       starringEffect: "Начальные Эффекты",
-      duoRank1: "Оба Ранг 1",
-      duoRank2: "Оба Ранг 2",
-      duoRank3: "Оба Ранг 3",
+      duoRank1: "Дуо Ранг 1",
+      duoRank2: "Дуо Ранг 2",
+      duoRank3: "Дуо Ранг 3",
     },
     CombatCalculations: {
       disclaimer: "Дисклеймер",
