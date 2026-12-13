@@ -23,7 +23,7 @@ export const compDataShowcaseDefault4starRu = {
   buffEidolon1Stats: {
     ardentOathCharge: 10,
   },
-  eidolon2: "reduces team DMG taken by 5%",
+  eidolon2: "Снижает полученный урон на 5%",
   eidolon3: "+ 5% урона Команды",
   buffEidolon3Stats: {
     teamDMG: 5,

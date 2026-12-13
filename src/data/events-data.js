@@ -319,7 +319,7 @@ export const eventsData = [
     startDate: "2026-11-25T05:00:00",
     endDate: "2026-12-13T04:59:59",
     rerun: false,
-    active: true,
+    active: false,
     type: "10-days-with-you",
     link: "https://loveanddeepspace.wiki.gg/wiki/10_Days_With_You_(Zayne:_Sips_of_Sweetness)",
     text: "Log In to claim new 4* Memory",
