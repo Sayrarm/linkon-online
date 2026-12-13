@@ -1658,7 +1658,7 @@ Netherseal Slash [Empowered]: наносит повышенный урон в р
     basicAttackText: `
 Используйте [Azuregaze], чтобы атаковать врагов. 
 Первый удар: 74 + 39% от АТК + 3,5% от макс. здоровья. 
-Второй удар: 66+34% от АТК + 3,2% от макс. здоровья. 
+Второй удар: 66 + 34% от АТК + 3,2% от макс. здоровья. 
 Третий удар: [Azuregaze] бьет вверх, нанося урон в размере 135 + 72% от АТК + 6,5% от макс. здоровья. Этот удар не считается завершающим в базовой атаке. После удара вверх вы переходите в [Sword Stance]. В состоянии [Sword Stance] можно выполнять различные атаки в зависимости от [Paired Knot]. 
 
 Заряженная атака наносит рубящий удар вперед, нанося урон в размере 174 + 93% от АТК + 8,4% от макс. здоровья.
@@ -1882,9 +1882,6 @@ Netherseal Slash [Empowered]: наносит повышенный урон в р
     supportSkillCooldown: "10 сек.",
     supportSkillImg: "../assets/battle-icons/a2_skill_fy_2403_02.png",
     supportSkillText: `
-Caleb uses Evol to fire multiple rounds into the air, guiding them to strike enemies and dealing 285+381% ATK AoE DMG.
-[Empowered] Fuse: Increases damage to 318+423% ATK DMG and grants you [Directed Defense].
-
 Калеб использует Эвол, чтобы выпустить несколько снарядов в воздух, направляя их во врагов и нанося урон по области в размере 285 + 381% от АТК. 
 [Empowered] Fuse: увеличивает урон до 318 + 423% от АТК и дает вам [Directed Defense].
         `,

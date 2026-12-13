@@ -107,6 +107,7 @@ export {
   findWeaponData,
   findFullCompanionData,
   buildSkillDetailsMap,
+  findFullWeaponData,
 } from "./calculator-data/kitDamageFunctions.js";
 export {
   getAvailableProtocores

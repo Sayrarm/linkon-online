@@ -35,6 +35,7 @@ export const findWeaponData = (selectedMCWeapon) => {
  *
  * @param {object} companionData — запись из compDataShowcaseSpecific
  * @param {object} weaponData    — запись из weaponDataShowcaseSpecific
+ * @param {Array}  compData      — локализованный массив compData (En/Ru)
  * @returns {object|null}
  */
 export const findFullCompanionData = (companionData, weaponData, compData) => {
@@ -57,7 +58,23 @@ export const findFullCompanionData = (companionData, weaponData, compData) => {
 };
 
 /**
- * Общие тексты для скиллов, у которых нет полей в compDataEn
+ * Находит запись оружия в compData по weaponName (без привязки к компаньону).
+ * В текущей структуре оружие всегда привязано к компаньону,
+ * поэтому возвращается первая запись с этим weaponName.
+ *
+ * @param {object} weaponData — запись из weaponDataShowcaseSpecific
+ * @param {Array}  compData   — локализованный массив compData (En/Ru)
+ * @returns {object|null}
+ */
+export const findFullWeaponData = (weaponData, compData) => {
+  if (!weaponData?.weaponName) return null;
+  if (!Array.isArray(compData)) return null;
+
+  return compData.find((c) => c.weaponName === weaponData.weaponName) || null;
+};
+
+/**
+ * Общие тексты для скиллов, у которых нет полей в compDataEn/Ru
  * (одинаковы для всех компаньонов и оружия).
  */
 const STATIC_SKILL_DETAILS = {
@@ -65,10 +82,9 @@ const STATIC_SKILL_DETAILS = {
 };
 
 /**
- * Маппинг rowKey → поле текста в compData.
- * Если поле отсутствует — вернёт undefined, и компонент покажет fallback.
+ * Поля текстов, которые берутся из записи КОМПАНЬОНА.
  */
-const SKILL_TEXT_FIELD_BY_KEY = {
+const COMPANION_TEXT_FIELD_BY_KEY = {
   // Companion skills
   support: "supportSkillText",
   empoweredSupport: "supportSkillText",
@@ -86,23 +102,28 @@ const SKILL_TEXT_FIELD_BY_KEY = {
   passive4: "passiveSkillText",
   passive5: "passiveSkillText",
 
-  suppression: STATIC_SKILL_DETAILS,
+  // Suppression — статический текст (см. STATIC_SKILL_DETAILS)
+  suppression: undefined,
 
-  // Sync Skill — в compData отдельных полей нет; при появлении — добавить сюда
+  // Sync Skill
   basicSync1: "basicAttackSyncText",
   basicSync2: "basicAttackSyncText",
   basicSync3: "basicAttackSyncText",
   basicSync4: "basicAttackSyncText",
   basicSyncCharged: "basicAttackSyncText",
 
-  // Sync Active Skill — аналогично
+  // Sync Active Skill
   activeI: "activeSkillSyncText_I",
   activeII: "activeSkillSyncText_II",
   activeII2: "activeSkillSyncText_II",
   activeIII: "activeSkillSyncText_III",
   activeIII2: "activeSkillSyncText_III",
+};
 
-  // Weapon (MC)
+/**
+ * Поля текстов, которые берутся из записи ОРУЖИЯ.
+ */
+const WEAPON_TEXT_FIELD_BY_KEY = {
   basic1: "basicAttackText",
   basic2: "basicAttackText",
   basic3: "basicAttackText",
@@ -120,23 +141,35 @@ const SKILL_TEXT_FIELD_BY_KEY = {
  * Возвращает текст описания скилла по rowKey.
  *
  * @param {string} rowKey
- * @param {object|null} fullCompanion — запись из compData
- * @param {object} fallbacks — { [rowKey]: string } — заглушки из компонента
+ * @param {object|null} fullCompanion — запись из compData (тексты компаньона)
+ * @param {object|null} fullWeapon    — запись из compData (тексты оружия)
+ * @param {object} fallbacks          — { [rowKey]: string } — заглушки из компонента
  * @returns {string}
  */
-export const getSkillDetails = (rowKey, fullCompanion, fallbacks = {}) => {
+export const getSkillDetails = (
+  rowKey,
+  fullCompanion,
+  fullWeapon,
+  fallbacks = {},
+) => {
   // 1. Общий статический текст (если есть)
   if (STATIC_SKILL_DETAILS[rowKey]) {
     return STATIC_SKILL_DETAILS[rowKey];
   }
 
-  // 2. Поле из compDataEn
-  const field = SKILL_TEXT_FIELD_BY_KEY[rowKey];
-  if (field && fullCompanion?.[field]) {
-    return fullCompanion[field];
+  // 2. Поле из записи оружия (если rowKey оружейный)
+  const weaponField = WEAPON_TEXT_FIELD_BY_KEY[rowKey];
+  if (weaponField && fullWeapon?.[weaponField]) {
+    return fullWeapon[weaponField];
   }
 
-  // 3. Fallback из компонента
+  // 3. Поле из записи компаньона
+  const companionField = COMPANION_TEXT_FIELD_BY_KEY[rowKey];
+  if (companionField && fullCompanion?.[companionField]) {
+    return fullCompanion[companionField];
+  }
+
+  // 4. Fallback из компонента
   return fallbacks[rowKey] || "Нет описания";
 };
 
@@ -144,13 +177,27 @@ export const getSkillDetails = (rowKey, fullCompanion, fallbacks = {}) => {
  * Собирает объект { [rowKey]: текст } за один проход.
  *
  * @param {object|null} fullCompanion
+ * @param {object|null} fullWeapon
  * @param {object} fallbacks
  * @returns {Record<string, string>}
  */
-export const buildSkillDetailsMap = (fullCompanion, fallbacks = {}) => {
+export const buildSkillDetailsMap = (
+  fullCompanion,
+  fullWeapon,
+  fallbacks = {},
+) => {
   const result = {};
-  for (const rowKey of Object.keys(SKILL_TEXT_FIELD_BY_KEY)) {
-    result[rowKey] = getSkillDetails(rowKey, fullCompanion, fallbacks);
+  const allKeys = new Set([
+    ...Object.keys(COMPANION_TEXT_FIELD_BY_KEY),
+    ...Object.keys(WEAPON_TEXT_FIELD_BY_KEY),
+  ]);
+  for (const rowKey of allKeys) {
+    result[rowKey] = getSkillDetails(
+      rowKey,
+      fullCompanion,
+      fullWeapon,
+      fallbacks,
+    );
   }
   return result;
 };

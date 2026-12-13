@@ -1739,7 +1739,7 @@ export const weaponDataShowcaseSpecific = [
     },
   },
   {
-    weaponName: "Twilight's End",
+    weaponName: "Twilight Haze",
     basicFirstStrike: "140 + 186% ATK ",
     basicFirstStrikeStats: {
       base: 140,

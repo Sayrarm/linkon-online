@@ -6,6 +6,7 @@ import {
   computeKitDamage,
   findFullCompanionData,
   buildSkillDetailsMap,
+  findFullWeaponData,
 } from "@data";
 import { useCompanionData } from "@hooks"
 
@@ -73,10 +74,16 @@ function KitCombatTable({
     [companionData, weaponData, compData],
   );
 
+  // Запись оружия — для оружейных текстов
+  const fullWeapon = useMemo(
+    () => findFullWeaponData(weaponData, compData),
+    [weaponData, compData],
+  );
+
   // 3. skillDetailsMap пересчитается, т.к. зависит от fullCompanion
   const skillDetailsMap = useMemo(
-    () => buildSkillDetailsMap(fullCompanion),
-    [fullCompanion],
+    () => buildSkillDetailsMap(fullCompanion, fullWeapon),
+    [fullCompanion, fullWeapon],
   );
 
   const roundDisplay = (value) => Math.round(value);
