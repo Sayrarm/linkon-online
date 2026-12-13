@@ -1,4 +1,5 @@
 import { useMemo, useState, Fragment } from "react";
+import { useTranslation } from "react-i18next";
 import styles from "./KitCombatTable.module.css";
 import {
   findCompanionData,
@@ -8,7 +9,7 @@ import {
   buildSkillDetailsMap,
   findFullWeaponData,
 } from "@data";
-import { useCompanionData } from "@hooks"
+import { useCompanionData } from "@hooks";
 
 function KitCombatTable({
   stats,
@@ -17,6 +18,8 @@ function KitCombatTable({
   teamDmgBonus = 0,
   additionalBonus,
 }) {
+  const { t } = useTranslation();
+
   const { attributeBonus, perfectMatchBonus } = additionalBonus || {
     attributeBonus: 0,
     perfectMatchBonus: 0,
@@ -82,8 +85,11 @@ function KitCombatTable({
 
   // 3. skillDetailsMap пересчитается, т.к. зависит от fullCompanion
   const skillDetailsMap = useMemo(
-    () => buildSkillDetailsMap(fullCompanion, fullWeapon),
-    [fullCompanion, fullWeapon],
+    () =>
+      buildSkillDetailsMap(fullCompanion, fullWeapon, {
+        suppression: t("KitCombatTable.suppressionDescription"),
+      }),
+    [fullCompanion, fullWeapon, t],
   );
 
   const roundDisplay = (value) => Math.round(value);
@@ -104,9 +110,8 @@ function KitCombatTable({
     formula,
   }) => {
     const isExpanded = expandedRows.has(rowKey);
-
-    // приоритет: compData → заглушка
-    const resolvedDetails = skillDetailsMap[rowKey] || "Нет описания";
+    const resolvedDetails =
+      skillDetailsMap[rowKey] || t("KitCombatTable.noDescription");
 
     return (
       <Fragment key={rowKey}>
@@ -158,10 +163,12 @@ function KitCombatTable({
         <thead>
           <tr>
             <th className={styles.titleSkill}></th>
-            <th className={styles.titleSkill}>Base</th>
-            <th className={styles.titleSkill}>Weakened DMG</th>
-            <th className={styles.titleSkill}>Crit DMG</th>
-            <th className={styles.titleSkill}>Formula</th>
+            <th className={styles.titleSkill}>{t("KitCombatTable.base")}</th>
+            <th className={styles.titleSkill}>
+              {t("KitCombatTable.weakenedDmg")}
+            </th>
+            <th className={styles.titleSkill}>{t("KitCombatTable.critDmg")}</th>
+            <th className={styles.titleSkill}>{t("KitCombatTable.formula")}</th>
           </tr>
         </thead>
         <tbody>
@@ -169,7 +176,7 @@ function KitCombatTable({
           {(baseDamage.support > 0 || companionData.supportSkillFormula) &&
             renderExpandableRow({
               rowKey: "support",
-              label: "Support Skill",
+              label: t("KitCombatTable.support"),
               base: baseDamage.support,
               weak: weakenedDamage.support,
               crit: critDamage.support,
@@ -181,7 +188,7 @@ function KitCombatTable({
             companionData.empoweredSupportSkillFormula) &&
             renderExpandableRow({
               rowKey: "empoweredSupport",
-              label: "Empowered Support Skill",
+              label: t("KitCombatTable.empoweredSupport"),
               base: baseDamage.empoweredSupport,
               weak: weakenedDamage.empoweredSupport,
               crit: critDamage.empoweredSupport,
@@ -193,7 +200,7 @@ function KitCombatTable({
             companionData.empoweredSupportSkillFormula2) &&
             renderExpandableRow({
               rowKey: "empoweredSupport2",
-              label: "Empowered Support Skill Additional",
+              label: t("KitCombatTable.empoweredSupport2"),
               base: baseDamage.empoweredSupport2,
               weak: weakenedDamage.empoweredSupport2,
               crit: critDamage.empoweredSupport2,
@@ -204,7 +211,7 @@ function KitCombatTable({
           {(baseDamage.support2 > 0 || companionData.supportSkillFormula2) &&
             renderExpandableRow({
               rowKey: "support2",
-              label: "Support Skill Additional",
+              label: t("KitCombatTable.support2"),
               base: baseDamage.support2,
               weak: weakenedDamage.support2,
               crit: critDamage.support2,
@@ -215,7 +222,7 @@ function KitCombatTable({
           {(baseDamage.support3 > 0 || companionData.supportSkillFormula3) &&
             renderExpandableRow({
               rowKey: "support3",
-              label: "Support Skill Additional",
+              label: t("KitCombatTable.support3"),
               base: baseDamage.support3,
               weak: weakenedDamage.support3,
               crit: critDamage.support3,
@@ -226,7 +233,7 @@ function KitCombatTable({
           {(baseDamage.resonance > 0 || companionData.resonanceSkillFormula) &&
             renderExpandableRow({
               rowKey: "resonance",
-              label: "Resonance Skill",
+              label: t("KitCombatTable.resonance"),
               base: baseDamage.resonance,
               weak: weakenedDamage.resonance,
               crit: critDamage.resonance,
@@ -238,7 +245,7 @@ function KitCombatTable({
             companionData.resonanceSkillFormula2) &&
             renderExpandableRow({
               rowKey: "resonance2",
-              label: "Resonance Skill Additional",
+              label: t("KitCombatTable.resonance2"),
               base: baseDamage.resonance2,
               weak: weakenedDamage.resonance2,
               crit: critDamage.resonance2,
@@ -249,7 +256,7 @@ function KitCombatTable({
           {(baseDamage.ardentOath > 0 || companionData.ardentOathFormula) &&
             renderExpandableRow({
               rowKey: "ardentOath",
-              label: "Ardent Oath",
+              label: t("KitCombatTable.ardentOath"),
               base: baseDamage.ardentOath,
               weak: weakenedDamage.ardentOath,
               crit: critDamage.ardentOath,
@@ -260,7 +267,7 @@ function KitCombatTable({
           {(baseDamage.passive1 > 0 || companionData.passiveSkillFormula1) &&
             renderExpandableRow({
               rowKey: "passive1",
-              label: "Passive Skill (Companion)",
+              label: t("KitCombatTable.passive1"),
               base: baseDamage.passive1,
               weak: weakenedDamage.passive1,
               crit: critDamage.passive1,
@@ -270,7 +277,7 @@ function KitCombatTable({
           {(baseDamage.passive2 > 0 || companionData.passiveSkillFormula2) &&
             renderExpandableRow({
               rowKey: "passive2",
-              label: "Passive Skill Additional (Companion)",
+              label: t("KitCombatTable.passive2"),
               base: baseDamage.passive2,
               weak: weakenedDamage.passive2,
               crit: critDamage.passive2,
@@ -280,7 +287,7 @@ function KitCombatTable({
           {(baseDamage.passive3 > 0 || companionData.passiveSkillFormula3) &&
             renderExpandableRow({
               rowKey: "passive3",
-              label: "Passive Skill Additional (Companion)",
+              label: t("KitCombatTable.passive3"),
               base: baseDamage.passive3,
               weak: weakenedDamage.passive3,
               crit: critDamage.passive3,
@@ -290,7 +297,7 @@ function KitCombatTable({
           {(baseDamage.passive4 > 0 || companionData.passiveSkillFormula4) &&
             renderExpandableRow({
               rowKey: "passive4",
-              label: "Passive Skill Additional (Companion)",
+              label: t("KitCombatTable.passive4"),
               base: baseDamage.passive4,
               weak: weakenedDamage.passive4,
               crit: critDamage.passive4,
@@ -300,7 +307,7 @@ function KitCombatTable({
           {(baseDamage.passive5 > 0 || companionData.passiveSkillFormula5) &&
             renderExpandableRow({
               rowKey: "passive5",
-              label: "Passive Skill Additional (Companion)",
+              label: t("KitCombatTable.passive5"),
               base: baseDamage.passive5,
               weak: weakenedDamage.passive5,
               crit: critDamage.passive5,
@@ -312,7 +319,7 @@ function KitCombatTable({
             companionData.suppressionWeaknessDMGFormula) &&
             renderExpandableRow({
               rowKey: "suppression",
-              label: "Suppression Weakness DMG",
+              label: t("KitCombatTable.suppression"),
               base: baseDamage.suppression,
               weak: weakenedDamage.suppression,
               crit: critDamage.suppression,
@@ -323,14 +330,16 @@ function KitCombatTable({
           {companionData.syncSkill && (
             <>
               <tr>
-                <th className={styles.titleSkill}>(Sync) Basic Attacks:</th>
+                <th className={styles.titleSkill}>
+                  {t("KitCombatTable.syncBasicAttacks")}
+                </th>
               </tr>
 
               {(baseDamage.basicSync1 > 0 ||
                 companionData.basicSyncFirstStrike) &&
                 renderExpandableRow({
                   rowKey: "basicSync1",
-                  label: "First Strike",
+                  label: t("KitCombatTable.basicSync1"),
                   base: baseDamage.basicSync1,
                   weak: weakenedDamage.basicSync1,
                   crit: critDamage.basicSync1,
@@ -341,7 +350,7 @@ function KitCombatTable({
                 companionData.basicSyncSecondStrike) &&
                 renderExpandableRow({
                   rowKey: "basicSync2",
-                  label: "Second Strike",
+                  label: t("KitCombatTable.basicSync2"),
                   base: baseDamage.basicSync2,
                   weak: weakenedDamage.basicSync2,
                   crit: critDamage.basicSync2,
@@ -352,7 +361,7 @@ function KitCombatTable({
                 companionData.basicSyncThirdStrike) &&
                 renderExpandableRow({
                   rowKey: "basicSync3",
-                  label: "Third Strike",
+                  label: t("KitCombatTable.basicSync3"),
                   base: baseDamage.basicSync3,
                   weak: weakenedDamage.basicSync3,
                   crit: critDamage.basicSync3,
@@ -363,7 +372,7 @@ function KitCombatTable({
                 companionData.basicSyncFourthStrike) &&
                 renderExpandableRow({
                   rowKey: "basicSync4",
-                  label: "Fourth Strike",
+                  label: t("KitCombatTable.basicSync4"),
                   base: baseDamage.basicSync4,
                   weak: weakenedDamage.basicSync4,
                   crit: critDamage.basicSync4,
@@ -374,7 +383,7 @@ function KitCombatTable({
                 companionData.basicSyncChargedAttack) &&
                 renderExpandableRow({
                   rowKey: "basicSyncCharged",
-                  label: "Charged Attack",
+                  label: t("KitCombatTable.basicSyncCharged"),
                   base: baseDamage.basicSyncCharged,
                   weak: weakenedDamage.basicSyncCharged,
                   crit: critDamage.basicSyncCharged,
@@ -382,13 +391,15 @@ function KitCombatTable({
                 })}
 
               <tr>
-                <th className={styles.titleSkill}>(Sync) Active Skill:</th>
+                <th className={styles.titleSkill}>
+                  {t("KitCombatTable.syncActiveSkill")}
+                </th>
               </tr>
 
               {(baseDamage.activeI > 0 || companionData.activeSkill_IFormula) &&
                 renderExpandableRow({
                   rowKey: "activeI",
-                  label: "Active Skill I",
+                  label: t("KitCombatTable.activeI"),
                   base: baseDamage.activeI,
                   weak: weakenedDamage.activeI,
                   crit: critDamage.activeI,
@@ -399,7 +410,7 @@ function KitCombatTable({
                 companionData.activeSkill_IIFormula) &&
                 renderExpandableRow({
                   rowKey: "activeII",
-                  label: "Active Skill II",
+                  label: t("KitCombatTable.activeII"),
                   base: baseDamage.activeII,
                   weak: weakenedDamage.activeII,
                   crit: critDamage.activeII,
@@ -410,7 +421,7 @@ function KitCombatTable({
                 companionData.activeSkill_IIFormula2) &&
                 renderExpandableRow({
                   rowKey: "activeII2",
-                  label: "Active Skill II Additional",
+                  label: t("KitCombatTable.activeII2"),
                   base: baseDamage.activeII2,
                   weak: weakenedDamage.activeII2,
                   crit: critDamage.activeII2,
@@ -421,7 +432,7 @@ function KitCombatTable({
                 companionData.activeSkill_IIIFormula) &&
                 renderExpandableRow({
                   rowKey: "activeIII",
-                  label: "Active Skill III",
+                  label: t("KitCombatTable.activeIII"),
                   base: baseDamage.activeIII,
                   weak: weakenedDamage.activeIII,
                   crit: critDamage.activeIII,
@@ -432,7 +443,7 @@ function KitCombatTable({
                 companionData.activeSkill_IIIFormula2) &&
                 renderExpandableRow({
                   rowKey: "activeIII2",
-                  label: "Active Skill III Additional",
+                  label: t("KitCombatTable.activeIII2"),
                   base: baseDamage.activeIII2,
                   weak: weakenedDamage.activeIII2,
                   crit: critDamage.activeIII2,
@@ -446,14 +457,14 @@ function KitCombatTable({
             <>
               <tr>
                 <th className={styles.titleSkill}>
-                  (MC Weapon) Basic Attacks:
+                  {t("KitCombatTable.mcWeaponBasicAttacks")}
                 </th>
               </tr>
 
               {(baseDamage.basic1 > 0 || weaponData.basicFirstStrike) &&
                 renderExpandableRow({
                   rowKey: "basic1",
-                  label: "First Strike",
+                  label: t("KitCombatTable.basic1"),
                   base: baseDamage.basic1,
                   weak: weakenedDamage.basic1,
                   crit: critDamage.basic1,
@@ -463,7 +474,7 @@ function KitCombatTable({
               {(baseDamage.basic2 > 0 || weaponData.basicSecondStrike) &&
                 renderExpandableRow({
                   rowKey: "basic2",
-                  label: "Second Strike",
+                  label: t("KitCombatTable.basic2"),
                   base: baseDamage.basic2,
                   weak: weakenedDamage.basic2,
                   crit: critDamage.basic2,
@@ -473,7 +484,7 @@ function KitCombatTable({
               {(baseDamage.basic3 > 0 || weaponData.basicThirdStrike) &&
                 renderExpandableRow({
                   rowKey: "basic3",
-                  label: "Third Strike",
+                  label: t("KitCombatTable.basic3"),
                   base: baseDamage.basic3,
                   weak: weakenedDamage.basic3,
                   crit: critDamage.basic3,
@@ -483,7 +494,7 @@ function KitCombatTable({
               {(baseDamage.basic4 > 0 || weaponData.basicFourthStrike) &&
                 renderExpandableRow({
                   rowKey: "basic4",
-                  label: "Fourth Strike",
+                  label: t("KitCombatTable.basic4"),
                   base: baseDamage.basic4,
                   weak: weakenedDamage.basic4,
                   crit: critDamage.basic4,
@@ -493,7 +504,7 @@ function KitCombatTable({
               {(baseDamage.basic5 > 0 || weaponData.basicFifthStrike) &&
                 renderExpandableRow({
                   rowKey: "basic5",
-                  label: "Fifth Strike",
+                  label: t("KitCombatTable.basic5"),
                   base: baseDamage.basic5,
                   weak: weakenedDamage.basic5,
                   crit: critDamage.basic5,
@@ -503,7 +514,7 @@ function KitCombatTable({
               {(baseDamage.basicTotal > 0 || weaponData.basicAttackFormula) &&
                 renderExpandableRow({
                   rowKey: "basicTotal",
-                  label: "Basic Attack (Total DMG)",
+                  label: t("KitCombatTable.basicTotal"),
                   base: baseDamage.basicTotal,
                   weak: weakenedDamage.basicTotal,
                   crit: critDamage.basicTotal,
@@ -513,7 +524,7 @@ function KitCombatTable({
               {(baseDamage.basicCharged > 0 || weaponData.basicChargedAttack) &&
                 renderExpandableRow({
                   rowKey: "basicCharged",
-                  label: "Charged Attack",
+                  label: t("KitCombatTable.basicCharged"),
                   base: baseDamage.basicCharged,
                   weak: weakenedDamage.basicCharged,
                   crit: critDamage.basicCharged,
@@ -524,7 +535,7 @@ function KitCombatTable({
                 weaponData.basicChargedAttack2) &&
                 renderExpandableRow({
                   rowKey: "basicCharged2",
-                  label: "Charged Attack Additional",
+                  label: t("KitCombatTable.basicCharged2"),
                   base: baseDamage.basicCharged2,
                   weak: weakenedDamage.basicCharged2,
                   crit: critDamage.basicCharged2,
@@ -532,13 +543,15 @@ function KitCombatTable({
                 })}
 
               <tr>
-                <th className={styles.titleSkill}>(MC Weapon) Active Skill:</th>
+                <th className={styles.titleSkill}>
+                  {t("KitCombatTable.mcWeaponActiveSkill")}
+                </th>
               </tr>
 
               {(baseDamage.active1 > 0 || weaponData.activeSkillFormula) &&
                 renderExpandableRow({
                   rowKey: "active1",
-                  label: "Active Skill",
+                  label: t("KitCombatTable.active1"),
                   base: baseDamage.active1,
                   weak: weakenedDamage.active1,
                   crit: critDamage.active1,
@@ -549,7 +562,7 @@ function KitCombatTable({
                 weaponData.activeSkillSecondFormula) &&
                 renderExpandableRow({
                   rowKey: "active2",
-                  label: "Active Skill Additional",
+                  label: t("KitCombatTable.active2"),
                   base: baseDamage.active2,
                   weak: weakenedDamage.active2,
                   crit: critDamage.active2,
@@ -559,7 +572,7 @@ function KitCombatTable({
               {(baseDamage.passiveMC > 0 || weaponData.passiveSkillMCFormula) &&
                 renderExpandableRow({
                   rowKey: "passiveMC",
-                  label: "Passive Skill (MC)",
+                  label: t("KitCombatTable.passiveMC"),
                   base: baseDamage.passiveMC,
                   weak: weakenedDamage.passiveMC,
                   crit: critDamage.passiveMC,

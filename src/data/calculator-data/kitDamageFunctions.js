@@ -74,14 +74,6 @@ export const findFullWeaponData = (weaponData, compData) => {
 };
 
 /**
- * Общие тексты для скиллов, у которых нет полей в compDataEn/Ru
- * (одинаковы для всех компаньонов и оружия).
- */
-const STATIC_SKILL_DETAILS = {
-  suppression: `This damage can be inflicted on an enemy whose shield has not yet been broken, in addition under certain circumstances (check out the skill set of this Companion).`,
-};
-
-/**
  * Поля текстов, которые берутся из записи КОМПАНЬОНА.
  */
 const COMPANION_TEXT_FIELD_BY_KEY = {
@@ -138,6 +130,12 @@ const WEAPON_TEXT_FIELD_BY_KEY = {
 };
 
 /**
+ * Ключи, которые не привязаны ни к компаньону, ни к оружию,
+ * а берутся только из fallbacks (переводов в компоненте).
+ */
+const STATIC_FALLBACK_KEYS = ["suppression"];
+
+/**
  * Возвращает текст описания скилла по rowKey.
  *
  * @param {string} rowKey
@@ -152,25 +150,20 @@ export const getSkillDetails = (
   fullWeapon,
   fallbacks = {},
 ) => {
-  // 1. Общий статический текст (если есть)
-  if (STATIC_SKILL_DETAILS[rowKey]) {
-    return STATIC_SKILL_DETAILS[rowKey];
-  }
-
-  // 2. Поле из записи оружия (если rowKey оружейный)
+  // 1. Поле из записи оружия
   const weaponField = WEAPON_TEXT_FIELD_BY_KEY[rowKey];
   if (weaponField && fullWeapon?.[weaponField]) {
     return fullWeapon[weaponField];
   }
 
-  // 3. Поле из записи компаньона
+  // 2. Поле из записи компаньона
   const companionField = COMPANION_TEXT_FIELD_BY_KEY[rowKey];
   if (companionField && fullCompanion?.[companionField]) {
     return fullCompanion[companionField];
   }
 
-  // 4. Fallback из компонента
-  return fallbacks[rowKey] || "Нет описания";
+  // 3. Fallback из компонента (включая статические тексты вроде suppression)
+  return fallbacks[rowKey] || "";
 };
 
 /**
@@ -190,6 +183,7 @@ export const buildSkillDetailsMap = (
   const allKeys = new Set([
     ...Object.keys(COMPANION_TEXT_FIELD_BY_KEY),
     ...Object.keys(WEAPON_TEXT_FIELD_BY_KEY),
+    ...STATIC_FALLBACK_KEYS,
   ]);
   for (const rowKey of allKeys) {
     result[rowKey] = getSkillDetails(
@@ -323,9 +317,6 @@ const sumDamage = (damageMap) =>
 
 /**
  * Чистая функция расчёта урона команды.
- * @param stats — { hp, atk, def, dmgBoost, critDmg, oathStrength }
- * @param context — { selectedCompanion, selectedMCWeapon, teamDmgBonus }
- * @returns { baseDamage, weakenedDamage, critDamage, baseSum, weakenedSum, critSum }
  */
 export const computeKitDamage = (stats, context) => {
   const {
