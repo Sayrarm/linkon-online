@@ -358,7 +358,33 @@ export const hunterContestBuffs = [
     teamCStella1Count: 3,
     teamCStella2: "../assets/icons/violet.png",
     teamCStella2Count: 1,
-    teamC: "DMG increase: Increases DMG against vulnerable Boss for all allied units.",
+    teamC:
+      "DMG increase: Increases DMG against vulnerable Boss for all allied units.",
+
+    active: false,
+  },
+  {
+    id: 15,
+    teamAStella1: "../assets/icons/sapphire.png",
+    teamAStella1Count: 5,
+    teamAStella2: "../assets/icons/ruby.png",
+    teamAStella2Count: 1,
+    teamA:
+      "Impact Guard: When you use a Charged Attack, your Companion gains 30% DEF for 6s.",
+
+    teamBStella1: "../assets/icons/pearl.png",
+    teamBStella1Count: 4,
+    teamBStella2: "../assets/icons/ruby.png",
+    teamBStella2Count: 1,
+    teamB:
+      "Contested Defense: When you or your Companion casts an Active Skill, both you and your Companion gain 180% DEF for 4s. This effect can stack up to 2 times, with DEF increasing by 430% at the second stack.",
+
+    teamCStella1: "../assets/icons/emerald.png",
+    teamCStella1Count: 3,
+    teamCStella2: "../assets/icons/amber.png",
+    teamCStella2Count: 1,
+    teamC:
+      "Advancement: Increases CRIT DMG of all allied units.",
 
     active: true,
   },
