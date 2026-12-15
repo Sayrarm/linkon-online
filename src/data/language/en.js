@@ -518,7 +518,7 @@ export const en = {
       active1: "Active Skill",
       active2: "Active Skill Additional",
       passiveMC: "Passive Skill (MC)",
-      base: "Base",
+      base: "Base DMG",
       weakenedDmg: "Weakened DMG",
       critDmg: "Crit DMG",
       formula: "Formula",
