@@ -52,6 +52,7 @@ export const obtainData = [
       82, 89, 173, 181, 191, 236, 235, 233, 231, 230, 229, 225, 240, 239, 238,
       237, 234, 232, 226, 263, 264, 297, 274, 277, 320, 321, 323, 325, 326, 327,
       328, 329, 330, 333, 334, 335, 331, 332, 358, 359, 361, 367, 371, 384, 422,
+      439,
     ],
     description:
       "Can be obtain from 'Shop' -> 'Exchange' -> 'Wishing Well'. Check the schedule of 'memories' on the home page!",
@@ -138,9 +139,9 @@ export const obtainData = [
   },
   {
     obtain: "Heartfelt Gift",
-    memories: [173, 367, 277, 89, 39, 191, 384, 411],
+    memories: [173, 367, 277, 89, 39, 191, 384, 411, 446],
     description:
-      "Log In Event. After the end of the event, the Memory ends up in Galaxy Explorer",
+      "Log In Event. After the end of the event, the Memory ends up in Wishing Well",
     image: "../assets/main-page/modal-window/events.png",
     bannerType: "heartfelt-gift",
   },
@@ -224,8 +225,8 @@ export const obtainData = [
       352, 353, 224, 354, 355, 319, 164, 165, 259, 260, 133, 61, 241, 337, 147,
       75, 76, 64, 148, 243, 339, 11, 12, 66, 151, 246, 341, 9, 17, 67, 153, 356,
       357, 247, 166, 167, 343, 15, 261, 262, 70, 77, 78, 346, 8, 7, 399, 401,
-      414, 415, 419, 428, 422, 411, 384, 191, 39, 89, 277, 181, 371, 274, 367, 439,
-      440, 444, 445, 441, 443, 442
+      414, 415, 419, 428, 422, 411, 384, 191, 39, 89, 277, 181, 371, 274, 367,
+      439, 440, 444, 445, 441, 443, 442,
     ],
     description: "Memory from 'Events'.",
     image: "../assets/main-page/modal-window/events.png",

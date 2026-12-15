@@ -424,7 +424,7 @@ export const eventsData = [
     id: 5_009,
     name: "Heartfelt Gift",
     image: "../assets/events/heartfelt/sylus-9.png",
-    cardIds: [],
+    cardIds: [446],
     startDate: "2026-12-18T05:00:00",
     endDate: "2027-01-02T04:59:59",
     rerun: false,
