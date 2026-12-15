@@ -75,6 +75,13 @@
   object-fit: contain;
 }
 
+.wishIcons {
+  display: flex;
+  align-items: center;
+  font-size: 30px;
+  gap: 5px;
+}
+
 .itemIconGray {
   width: 30px;
   height: 30px;
