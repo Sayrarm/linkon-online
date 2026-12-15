@@ -10,6 +10,7 @@ import {
   findFullWeaponData,
 } from "@data";
 import { useCompanionData } from "@hooks";
+import {TipText} from "@components";
 
 function KitCombatTable({
   stats,
@@ -142,7 +143,9 @@ function KitCombatTable({
         {isExpanded && resolvedDetails && (
           <tr className={styles.detailsRow}>
             <td colSpan={5}>
-              <div className={styles.detailsContent}>{resolvedDetails}</div>
+              <div className={styles.detailsContent}>
+                <TipText text={resolvedDetails} />
+              </div>
             </td>
           </tr>
         )}
