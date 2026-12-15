@@ -127,6 +127,10 @@ export const glossaryEn = {
     title: "Air Strike",
     description: "Your Active Skill when using the weapon [Skybreaker-SN]",
   },
+  "Skybreaker-SN": {
+    title: "Skybreaker-SN",
+    description: "Your weapon",
+  },
   Battlefront: {
     title: "Battlefront",
     description:
@@ -154,7 +158,8 @@ export const glossaryEn = {
   },
   Zerom: {
     title: "Zerom",
-    description: "",
+    description:
+      "Buff for MC. After dodge, 10 stacks are granted. During basic attacks, each 1 stack grants 1 stack of [Firepower].",
   },
   "Quantum Clusters": {
     title: "Quantum Clusters",

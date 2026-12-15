@@ -132,6 +132,11 @@ export const glossaryRu = {
     title: "Air Strike",
     description: "Активный Навык при использовании оружия [Skybreaker-SN]",
   },
+  "Skybreaker-SN": {
+    title: "Skybreaker-SN",
+    description:
+      "Твое оружие",
+  },
   Battlefront: {
     title: "Battlefront",
     description:
@@ -159,7 +164,8 @@ export const glossaryRu = {
   },
   Zerom: {
     title: "Zerom",
-    description: "",
+    description:
+      "Бафф для МС. После уклонения дается 10 стаков. Во время базовых атак каждый 1 стак дает 1 стак [Firepower]",
   },
   "Quantum Clusters": {
     title: "Quantum Clusters",
