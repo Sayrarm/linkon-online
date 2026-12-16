@@ -7,9 +7,12 @@ import {
   capsules,
   wish,
   buildClearMessage,
+  getWishExchange,
 } from "@data";
 import { useResources } from "@hooks";
 
+import { SectionCommon } from "./SectionCommon";
+import { ResourceItemRow } from "./ResourceItemRow";
 import { ResourceSection } from "./ResourceSection";
 import { CrystalSection } from "./CrystalSection";
 import { CreditsSection } from "./CreditsSection";
@@ -55,6 +58,10 @@ function MyResources() {
     capsules,
     capsulesState,
   );
+
+  const exchange = getWishExchange(diamondsState);
+  const { standard, limited, rerun } = exchange.wishes;
+  const wishBonusBase = standard || rerun || limited;
 
   const clearAllResources = () => {
     if (!window.confirm(buildClearMessage(t))) return;
@@ -122,13 +129,25 @@ function MyResources() {
 
       <DiamondsSection value={diamondsState} onChange={setDiamonds} />
 
-      <ResourceSection
-        title="Wishes"
-        items={wish}
-        state={wishState}
-        setState={setWish}
-        updateCount={updateCount}
-      />
+      <SectionCommon title="Wishes">
+        <div className={styles.itemsGrid}>
+          {wish.map((item) => {
+            const userValue = Number(wishState?.[item.id] ?? 0);
+            const bonus = wishBonusBase + userValue;
+            return (
+              <ResourceItemRow
+                key={item.id}
+                id={item.id}
+                img={item.img}
+                name={item.name}
+                value={wishState?.[item.id]}
+                onChange={(v) => updateCount(wishState, setWish, item.id, v)}
+                bonusText={bonus > 0 ? `${bonus} =` : undefined}
+              />
+            );
+          })}
+        </div>
+      </SectionCommon>
 
       <ResourceSection
         title="Energy Capsules"

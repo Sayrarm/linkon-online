@@ -10,7 +10,7 @@ export function DiamondsSection({ value, onChange }) {
   const { t } = useTranslation();
   const exchange = getWishExchange(value);
   const { standard, limited, rerun } = exchange.wishes;
-  const hasWishes = standard > 0 || limited > 0 || rerun > 0;
+  const hasWishes = standard > 0 || limited > 0 || rerun > 0; //вообще это осталось со старого показа разных желаний по отдельности, по идее везде одна и та же сумма
 
   return (
     <SectionCommon title="Diamonds">
