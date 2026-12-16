@@ -19,6 +19,7 @@ import { CreditsSection } from "./CreditsSection";
 import { DiamondsSection } from "./DiamondsSection";
 import { CrystalBoxSection } from "./CrystalBoxSection";
 import { HeartsandSection } from "./HeartsandSection";
+import { ExpBreakdown } from "./ExpBreakdown";
 import { useTotals } from "@hooks";
 
 function MyResources() {
@@ -84,6 +85,7 @@ function MyResources() {
         totalSuffix="EXP"
         showBonus
         valueSuffix="EXP"
+        extraContent={<ExpBreakdown total={totals.bottlesExp} />}
       />
 
       <CrystalSection

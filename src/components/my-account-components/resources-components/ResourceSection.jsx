@@ -13,6 +13,7 @@ export function ResourceSection({
   valueSuffix, // "EXP" | "stamina" | undefined
   showBonus, // true → выводить "+X EXP"
   children, // для блоков обмена под гридом
+  extraContent, //для коммента, на сколько хватит ресов
 }) {
   const totalText =
     total != null
@@ -39,6 +40,7 @@ export function ResourceSection({
         ))}
       </div>
       {children}
+      {extraContent}
     </SectionCommon>
   );
 }

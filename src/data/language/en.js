@@ -120,6 +120,10 @@ export const en = {
       warning2: "This includes:\n",
       warning3: "Are you absolutely sure you want to continue?",
       alert: "✅ All resources cleared successfully!",
+      expBreakdownTitle: "Resources are enough to upgrade Memories:",
+      expBreakdownCards: "",
+      expBreakdownUntil: "up to",
+      expBreakdownLvl: "lvl",
     },
     MyMemories: {
       emptyMemoriesPart1: "No available memories found. Go to",
@@ -496,7 +500,8 @@ export const en = {
       passive4: "Passive Skill Additional (Companion)",
       passive5: "Passive Skill Additional (Companion)",
       suppression: "Suppression Weakness DMG",
-      suppressionDescription: "This damage can be inflicted on an enemy whose shield has not yet been broken, in addition under certain circumstances (check out the skill set of this Companion and MC Weapon).",
+      suppressionDescription:
+        "This damage can be inflicted on an enemy whose shield has not yet been broken, in addition under certain circumstances (check out the skill set of this Companion and MC Weapon).",
       basicSync1: "First Strike",
       basicSync2: "Second Strike",
       basicSync3: "Third Strike",

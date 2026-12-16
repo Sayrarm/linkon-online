@@ -242,6 +242,35 @@
   transform: translateY(-5px);
 }
 
+.expBreakdown {
+  background: var(--forSelect);
+  color: var(--colorText);
+  box-shadow: var(--box-shadow);
+  padding: 8px 16px;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.expBreakdownTitle {
+  margin-bottom: 4px;
+}
+
+.expBreakdownRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.expHighlight {
+  color: var(--colorTextBright);
+  font-size: 14px;
+  font-weight: 600;
+}
+
 /**********************стили для кнопки очистки в инпуте******************/
 
 .inputWrapper {
