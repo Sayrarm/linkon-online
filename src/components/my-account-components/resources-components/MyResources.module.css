@@ -258,6 +258,10 @@
   margin-bottom: 4px;
 }
 
+.expBreakdownOr {
+  margin-top: 4px;
+}
+
 .expBreakdownRow {
   display: flex;
   flex-wrap: wrap;

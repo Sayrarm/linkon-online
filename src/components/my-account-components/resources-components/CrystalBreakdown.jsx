@@ -98,25 +98,30 @@ export function CrystalBreakdown({ color, crystalsState }) {
       <div className={styles.expBreakdownTitle}>
         {t("resources.crystalBreakdownTitle")}
       </div>
-      {rows.map((row) => (
-        <div key={row.name} className={styles.expBreakdownRow}>
-          <span>{row.name}: </span>
-          {row.fullCards > 0 && (
-            <>
-              <span className={styles.expHighlight}>{row.fullCards}</span>{" "}
-              {t("resources.expBreakdownCards")}{" "}
-              {t("resources.expBreakdownUntil")}{" "}
-              <span className={styles.expHighlight}>Awaken 80</span>
-            </>
-          )}
-          {row.fullCards > 0 && row.extraStep && " + "}
-          {row.extraStep && (
-            <>
-              <span className={styles.expHighlight}>1</span>{" "}
-              {t("resources.expBreakdownCards")}{" "}
-              {t("resources.expBreakdownUntil")}{" "}
-              <span className={styles.expHighlight}>{row.extraStep}</span>
-            </>
+      {rows.map((row, index) => (
+        <div key={row.name}>
+          <div className={styles.expBreakdownRow}>
+            <span>{row.name}: </span>
+            {row.fullCards > 0 && (
+              <>
+                <span className={styles.expHighlight}>{row.fullCards}</span>{" "}
+                {t("resources.expBreakdownCards")}{" "}
+                {t("resources.expBreakdownUntil")}{" "}
+                <span className={styles.expHighlight}>Awaken 80</span>
+              </>
+            )}
+            {row.fullCards > 0 && row.extraStep && " + "}
+            {row.extraStep && (
+              <>
+                <span className={styles.expHighlight}>1</span>{" "}
+                {t("resources.expBreakdownCards")}{" "}
+                {t("resources.expBreakdownUntil")}{" "}
+                <span className={styles.expHighlight}>{row.extraStep}</span>
+              </>
+            )}
+          </div>
+          {index < rows.length - 1 && (
+            <div className={styles.expBreakdownOr}>{t("resources.or")}</div>
           )}
         </div>
       ))}

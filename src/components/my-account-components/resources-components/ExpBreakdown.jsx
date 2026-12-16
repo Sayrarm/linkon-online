@@ -72,27 +72,32 @@ export function ExpBreakdown({ total }) {
       <div className={styles.expBreakdownTitle}>
         {t("resources.expBreakdownTitle")}
       </div>
-      {rows.map((row) => (
-        <div key={row.name} className={styles.expBreakdownRow}>
-          <span>{row.name}: </span>
-          {row.fullCards > 0 && (
-            <>
-              <span className={styles.expHighlight}>{row.fullCards}</span>{" "}
-              {t("resources.expBreakdownCards")}{" "}
-              {t("resources.expBreakdownUntil")}{" "}
-              <span className={styles.expHighlight}>{MAX_LEVEL}</span>{" "}
-              {t("resources.expBreakdownLvl")}
-            </>
-          )}
-          {row.fullCards > 0 && row.extraLevel && " + "}
-          {row.extraLevel && (
-            <>
-              <span className={styles.expHighlight}>1</span>{" "}
-              {t("resources.expBreakdownCards")}{" "}
-              {t("resources.expBreakdownUntil")}{" "}
-              <span className={styles.expHighlight}>{row.extraLevel}</span>{" "}
-              {t("resources.expBreakdownLvl")}
-            </>
+      {rows.map((row, index) => (
+        <div key={row.name}>
+          <div className={styles.expBreakdownRow}>
+            <span>{row.name}: </span>
+            {row.fullCards > 0 && (
+              <>
+                <span className={styles.expHighlight}>{row.fullCards}</span>{" "}
+                {t("resources.expBreakdownCards")}{" "}
+                {t("resources.expBreakdownUntil")}{" "}
+                <span className={styles.expHighlight}>{MAX_LEVEL}</span>{" "}
+                {t("resources.expBreakdownLvl")}
+              </>
+            )}
+            {row.fullCards > 0 && row.extraLevel && " + "}
+            {row.extraLevel && (
+              <>
+                <span className={styles.expHighlight}>1</span>{" "}
+                {t("resources.expBreakdownCards")}{" "}
+                {t("resources.expBreakdownUntil")}{" "}
+                <span className={styles.expHighlight}>{row.extraLevel}</span>{" "}
+                {t("resources.expBreakdownLvl")}
+              </>
+            )}
+          </div>
+          {index < rows.length - 1 && (
+            <div className={styles.expBreakdownOr}>{t("resources.or")}</div>
           )}
         </div>
       ))}
