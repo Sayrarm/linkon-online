@@ -20,6 +20,7 @@ import { DiamondsSection } from "./DiamondsSection";
 import { CrystalBoxSection } from "./CrystalBoxSection";
 import { HeartsandSection } from "./HeartsandSection";
 import { ExpBreakdown } from "./ExpBreakdown";
+import { ProtocoreBreakdown } from "./ProtocoreBreakdown";
 import { useTotals } from "@hooks";
 
 function MyResources() {
@@ -105,6 +106,7 @@ function MyResources() {
         totalSuffix="EXP"
         showBonus
         valueSuffix="EXP"
+        extraContent={<ProtocoreBreakdown total={totals.coreEnergyExp} />}
       />
 
       <CreditsSection value={creditsState} onChange={setCredits} />

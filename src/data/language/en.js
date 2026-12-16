@@ -124,6 +124,7 @@ export const en = {
       expBreakdownCards: "",
       expBreakdownUntil: "up to",
       expBreakdownLvl: "lvl",
+      protocoreBreakdownTitle: "Resources are enough to upgrade Protocores:",
     },
     MyMemories: {
       emptyMemoriesPart1: "No available memories found. Go to",

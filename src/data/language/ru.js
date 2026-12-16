@@ -124,6 +124,7 @@ export const ru = {
       expBreakdownCards: "шт",
       expBreakdownUntil: "до",
       expBreakdownLvl: "lvl",
+      protocoreBreakdownTitle: "Ресурсов хватит для прокачки Протокоров:",
     },
     MyMemories: {
       emptyMemoriesPart1: "Доступных воспоминаний не найдено. Зайдите в",
