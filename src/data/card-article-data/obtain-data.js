@@ -76,7 +76,7 @@ export const obtainData = [
       260, 261, 262, 263, 264, 267, 307, 309, 311, 319, 320, 321, 323, 325, 326,
       327, 328, 329, 330, 331, 332, 333, 334, 335, 348, 349, 350, 351, 337, 339,
       341, 343, 346, 354, 355, 356, 357, 399, 401, 414, 415, 416, 419, 428, 308,
-      215, 120,
+      215, 120, 440,
     ],
     description: "Can be obtain from 'Wish' -> 'Galaxy Explorer'",
     image: "../assets/main-page/modal-window/galaxy-explorer.png",
