@@ -3,6 +3,7 @@ import { getImageUrl } from "@hooks";
 import { SectionCommon } from "./SectionCommon.jsx";
 import { ResourceItemRow } from "./ResourceItemRow.jsx";
 import { crystalColors, crystalTypes, crystalIcons } from "@data";
+import { CrystalBreakdown } from "./CrystalBreakdown";
 
 export function CrystalSection({
   selectedColor,
@@ -57,6 +58,7 @@ export function CrystalSection({
           );
         })}
       </div>
+      <CrystalBreakdown color={selectedColor} crystalsState={crystalsState} />
     </SectionCommon>
   );
 }

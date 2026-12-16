@@ -121,6 +121,7 @@ export const en = {
       warning3: "Are you absolutely sure you want to continue?",
       alert: "✅ All resources cleared successfully!",
       expBreakdownTitle: "Resources are enough to upgrade Memories:",
+      crystalBreakdownTitle: "Resources are enough to upgrade Memories:",
       expBreakdownCards: "",
       expBreakdownUntil: "up to",
       expBreakdownLvl: "lvl",

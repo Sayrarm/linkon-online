@@ -121,6 +121,7 @@ export const ru = {
       warning3: "Вы уверены, что хотите продолжить?",
       alert: "✅ Все ресурсы успешно очищены!",
       expBreakdownTitle: "Ресурсов хватит для прокачки Воспоминаний:",
+      crystalBreakdownTitle: "Ресурсов хватит для прокачки Воспоминаний:",
       expBreakdownCards: "шт",
       expBreakdownUntil: "до",
       expBreakdownLvl: "lvl",
