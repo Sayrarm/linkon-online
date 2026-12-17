@@ -5,7 +5,7 @@ import styles from "./BannerDetails.module.css";
 import { memoriesData } from "@data";
 import { getImageUrl } from "@hooks";
 
-function BannerDetails({ banner }) {
+function BannerDetails({ banner, source = null }) {
   const { t } = useTranslation();
   if (!banner) return null;
 
@@ -13,7 +13,7 @@ function BannerDetails({ banner }) {
     banner.cardIds?.includes(card.id),
   );
 
-  const isEvent = banner.source === "events";
+  const isEvent = source === "events" || banner.source === "events";
 
   return (
     <>

@@ -71,7 +71,13 @@ export const router = createBrowserRouter(
             },
             {
               path: "all-events",
-              element: <BannerList banners={eventsData} showFilters={true} />,
+              element: (
+                <BannerList
+                  banners={eventsData}
+                  showFilters={true}
+                  source="events"
+                />
+              ),
             },
             { path: "calendar", element: <CalendarPage /> },
           ],

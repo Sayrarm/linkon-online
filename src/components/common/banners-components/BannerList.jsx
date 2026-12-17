@@ -14,7 +14,12 @@ import {
 } from "@hooks";
 import { useTranslation } from "react-i18next";
 
-function BannerList({ banners, showFilters = false, onSelect = null }) {
+function BannerList({
+  banners,
+  showFilters = false,
+  onSelect = null,
+  source = null,
+}) {
   const [selectedBanner, setSelectedBanner] = useState(null);
   const memoriesModalRef = useRef();
   const filterModalRef = useRef();
@@ -141,7 +146,7 @@ function BannerList({ banners, showFilters = false, onSelect = null }) {
       <ModalWindow
         ref={memoriesModalRef}
         title={selectedBanner?.name}
-        tag={<BannerDetails banner={selectedBanner} />}
+        tag={<BannerDetails banner={selectedBanner} source={source} />}
       />
     </>
   );
