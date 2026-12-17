@@ -123,6 +123,8 @@ function BannerList({ banners, showFilters = false, onSelect = null }) {
               src={getImageUrl(banner.image)}
               alt={banner.name}
               loading="lazy"
+              width={275}
+              height={93}
               decoding="async"
             />
             <div className={styles.bannerTitle}>

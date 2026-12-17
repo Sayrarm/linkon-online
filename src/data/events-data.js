@@ -473,7 +473,7 @@ export const eventsData = [
   {
     id: 4,
     name: "Linkon New Year Celebrations",
-    image: "",
+    image: "../assets/events/linkon-new-year-celebrations.png",
     cardIds: [],
     startDate: "2024-02-10T05:00:00",
     endDate: "2024-02-12T04:59:59",
@@ -485,7 +485,7 @@ export const eventsData = [
   {
     id: 5,
     name: "The Romantic Season (Valentine's Day)",
-    image: "",
+    image: "../assets/events/the-romantic-season.png",
     cardIds: [],
     startDate: "2024-02-14T00:00:00",
     endDate: "2024-02-16T23:59:59",
@@ -1049,7 +1049,7 @@ export const eventsData = [
   {
     id: 52,
     name: "Snowhunt Day",
-    image: "",
+    image: "../assets/events/banner-na.png",
     cardIds: [],
     startDate: "2024-11-16T00:00:00",
     endDate: "2024-11-18T23:59:59",
