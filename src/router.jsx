@@ -33,7 +33,7 @@ import {
   Showcase,
   TeamOptimizer
 } from "@components";
-import {bannersDataFull, battlePassData} from "@data";
+import {bannersDataFull, battlePassData, eventsData } from "@data";
 
 const basename = import.meta.env.BASE_URL;
 
@@ -57,9 +57,23 @@ export const router = createBrowserRouter(
           element: <Banners />,
           children: [
             { index: true, element: <Navigate to="all-banners" replace /> },
-            { path: "all-banners", element: <BannerList banners={bannersDataFull} showFilters={true} /> },
-            { path: "all-promises", element: <BannerList banners={battlePassData} showFilters={true} /> },
-            { path: "banners-calendar", element: <CalendarPage /> },
+            {
+              path: "all-banners",
+              element: (
+                <BannerList banners={bannersDataFull} showFilters={true} />
+              ),
+            },
+            {
+              path: "all-promises",
+              element: (
+                <BannerList banners={battlePassData} showFilters={true} />
+              ),
+            },
+            {
+              path: "all-events",
+              element: <BannerList banners={eventsData} showFilters={true} />,
+            },
+            { path: "calendar", element: <CalendarPage /> },
           ],
         },
         { path: "battle/:articleLink", element: <CompanionBattleInfo /> },
@@ -84,7 +98,10 @@ export const router = createBrowserRouter(
               path: "optimizer",
               element: <OptimizerNavigation />,
               children: [
-                { index: true, element: <Navigate to="team-optimizer" replace /> },
+                {
+                  index: true,
+                  element: <Navigate to="team-optimizer" replace />,
+                },
                 { path: "team-optimizer", element: <TeamOptimizer /> },
                 { path: "memory-optimizer", element: <MemoryOptimizer /> },
               ],

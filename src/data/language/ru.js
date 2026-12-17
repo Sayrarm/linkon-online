@@ -774,6 +774,7 @@ export const ru = {
     Banners: {
       allBanners: "Все баннеры",
       allPromises: "Все Промисы",
+      allEvents: "Все Эвенты",
       calendar: "Календарь",
     },
     CalendarPage: {

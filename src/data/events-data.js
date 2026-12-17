@@ -327,7 +327,7 @@ export const eventsData = [
   {
     id: 5_001,
     name: "Heartfelt Gift",
-    image: "../assets/events/heartfelt/banner-na.png",
+    image: "../assets/events/heartfelt/xavier-1.png",
     cardIds: [173],
     startDate: "2024-03-20T05:00:00",
     endDate: "2024-04-03T04:59:59",
@@ -434,7 +434,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Heartfelt_Gift_(Sylus:_Hushed_Floratale)",
   },
   {
-    id: 26,
+    id: 1,
     name: "Feb. 5 New Version Gift Event Pt. 1",
     image: "../assets/events/feb-5-new-version-gift.jpg",
     cardIds: [],
@@ -446,7 +446,7 @@ export const eventsData = [
     text: "During the event, log in to the game to receive Deepspace Wish: Limited Deepspace Wish: Limited x5, Empyrean Wish Empyrean Wish x5, and Evol Appearance Reset Evol Appearance Reset x1.",
   },
   {
-    id: 27,
+    id: 2,
     name: "Feb. 5 New Version Gift Event Pt. 2",
     image: "../assets/events/feb-5-new-version-gift-2.jpg",
     cardIds: [],
@@ -459,7 +459,7 @@ export const eventsData = [
   },
 
   {
-    id: 28,
+    id: 3,
     name: "Kindled Reveries",
     image: "../assets/events/kindled-reveries.png",
     cardIds: [],
@@ -471,7 +471,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Kindled_Reveries",
   },
   {
-    id: 28_1,
+    id: 4,
     name: "Linkon New Year Celebrations",
     image: "",
     cardIds: [],
@@ -483,7 +483,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.infoldgames.com/en-EN/news/6",
   },
   {
-    id: 28_2,
+    id: 5,
     name: "The Romantic Season (Valentine's Day)",
     image: "",
     cardIds: [],
@@ -495,7 +495,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.infoldgames.com/en-EN/news/6",
   },
   {
-    id: 29,
+    id: 6,
     name: "Golden Throat",
     image: "../assets/events/plushie/golden-throat.png",
     cardIds: [],
@@ -507,7 +507,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Golden_Throat_Drop_Rate_Up",
   },
   {
-    id: 29_1,
+    id: 7,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -519,7 +519,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 30,
+    id: 8,
     name: "Miracle Voyage",
     image: "../assets/events/miracle-voyage.png",
     cardIds: [308],
@@ -531,7 +531,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Miracle_Voyage",
   },
   {
-    id: 31,
+    id: 9,
     name: "Meowstar Series",
     image: "../assets/events/kitti-tokens/meowstar-series.png",
     cardIds: [],
@@ -543,7 +543,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Meowstar_Series_Available",
   },
   {
-    id: 32,
+    id: 10,
     name: "Time Tour",
     image: "../assets/events/time-tour.png",
     cardIds: [],
@@ -555,7 +555,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Time_Tour",
   },
   {
-    id: 33,
+    id: 11,
     name: "Banana Boat",
     image: "../assets/events/plushie/banana-boat.png",
     cardIds: [],
@@ -567,7 +567,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Banana_Boat_Drop_Rate_Up",
   },
   {
-    id: 34,
+    id: 12,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -579,7 +579,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 35,
+    id: 13,
     name: "Superkitty Series",
     image: "../assets/events/kitti-tokens/superkitty-series.png",
     cardIds: [],
@@ -591,7 +591,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Superkitty_Series_Available",
   },
   {
-    id: 36,
+    id: 14,
     name: "Sea Breeze Echo",
     image: "../assets/events/sea-breeze-echo.webp",
     cardIds: [307, 354, 355],
@@ -603,7 +603,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Sea_Breeze_Echo",
   },
   {
-    id: 37,
+    id: 15,
     name: "Fairymare",
     image: "../assets/events/plushie/fairymare.png",
     cardIds: [],
@@ -615,7 +615,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Fairymare_Drop_Rate_Up",
   },
   {
-    id: 38,
+    id: 16,
     name: "Heartwork Routine",
     image: "../assets/events/heartwork-routine.png",
     cardIds: [],
@@ -627,7 +627,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Heartwork_Routine",
   },
   {
-    id: 39,
+    id: 17,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -639,7 +639,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 40,
+    id: 18,
     name: "Another Dawnbreak",
     image: "../assets/events/another-dawnbreak.png",
     cardIds: [118, 164, 165],
@@ -651,7 +651,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Another_Dawnbreak",
   },
   {
-    id: 41,
+    id: 19,
     name: "Fluffy Doggie",
     image: "../assets/events/plushie/fluffy-doggie.png",
     cardIds: [],
@@ -663,7 +663,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Fluffy_Doggie",
   },
   {
-    id: 42,
+    id: 20,
     name: "Kittycat Series",
     image: "../assets/events/kitti-tokens/kittycat-series.png",
     cardIds: [],
@@ -675,7 +675,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Kittycat_Series_Available",
   },
   {
-    id: 43,
+    id: 21,
     name: "Yunshan's Charm",
     image: "../assets/events/yunshans-charm.png",
     cardIds: [213, 259, 260],
@@ -687,7 +687,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Yunshan%27s_Charm",
   },
   {
-    id: 44,
+    id: 22,
     name: "Puffy Penguin",
     image: "../assets/events/plushie/puffy-penguin.png",
     cardIds: [],
@@ -699,7 +699,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Puffy_Penguin_Drop_Rate_Up",
   },
   {
-    id: 45,
+    id: 23,
     name: "Partner Go Go",
     image: "../assets/events/partner-go-go.png",
     cardIds: [],
@@ -711,7 +711,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Partner_Go_Go",
   },
   {
-    id: 44,
+    id: 24,
     name: "Tippy Banana",
     image: "../assets/events/plushie/tippy-banana.png",
     cardIds: [],
@@ -723,7 +723,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Tippy_Banana_Drop_Rate_Up",
   },
   {
-    id: 45,
+    id: 25,
     name: "Illusio",
     image: "../assets/events/illusio.png",
     cardIds: [],
@@ -735,9 +735,9 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Illusio",
   },
   {
-    id: 46_1,
+    id: 26,
     name: "Secret Investigation",
-    image: "",
+    image: "../assets/events/secret-investigation.png",
     cardIds: [58, 80],
     startDate: "2024-07-15T05:00:00",
     endDate: "2024-08-01T04:59:59",
@@ -747,7 +747,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Secret_Investigation",
   },
   {
-    id: 46,
+    id: 27,
     name: "Radiant Ripples",
     image: "../assets/events/radiant-ripples.webp",
     cardIds: [],
@@ -759,7 +759,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/A_Call_From_Him#Radiant_Ripples",
   },
   {
-    id: 47,
+    id: 28,
     name: "Diving Dolphin",
     image: "../assets/events/plushie/diving-dolphin.png",
     cardIds: [],
@@ -771,7 +771,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Diving_Dolphin_Drop_Rate_Up",
   },
   {
-    id: 48,
+    id: 29,
     name: "Memory Growth Bonus Event",
     image: "../assets/events/memory-growth/memory-growth-misty-invasion.webp",
     cardIds: [],
@@ -783,7 +783,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Misty_Invasion#Memory_Growth_Bonus_Event",
   },
   {
-    id: 49,
+    id: 30,
     name: "Adventure Above Clouds",
     image: "../assets/events/adventure-above-clouds.png",
     cardIds: [],
@@ -795,7 +795,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Adventure_Above_Clouds",
   },
   {
-    id: 50,
+    id: 31,
     name: "Sweetie Silk",
     image: "../assets/events/sweetie-silk.png",
     cardIds: [214, 119, 309, 51],
@@ -807,7 +807,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Sweetie_Silk",
   },
   {
-    id: 51,
+    id: 32,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -819,7 +819,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 52,
+    id: 33,
     name: "Very Moment With U",
     image: "../assets/events/very-moment-with-u.png",
     cardIds: [215],
@@ -831,7 +831,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Very_Moment_With_U",
   },
   {
-    id: 53,
+    id: 34,
     name: "Campus Series",
     image: "../assets/events/kitti-tokens/campus-series.png",
     cardIds: [],
@@ -843,7 +843,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Campus_Series_Available",
   },
   {
-    id: 54,
+    id: 35,
     name: "Cuddly Llama",
     image: "../assets/events/plushie/diving-dolphin.png",
     cardIds: [],
@@ -855,7 +855,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Cuddly_Llama_Drop_Rate_Up",
   },
   {
-    id: 55,
+    id: 36,
     name: "Twilight Comrades",
     image: "../assets/events/twilight-comrades.png",
     cardIds: [],
@@ -867,7 +867,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Twilight_Comrades",
   },
   {
-    id: 56,
+    id: 37,
     name: "Seremoon Gift",
     image: "../assets/events/seremoon-gift.png",
     cardIds: [],
@@ -879,7 +879,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Seremoon_Gift",
   },
   {
-    id: 57_2,
+    id: 38,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -891,7 +891,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 57,
+    id: 39,
     name: "Mountain Journey",
     image: "../assets/events/mountain-journey.png",
     cardIds: [],
@@ -903,7 +903,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Mountain_Journey",
   },
   {
-    id: 58,
+    id: 40,
     name: "Memory Growth Bonus Event",
     image: "../assets/events/memory-growth/memory-growth-wander-in-wonder.png",
     cardIds: [],
@@ -915,7 +915,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Wander_In_Wonder#Memory_Growth_Bonus_Event",
   },
   {
-    id: 59,
+    id: 41,
     name: "Chansia Journey",
     image: "../assets/events/chansia-journey.png",
     cardIds: [274],
@@ -927,7 +927,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Chansia_Journey",
   },
   {
-    id: 59_1,
+    id: 42,
     name: "Cherry Ducky",
     image: "../assets/events/plushie/cherry-ducky.png",
     cardIds: [],
@@ -939,7 +939,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Cherry_Ducky",
   },
   {
-    id: 60,
+    id: 43,
     name: "Timeless Days",
     image: "../assets/events/timeless-days.png",
     cardIds: [120],
@@ -951,7 +951,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Timeless_Days",
   },
   {
-    id: 61,
+    id: 44,
     name: "Waking Reverie",
     image: "../assets/events/waking-reverie.png",
     cardIds: [],
@@ -963,7 +963,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Waking_Reverie",
   },
   {
-    id: 61_1,
+    id: 45,
     name: "Hearty Heart",
     image: "../assets/events/plushie/hearty_heart.png",
     cardIds: [],
@@ -975,7 +975,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Hearty_Heart",
   },
   {
-    id: 62,
+    id: 46,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -987,7 +987,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 63,
+    id: 47,
     name: "Cuteness Crush",
     image: "../assets/events/cuteness-crush.png",
     cardIds: [],
@@ -999,7 +999,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Cuteness_Crush",
   },
   {
-    id: 64,
+    id: 48,
     name: "Beverage Series",
     image: "../assets/events/kitti-tokens/beverage-series.png",
     cardIds: [],
@@ -1011,7 +1011,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Beverage_Series_Available",
   },
   {
-    id: 65,
+    id: 49,
     name: "Island Secrets",
     image: "../assets/events/island-secrets.png",
     cardIds: [371],
@@ -1023,7 +1023,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Island_Secrets",
   },
   {
-    id: 66,
+    id: 50,
     name: "Meow's Time!",
     image: "../assets/events/meows-time.png",
     cardIds: [],
@@ -1035,7 +1035,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow%27s_Time!",
   },
   {
-    id: 67,
+    id: 51,
     name: "Memory Growth Bonus Event",
     image: "../assets/events/memory-growth/memory-growth-yes-caretaker.png",
     cardIds: [],
@@ -1047,7 +1047,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Yes,_Cat_Caretaker#Memory_Growth_Bonus_Event",
   },
   {
-    id: 67_1,
+    id: 52,
     name: "Snowhunt Day",
     image: "",
     cardIds: [],
@@ -1059,7 +1059,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Snowhunt_Day",
   },
   {
-    id: 67_2,
+    id: 53,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -1071,7 +1071,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 67_3,
+    id: 54,
     name: "Coco Puff",
     image: "../assets/events/plushie/coco-puff.png",
     cardIds: [],
@@ -1083,7 +1083,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Coco_Puff",
   },
   {
-    id: 68,
+    id: 55,
     name: "Abyssal Splendor",
     image: "../assets/events/abyssal-splendor.png",
     cardIds: [52, 76],
@@ -1095,7 +1095,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Abyssal_Splendor",
   },
   {
-    id: 69,
+    id: 56,
     name: "Companion Rehearsal",
     image:
       "../assets/events/companion-rehearsal/companion-rehearsal-abysm-sovereign.png",
@@ -1108,7 +1108,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Sylus:_Abysm_Sovereign_Rehearsal",
   },
   {
-    id: 70,
+    id: 57,
     name: "Campus Mystery",
     image: "../assets/events/campus-mystery.png",
     cardIds: [181],
@@ -1120,7 +1120,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Campus_Mystery",
   },
   {
-    id: 71,
+    id: 58,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -1132,7 +1132,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 72,
+    id: 59,
     name: "Lost Petals",
     image: "../assets/events/lost-petals.png",
     cardIds: [],
@@ -1144,7 +1144,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Lost_Petals",
   },
   {
-    id: 72_1,
+    id: 60,
     name: "No-Wakey Elephant",
     image: "../assets/events/plushie/no-wakey_elephant.png",
     cardIds: [],
@@ -1156,7 +1156,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/No-Wakey_Elephant",
   },
   {
-    id: 73,
+    id: 61,
     name: "Touring In Love Presale",
     image: "../assets/events/touring-in-love-presale.png",
     cardIds: [],
@@ -1168,7 +1168,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Touring_In_Love_Presale",
   },
   {
-    id: 74,
+    id: 62,
     name: "Deluxe Annual Pass",
     image: "../assets/events/deluxe-annual-pass.png",
     cardIds: [],
@@ -1180,7 +1180,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Deluxe_Annual_Pass",
   },
   {
-    id: 74_1,
+    id: 63,
     name: "Imperishable Affection",
     image: "../assets/events/imperishable-affection.png",
     cardIds: [],
@@ -1192,7 +1192,7 @@ export const eventsData = [
     text: "Review your Yearly Highlights and create an exclusive commemorative video with him in Video Studio. After completing both features, claim Diamond Diamond x100, Gold Gold x50000, and Suffix Time Ripples Time Ripples x1.",
   },
   {
-    id: 75,
+    id: 64,
     name: "Touring In Love",
     image: "../assets/events/touring-in-love.png",
     cardIds: [148, 243, 339, 64],
@@ -1204,7 +1204,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Touring_In_Love",
   },
   {
-    id: 76,
+    id: 65,
     name: "Memory Growth Bonus Event",
     image:
       "../assets/events/memory-growth/memory-growth-nightly-rendezvous.webp",
@@ -1217,7 +1217,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Nightly_Rendezvous#Memory_Growth_Bonus_Event",
   },
   {
-    id: 76_1,
+    id: 66,
     name: "Winter Series",
     image: "../assets/events/kitti-tokens/winter-series.png",
     cardIds: [],
@@ -1229,7 +1229,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Meow_Badges#Winterpaws",
   },
   {
-    id: 77,
+    id: 67,
     name: "Joyous Serenades",
     image: "../assets/events/joyous-serenades.webp",
     cardIds: [],
@@ -1241,7 +1241,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/A_Call_From_Him#Joyous_Serenades",
   },
   {
-    id: 77_1,
+    id: 68,
     name: "Rain Deer",
     image: "../assets/events/plushie/rain-deer.png",
     cardIds: [],
@@ -1253,7 +1253,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Rain_Deer",
   },
   {
-    id: 78,
+    id: 69,
     name: "Illusio",
     image: "../assets/events/illusio.png",
     cardIds: [],
@@ -1265,7 +1265,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Illusio",
   },
   {
-    id: 79,
+    id: 70,
     name: "Festive Blessing",
     image: "../assets/events/festive-blessing.png",
     cardIds: [12, 66, 151, 246, 341],
@@ -1277,9 +1277,9 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Festive_Blessing",
   },
   {
-    id: 79_1,
+    id: 71,
     name: "Special Inquiry",
-    image: "",
+    image: "../assets/events/special-inquiry.png",
     cardIds: [4, 44],
     startDate: "2025-01-22T05:00:00",
     endDate: "2025-02-08T04:59:59",
@@ -1289,7 +1289,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Special_Inquiry",
   },
   {
-    id: 79_2,
+    id: 72,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -1301,7 +1301,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 80,
+    id: 73,
     name: "Illusio",
     image: "../assets/events/illusio.png",
     cardIds: [],
@@ -1313,7 +1313,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Illusio",
   },
   {
-    id: 81,
+    id: 74,
     name: "Savage Overture",
     image: "../assets/events/savage-overture.png",
     cardIds: [],
@@ -1325,7 +1325,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Savage_Overture",
   },
   {
-    id: 82,
+    id: 75,
     name: "Lanternet Gift",
     image: "../assets/events/lanternet-gift.png",
     cardIds: [],
@@ -1337,7 +1337,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Lanternet_Gift",
   },
   {
-    id: 83,
+    id: 76,
     name: "Memory Growth Bonus Event",
     image: "../assets/events/memory-growth/memory-growth-tomorrows-catch.webp",
     cardIds: [],
@@ -1349,7 +1349,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Tomorrow%27s_Catch-22#Memory_Growth_Bonus_Event",
   },
   {
-    id: 83_1,
+    id: 77,
     name: "Wobbly Eggplant",
     image: "../assets/events/plushie/wobbly-eggplant.png",
     cardIds: [],
@@ -1361,7 +1361,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Wobbly_Eggplant",
   },
   {
-    id: 84,
+    id: 78,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -1373,7 +1373,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 85,
+    id: 79,
     name: "Until Twilight",
     image: "../assets/events/until-twilight.png",
     cardIds: [308, 310],
@@ -1385,7 +1385,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Until_Twilight",
   },
   {
-    id: 86,
+    id: 80,
     name: "Gamers Assembly",
     image: "../assets/events/gaming-assembly.png",
     cardIds: [],
@@ -1397,7 +1397,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Gamers_Assembly",
   },
   {
-    id: 87,
+    id: 81,
     name: "Fairytale Series",
     image: "../assets/events/kitti-tokens/fairytale-series.png",
     cardIds: [],
@@ -1409,7 +1409,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Fairytale_Series_Available",
   },
   {
-    id: 87_1,
+    id: 82,
     name: "Fussy Kitty",
     image: "../assets/events/plushie/fussy-kitty.png",
     cardIds: [],
@@ -1421,7 +1421,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Fussy_Kitty",
   },
   {
-    id: 87_2,
+    id: 83,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-got.png",
     cardIds: [],
@@ -1433,7 +1433,7 @@ export const eventsData = [
     text: "To fully experience the combat effects, the Companion, the Team Setup, the Memories (level, rank, pair bonus, etc.), My Weapon and My Outfit cannot be modified.",
   },
   {
-    id: 87_3,
+    id: 84,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -1445,7 +1445,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 88,
+    id: 85,
     name: "Gravity Calls",
     image: "../assets/events/gravity-calls.png",
     cardIds: [22, 17],
@@ -1457,7 +1457,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Gravity_Calls",
   },
   {
-    id: 89,
+    id: 86,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-x-02.png",
     cardIds: [9],
@@ -1469,7 +1469,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Caleb:_Ultimate_Weapon_X-02_Rehearsal",
   },
   {
-    id: 90,
+    id: 87,
     name: "Night Whisper",
     image: "../assets/events/night-whisper.png",
     cardIds: [53],
@@ -1481,7 +1481,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Night_Whisper",
   },
   {
-    id: 90_1,
+    id: 88,
     name: "Jiggly Pudding",
     image: "../assets/events/plushie/jiggly_pudding.png",
     cardIds: [],
@@ -1493,7 +1493,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Jiggly_Pudding",
   },
   {
-    id: 91,
+    id: 89,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -1505,7 +1505,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 91_1,
+    id: 90,
     name: "Companion Rehearsal",
     image:
       "../assets/events/companion-rehearsal/companion-rehearsal-lumiere.png",
@@ -1518,7 +1518,7 @@ export const eventsData = [
     text: "To fully experience the combat effects, the Companion, the Team Setup, the Memories (level, rank, pair bonus, etc.), My Weapon and My Outfit cannot be modified.",
   },
   {
-    id: 92,
+    id: 91,
     name: "Spring Arrives",
     image: "../assets/events/spring-arrives.png",
     cardIds: [],
@@ -1530,7 +1530,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Spring_Arrives",
   },
   {
-    id: 93,
+    id: 92,
     name: "Blossom Escape",
     image: "../assets/events/blossom-escape.png",
     cardIds: [],
@@ -1542,7 +1542,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Blossom_Escape",
   },
   {
-    id: 94,
+    id: 93,
     name: "Memory Growth Bonus Event",
     image:
       "../assets/events/memory-growth/memory-growth-spring-and-flowers.png",
@@ -1555,7 +1555,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Spring_and_Flowers#Memory_Growth_Bonus_Event",
   },
   {
-    id: 95,
+    id: 94,
     name: "Blooming Promise",
     image: "../assets/events/blooming-promise.png",
     cardIds: [],
@@ -1567,7 +1567,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Blooming_Promise",
   },
   {
-    id: 96,
+    id: 95,
     name: "Summer Series",
     image: "../assets/events/kitti-tokens/summer-series.png",
     cardIds: [],
@@ -1579,7 +1579,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Summer_Series_Available",
   },
   {
-    id: 96_1,
+    id: 96,
     name: "Pilot Ribbit",
     image: "../assets/events/plushie/pilot-ribbit.png",
     cardIds: [],
@@ -1591,7 +1591,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Pilot_Ribbit",
   },
   {
-    id: 96_2,
+    id: 97,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-mof.png",
     cardIds: [],
@@ -1603,7 +1603,7 @@ export const eventsData = [
     text: "To fully experience the combat effects, the Companion, the Team Setup, the Memories (level, rank, pair bonus, etc.), My Weapon and My Outfit cannot be modified.",
   },
   {
-    id: 96_3,
+    id: 98,
     name: "Closer Still",
     image: "../assets/events/closer-still.png",
     cardIds: [],
@@ -1615,7 +1615,7 @@ export const eventsData = [
     text: "A Season in Bloom, A Moment to Meet. The [Closer Still] Couple Outfit Pack is now available for a limited time. Claim multiple limited Accessories✨ after you buy the crate! Get two Outfits and three Accessories in one pack!",
   },
   {
-    id: 96_4,
+    id: 99,
     name: "Timelock Key",
     image: "../assets/events/timelock-key.png",
     cardIds: [],
@@ -1627,7 +1627,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Timelock_Key",
   },
   {
-    id: 96_5,
+    id: 100,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -1639,7 +1639,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 97,
+    id: 101,
     name: "Wild Wander",
     image: "../assets/events/wild-wander.png",
     cardIds: [],
@@ -1651,7 +1651,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Wild_Wander",
   },
   {
-    id: 98,
+    id: 102,
     name: "Summer Daydream",
     image: "../assets/events/summer-daydream.png",
     cardIds: [21],
@@ -1663,7 +1663,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Summer_Daydream",
   },
   {
-    id: 98_1,
+    id: 103,
     name: "Traveler Slowbie",
     image: "../assets/events/plushie/traveler-slowbie.png",
     cardIds: [],
@@ -1675,7 +1675,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Traveler_Slowbie",
   },
   {
-    id: 99,
+    id: 104,
     name: "Merling Oath",
     image: "../assets/events/merling-oath.png",
     cardIds: [311, 356],
@@ -1687,7 +1687,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Merling_Oath",
   },
   {
-    id: 100,
+    id: 105,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-lsg.png",
     cardIds: [357],
@@ -1699,7 +1699,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Rafayel:_Lemurian_Sea_God_Rehearsal",
   },
   {
-    id: 101,
+    id: 106,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -1711,7 +1711,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 102,
+    id: 107,
     name: "Evermore Vows",
     image: "../assets/events/evermore-vows.webp",
     cardIds: [],
@@ -1723,7 +1723,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/A_Call_From_Him",
   },
   {
-    id: 103,
+    id: 108,
     name: "Illusio",
     image: "../assets/events/illusio.png",
     cardIds: [],
@@ -1735,7 +1735,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Illusio",
   },
   {
-    id: 104,
+    id: 109,
     name: "Before Sunset, After Vows",
     image: "../assets/events/before-sunset-after-vows.png",
     cardIds: [],
@@ -1747,7 +1747,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Before_Sunset,_After_Vows",
   },
   {
-    id: 104_1,
+    id: 110,
     name: "Of Days and Forever",
     image: "../assets/events/of-days-and-forever.png",
     cardIds: [],
@@ -1759,7 +1759,7 @@ export const eventsData = [
     text: "Full Formal Wear Set Free to Claim: Memory-Themed 'My' Bespoke Wedding Dress & Ring & More Accessories!",
   },
   {
-    id: 105,
+    id: 111,
     name: "Memory Growth Bonus Event",
     image:
       "../assets/events/memory-growth/memory-growth-witnessed-by-deepspace.png",
@@ -1772,7 +1772,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Witnessed_By_Deepspace#Memory_Growth_Bonus_Event",
   },
   {
-    id: 105_1,
+    id: 112,
     name: "Vows with You",
     image: "../assets/events/vows-with-you.png",
     cardIds: [],
@@ -1784,7 +1784,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Vows_with_You",
   },
   {
-    id: 105_2,
+    id: 113,
     name: "Enchanted Season",
     image: "../assets/events/enchanted-season.png",
     cardIds: [],
@@ -1796,7 +1796,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Enchanted_Season",
   },
   {
-    id: 105_3,
+    id: 114,
     name: "Flashback Telly",
     image: "../assets/events/plushie/flashback-telly.png",
     cardIds: [],
@@ -1808,7 +1808,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Flashback_Telly",
   },
   {
-    id: 106,
+    id: 115,
     name: "Ceremony Series",
     image: "../assets/events/kitti-tokens/summer-series.png",
     cardIds: [],
@@ -1820,7 +1820,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Ceremony_Series_Available",
   },
   {
-    id: 106_1,
+    id: 116,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -1832,7 +1832,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 107,
+    id: 117,
     name: "Cycle Unbound",
     image: "../assets/events/cycle-unbound.png",
     cardIds: [121, 166],
@@ -1844,7 +1844,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Cycle_Unbound",
   },
   {
-    id: 108,
+    id: 118,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-kod.png",
     cardIds: [167],
@@ -1856,7 +1856,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Xavier:_King_of_Darknight_Rehearsal",
   },
   {
-    id: 108_1,
+    id: 119,
     name: "Cool Scoops",
     image: "../assets/events/plushie/cool-scoops.png",
     cardIds: [],
@@ -1868,7 +1868,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Cool_Scoops",
   },
   {
-    id: 109,
+    id: 120,
     name: "Estival Splash",
     image: "../assets/events/estival-splash.png",
     cardIds: [],
@@ -1880,7 +1880,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Estival_Splash",
   },
   {
-    id: 110,
+    id: 121,
     name: "Memory Growth Bonus Event",
     image: "../assets/events/memory-growth/memory-growth-you-and-midsummer.png",
     cardIds: [],
@@ -1892,7 +1892,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/You_And_Midsummer#Memory_Growth_Bonus_Event",
   },
   {
-    id: 111,
+    id: 122,
     name: "Summery Promise",
     image: "../assets/events/summery-promise.webp",
     cardIds: [],
@@ -1904,7 +1904,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Summery_Promise",
   },
   {
-    id: 112,
+    id: 123,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -1916,7 +1916,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 111,
+    id: 124,
     name: "Sunset Finale",
     image: "../assets/events/sunset-finale.png",
     cardIds: [215, 216],
@@ -1928,7 +1928,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Sunset_Finale",
   },
   {
-    id: 111_1,
+    id: 125,
     name: "Lovie Mangosteen",
     image: "../assets/events/plushie/lovie-mangosteen.png",
     cardIds: [],
@@ -1940,7 +1940,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Lovie_Mangosteen",
   },
   {
-    id: 112,
+    id: 126,
     name: "Wonder Trove",
     image: "../assets/events/wonder-trove.png",
     cardIds: [],
@@ -1952,7 +1952,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Wonder_Trove",
   },
   {
-    id: 113,
+    id: 127,
     name: "Autumn Series",
     image: "../assets/events/kitti-tokens/summer-series.png",
     cardIds: [],
@@ -1964,7 +1964,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Autumn_Series_Available",
   },
   {
-    id: 113_1,
+    id: 128,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -1976,7 +1976,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 112,
+    id: 129,
     name: "Born To Dazzle",
     image: "../assets/events/born-to-dazzle.png",
     cardIds: [],
@@ -1988,7 +1988,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Born_To_Dazzle",
   },
   {
-    id: 113,
+    id: 130,
     name: "Golden Verdict",
     image: "../assets/events/golden-verdict.png",
     cardIds: [217, 261],
@@ -2000,7 +2000,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Golden_Verdict",
   },
   {
-    id: 114,
+    id: 131,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-goa.png",
     cardIds: [262],
@@ -2012,7 +2012,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Zayne:_God_of_Annihilation_Rehearsal",
   },
   {
-    id: 114_1,
+    id: 132,
     name: "Whimsy Mooshie",
     image: "../assets/events/plushie/whimsy-moonshie.png",
     cardIds: [],
@@ -2024,7 +2024,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Whimsy_Mooshie",
   },
   {
-    id: 115,
+    id: 133,
     name: "Moonbloom Date",
     image: "../assets/events/moonbloom-date.png",
     cardIds: [],
@@ -2036,7 +2036,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Moonbloom_Date",
   },
   {
-    id: 116,
+    id: 134,
     name: "Trace the Stars",
     image: "../assets/events/trace-the-stars.png",
     cardIds: [120, 122],
@@ -2048,7 +2048,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Trace_the_Stars",
   },
   {
-    id: 117,
+    id: 135,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -2060,7 +2060,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 117_1,
+    id: 136,
     name: "Companion Rehearsal",
     image:
       "../assets/events/companion-rehearsal/companion-rehearsal-abysm-sovereign.png",
@@ -2073,7 +2073,7 @@ export const eventsData = [
     text: "To fully experience the combat effects, the Companion, the Team Setup, the Memories (level, rank, pair bonus, etc.), My Weapon and My Outfit cannot be modified.",
   },
   {
-    id: 117_2,
+    id: 137,
     name: "Mellow Pumpkin",
     image: "../assets/events/plushie/mellow-pumpkin.png",
     cardIds: [],
@@ -2085,7 +2085,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Mellow_Pumpkin",
   },
   {
-    id: 118,
+    id: 138,
     name: "Illusio",
     image: "../assets/events/illusio.png",
     cardIds: [],
@@ -2097,7 +2097,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Illusio",
   },
   {
-    id: 119,
+    id: 139,
     name: "Evernit Meloride",
     image: "../assets/events/evernit-meloride.png",
     cardIds: [],
@@ -2109,7 +2109,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Evernit_Meloride",
   },
   {
-    id: 119_1,
+    id: 140,
     name: "Blossom Elegance",
     image: "../assets/events/blossom-elegance.png",
     cardIds: [],
@@ -2121,7 +2121,7 @@ export const eventsData = [
     text: "Log in to claim three Universal Hairpin Flowers Headwears for Free!",
   },
   {
-    id: 120,
+    id: 141,
     name: "Memory Growth Bonus Event",
     image: "../assets/events/memory-growth/memory-growth-heartbeats-ablaze.png",
     cardIds: [],
@@ -2133,7 +2133,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Heartbeats_Ablaze#Memory_Growth_Bonus_Event",
   },
   {
-    id: 120_1,
+    id: 142,
     name: "Pawfessions Series",
     image: "../assets/events/kitti-tokens/pawfessions-series.png",
     cardIds: [],
@@ -2145,7 +2145,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Meow_Badges#Pawfessions",
   },
   {
-    id: 121,
+    id: 143,
     name: "Curious Chase",
     image: "../assets/events/curious-chase.png",
     cardIds: [],
@@ -2157,7 +2157,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Curious_Chase",
   },
   {
-    id: 122,
+    id: 144,
     name: "Companion Rehearsal",
     image:
       "../assets/events/companion-rehearsal/companion-rehearsal-silverwing-fiend.png",
@@ -2170,7 +2170,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Sylus:_Silverwing_Fiend_Rehearsal",
   },
   {
-    id: 123,
+    id: 145,
     name: "Crimson Feast",
     image:
       "../assets/events/companion-rehearsal/companion-rehearsal-silverwing-fiend.png",
@@ -2183,7 +2183,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Crimson_Feast",
   },
   {
-    id: 124,
+    id: 146,
     name: "Floofy Party",
     image: "../assets/events/floofy-party.png",
     cardIds: [],
@@ -2195,7 +2195,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Floofy_Party",
   },
   {
-    id: 125,
+    id: 147,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -2207,7 +2207,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 125_1,
+    id: 148,
     name: "Chirp Shroomlet",
     image: "../assets/events/plushie/chirp-shroomlet.png",
     cardIds: [],
@@ -2219,7 +2219,7 @@ export const eventsData = [
     link: "https://lads.wiki/wiki/Chirp_Shroomlet",
   },
   {
-    id: 126,
+    id: 149,
     name: "Royal Masque Presale",
     image: "../assets/events/royal-masque-presale.webp",
     cardIds: [],
@@ -2231,7 +2231,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Royal_Masque_Presale",
   },
   {
-    id: 127,
+    id: 150,
     name: "Heart's Archive",
     image: "../assets/events/hearts-archive.png",
     cardIds: [],
@@ -2243,7 +2243,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Heart%27s_Archive",
   },
   {
-    id: 128,
+    id: 151,
     name: "Anniversary Offer",
     image: "../assets/events/anniversary-offer.webp",
     cardIds: [],
@@ -2255,7 +2255,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Anniversary_Offer_(2026)",
   },
   {
-    id: 129,
+    id: 152,
     name: "Poetic Figures",
     image: "../assets/events/anniversary-offer.webp",
     cardIds: [],
@@ -2267,7 +2267,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Poetic_Figures",
   },
   {
-    id: 130,
+    id: 153,
     name: "Memory Growth Bonus Event",
     image: "../assets/events/memory-growth/memory-growth-throne-of-eros.webp",
     cardIds: [],
@@ -2279,7 +2279,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Throne_of_Eros#Memory_Growth_Bonus_Event",
   },
   {
-    id: 131,
+    id: 154,
     name: "Timelock Key",
     image: "../assets/events/timelock-key.png",
     cardIds: [],
@@ -2291,7 +2291,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Timelock_Key_(To_Our_Yesterday)",
   },
   {
-    id: 132,
+    id: 155,
     name: "Garden Series",
     image: "../assets/events/kitti-tokens/garden-series.png",
     cardIds: [],
@@ -2303,7 +2303,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Garden_Series_Available",
   },
   {
-    id: 133,
+    id: 156,
     name: "Bashful Roll",
     image: "../assets/events/plushie/bashful-roll.png",
     cardIds: [],
@@ -2315,7 +2315,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Bashful_Roll_Drop_Rate_Up",
   },
   {
-    id: 134,
+    id: 157,
     name: "Timelock Key",
     image: "../assets/events/timelock-key.png",
     cardIds: [],
@@ -2327,7 +2327,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Timelock_Key_(To_Our_Yesterday)",
   },
   {
-    id: 134_1,
+    id: 158,
     name: "Cuteness Charge",
     image: "../assets/events/cuteness-charge.png",
     cardIds: [],
@@ -2339,7 +2339,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Cuteness_Charge",
   },
   {
-    id: 134_2,
+    id: 159,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -2351,7 +2351,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 135,
+    id: 160,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-x-02.png",
     cardIds: [],
@@ -2363,7 +2363,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Caleb:_Ultimate_Weapon_X-02_Rehearsal",
   },
   {
-    id: 136,
+    id: 161,
     name: "Illusio",
     image: "../assets/events/illusio.png",
     cardIds: [],
@@ -2375,7 +2375,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Illusio",
   },
   {
-    id: 137,
+    id: 162,
     name: "Time's Banquet",
     image: "../assets/events/times-banquet.png",
     cardIds: [],
@@ -2387,7 +2387,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Time%27s_Banquet",
   },
   {
-    id: 138,
+    id: 163,
     name: "Flowing Wealth",
     image: "../assets/events/flowing-wealth.png",
     cardIds: [],
@@ -2399,7 +2399,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Flowing_Wealth",
   },
   {
-    id: 139,
+    id: 164,
     name: "Golden Fortune",
     image: "../assets/events/golden-fortune.png",
     cardIds: [],
@@ -2411,7 +2411,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Golden_Fortune",
   },
   {
-    id: 140,
+    id: 165,
     name: "Festive Cheer Pack",
     image: "../assets/events/festive-cheer-pack.png",
     cardIds: [],
@@ -2423,7 +2423,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Festive_Cheer_Pack",
   },
   {
-    id: 141,
+    id: 166,
     name: "Memory Growth Bonus Event",
     image:
       "../assets/events/memory-growth/memory-growth-mortality-tenderness.png",
@@ -2436,7 +2436,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Mortality%27s_Tenderness#Memory_Growth_Bonus_Event",
   },
   {
-    id: 142,
+    id: 167,
     name: "Treasure Pages Season 2: To Golden Days",
     image: "../assets/events/to-golden-days.png",
     cardIds: [],
@@ -2448,7 +2448,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Treasure_Pages_Season_2:_To_Golden_Days",
   },
   {
-    id: 143,
+    id: 168,
     name: "Felicity Abode",
     image: "../assets/events/felicity-abode.webp",
     cardIds: [],
@@ -2460,7 +2460,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Felicity_Abode",
   },
   {
-    id: 143_1,
+    id: 169,
     name: "Golden Fortune",
     image: "../assets/events/golden-fortune.png",
     cardIds: [],
@@ -2472,7 +2472,7 @@ export const eventsData = [
     text: "Claim free diamond rewards daily. Buy double-up chances to earn an equal amount of bonus rewards!",
   },
   {
-    id: 144,
+    id: 170,
     name: "Yearturn Cadences",
     image: "../assets/events/yearturn-cadences.png",
     cardIds: [],
@@ -2484,7 +2484,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/A_Call_From_Him",
   },
   {
-    id: 145,
+    id: 171,
     name: "Kiwi Curio",
     image: "../assets/events/plushie/kiwi-curio.png",
     cardIds: [],
@@ -2496,7 +2496,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Kiwi_Curio_Drop_Rate_Up",
   },
   {
-    id: 146,
+    id: 172,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -2508,7 +2508,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 147,
+    id: 173,
     name: "Lanternet Joy",
     image: "../assets/events/lanternet-joy.png",
     cardIds: [],
@@ -2520,7 +2520,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Lanternet_Joy",
   },
   {
-    id: 148,
+    id: 174,
     name: "Golden Moment",
     image: "../assets/events/golden-moment.png",
     cardIds: [],
@@ -2532,7 +2532,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Golden_Moment",
   },
   {
-    id: 149,
+    id: 175,
     name: "Each Step To You",
     image: "../assets/events/each-step-to-you.png",
     cardIds: [310, 312],
@@ -2544,7 +2544,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Each_Step_To_You",
   },
   {
-    id: 150,
+    id: 176,
     name: "Warming Solace",
     image: "../assets/events/warming-solace.png",
     cardIds: [],
@@ -2556,7 +2556,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Warming_Solace",
   },
   {
-    id: 151,
+    id: 177,
     name: "Puff Squad",
     image: "../assets/events/plushie/puff-squad.png",
     cardIds: [],
@@ -2568,7 +2568,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Puff_Squad_Drop_Rate_Up",
   },
   {
-    id: 152,
+    id: 178,
     name: "Classical Series",
     image: "../assets/events/kitti-tokens/classical-series.png",
     cardIds: [],
@@ -2580,7 +2580,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Classical_Series_Available",
   },
   {
-    id: 152_1,
+    id: 179,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -2592,7 +2592,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 153,
+    id: 180,
     name: "Lost Souls",
     image: "../assets/events/lost-souls.png",
     cardIds: [20, 7],
@@ -2604,7 +2604,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Lost_Souls",
   },
   {
-    id: 154,
+    id: 181,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/ghosts-final-march.png",
     cardIds: [8],
@@ -2616,7 +2616,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Caleb:_Netherlord_Rehearsal",
   },
   {
-    id: 155,
+    id: 182,
     name: "Rain Noctis",
     image: "../assets/events/rain-noctis.png",
     cardIds: [53, 104],
@@ -2628,7 +2628,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Rain_Noctis",
   },
   {
-    id: 156,
+    id: 183,
     name: "Cotton Sheep",
     image: "../assets/events/plushie/cotton-sheep.png",
     cardIds: [],
@@ -2640,7 +2640,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Cotton_Sheep_Drop_Rate_Up",
   },
   {
-    id: 157,
+    id: 184,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -2652,7 +2652,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 158,
+    id: 185,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-lsg.png",
     cardIds: [],
@@ -2664,7 +2664,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Rafayel:_Lemurian_Sea_God_Rehearsal",
   },
   {
-    id: 159,
+    id: 186,
     name: "Tiptop Hop",
     image: "../assets/events/tiptop-hop.webp",
     cardIds: [],
@@ -2676,7 +2676,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Tiptop_Hop",
   },
   {
-    id: 160,
+    id: 187,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-kod.png",
     cardIds: [],
@@ -2688,7 +2688,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Xavier:_King_of_Darknight_Rehearsal",
   },
   {
-    id: 161,
+    id: 188,
     name: "Steam Veil",
     image: "../assets/events/steam-veil.webp",
     cardIds: [],
@@ -2700,7 +2700,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Steam_Veil",
   },
   {
-    id: 162,
+    id: 189,
     name: "Memory Growth Bonus Event",
     image: "../assets/events/memory-growth/memory-growth-lingering-lust.png",
     cardIds: [],
@@ -2712,7 +2712,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Lingering_Lust#Memory_Growth_Bonus_Event",
   },
   {
-    id: 163,
+    id: 190,
     name: "Misty Promise",
     image: "../assets/events/misty-promise.webp",
     cardIds: [],
@@ -2724,7 +2724,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Misty_Promise",
   },
   {
-    id: 164,
+    id: 191,
     name: "Toast Express",
     image: "../assets/events/plushie/toast-express.png",
     cardIds: [],
@@ -2736,7 +2736,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Toast_Express_Drop_Rate_Up",
   },
   {
-    id: 165,
+    id: 192,
     name: "Vibrant Prelude",
     image: "../assets/events/vibrant-prelude.webp",
     cardIds: [],
@@ -2748,7 +2748,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Vibrant_Prelude",
   },
   {
-    id: 166,
+    id: 193,
     name: "Fluff Realm",
     image: "../assets/events/fluff-realm.webp",
     cardIds: [],
@@ -2760,7 +2760,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Fluff_Realm",
   },
   {
-    id: 167,
+    id: 194,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -2772,7 +2772,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 168,
+    id: 195,
     name: "Adventure Series",
     image: "../assets/events/kitti-tokens/adventure-series.png",
     cardIds: [],
@@ -2784,7 +2784,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Adventure_Series_Available",
   },
   {
-    id: 169,
+    id: 196,
     name: "Clearsky Daydrift",
     image: "../assets/events/clearsky-daydrift.webp",
     cardIds: [21, 403],
@@ -2796,7 +2796,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Clearsky_Daydrift",
   },
   {
-    id: 170,
+    id: 197,
     name: "Broccoo Bird",
     image: "../assets/events/plushie/brocco-bird.png",
     cardIds: [],
@@ -2808,7 +2808,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Broccoo_Bird_Drop_Rate_Up",
   },
   {
-    id: 171,
+    id: 198,
     name: "Love On Screen",
     image: "../assets/events/love-on-screen.webp",
     cardIds: [],
@@ -2820,7 +2820,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Love_On_Screen",
   },
   {
-    id: 172,
+    id: 199,
     name: "Memory Growth Bonus Event",
     image:
       "../assets/events/memory-growth/memory-growth-once-upon-a-frame.webp",
@@ -2833,7 +2833,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Once_Upon_a_Frame#Memory_Growth_Bonus_Event",
   },
   {
-    id: 173,
+    id: 200,
     name: "Picture Perfect Pack",
     image: "../assets/events/picture-perfect-pack.png",
     cardIds: [],
@@ -2845,7 +2845,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Picture_Perfect_Pack",
   },
   {
-    id: 174,
+    id: 201,
     name: "Spirited Fashion",
     image: "../assets/events/spirited-fashion.png",
     cardIds: [],
@@ -2857,7 +2857,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Spirited_Fashion",
   },
   {
-    id: 175,
+    id: 202,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -2869,7 +2869,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 176,
+    id: 203,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-goa.png",
     cardIds: [],
@@ -2881,7 +2881,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Zayne:_God_of_Annihilation_Rehearsal",
   },
   {
-    id: 177,
+    id: 204,
     name: "Cozy Summer",
     image: "../assets/events/cozy-summer.png",
     cardIds: [],
@@ -2893,7 +2893,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Cozy_Summer",
   },
   {
-    id: 178,
+    id: 205,
     name: "Crunchy Raccoon",
     image: "../assets/events/plushie/crunchy-raccoon.png",
     cardIds: [],
@@ -2905,7 +2905,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Crunchy_Raccoon_Drop_Rate_Up",
   },
   {
-    id: 179,
+    id: 206,
     name: "Myth Story Free Unlock",
     image: "../assets/events/myth-free.png",
     cardIds: [],
@@ -2917,7 +2917,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Limited-Time_Myths_Unlock",
   },
   {
-    id: 180,
+    id: 207,
     name: "Illusio",
     image: "../assets/events/illusio.png",
     cardIds: [],
@@ -2929,7 +2929,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Illusio",
   },
   {
-    id: 181,
+    id: 208,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -2941,7 +2941,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 182,
+    id: 209,
     name: "Sport Series",
     image: "../assets/events/kitti-tokens/sport-series.png",
     cardIds: [],
@@ -2953,7 +2953,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Sport_Series_Available",
   },
   {
-    id: 183,
+    id: 210,
     name: "Wobble Berry",
     image: "../assets/events/plushie/wooble-berry.png",
     cardIds: [],
@@ -2965,7 +2965,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Wobble_Berry_Drop_Rate_Up",
   },
   {
-    id: 184,
+    id: 211,
     name: "Cuddly Factory",
     image: "../assets/events/cuddly-factory.webp",
     cardIds: [],
@@ -2977,7 +2977,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Cuddly_Factory",
   },
   {
-    id: 185,
+    id: 212,
     name: "Skyvault Afar",
     image: "../assets/events/skyvault-afar.png",
     cardIds: [414, 416],
@@ -2989,7 +2989,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Skyvault_Afar",
   },
   {
-    id: 186,
+    id: 213,
     name: "Radiant Horizons",
     image: "../assets/events/radiant-horizons.webp",
     cardIds: [],
@@ -3001,7 +3001,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Radiant_Horizons",
   },
   {
-    id: 187,
+    id: 214,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-vmg.png",
     cardIds: [415],
@@ -3013,7 +3013,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Rafayel:_Vermilion_Martial_God_Rehearsal",
   },
   {
-    id: 188,
+    id: 215,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -3025,7 +3025,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 189,
+    id: 216,
     name: "Dawnlit Path",
     image: "../assets/events/dawnlit-path.webp",
     cardIds: [216, 421],
@@ -3037,7 +3037,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Dawnlit_Path",
   },
   {
-    id: 190,
+    id: 217,
     name: "Stylish Corn",
     image: "../assets/events/plushie/stylish-corn.png",
     cardIds: [],
@@ -3049,7 +3049,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Stylish_Corn_Drop_Rate_Up",
   },
   {
-    id: 191,
+    id: 218,
     name: "Shared Bloom",
     image: "../assets/events/shared-bloom.png",
     cardIds: [],
@@ -3061,7 +3061,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Shared_Bloom",
   },
   {
-    id: 192,
+    id: 219,
     name: "Companion Rehearsal",
     image:
       "../assets/events/companion-rehearsal/companion-rehearsal-silverwing-fiend.png",
@@ -3074,7 +3074,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Sylus:_Silverwing_Fiend_Rehearsal",
   },
   {
-    id: 193,
+    id: 220,
     name: "Voyage Anew",
     image: "../assets/events/voyage-anew.png",
     cardIds: [422],
@@ -3086,7 +3086,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Voyage_Anew",
   },
   {
-    id: 194,
+    id: 221,
     name: "Fragrant Sachets",
     image: "../assets/events/fragrant-sachets.png",
     cardIds: [],
@@ -3098,7 +3098,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Fragrant_Sachets",
   },
   {
-    id: 195,
+    id: 222,
     name: "Blooming Osmanthus",
     image: "../assets/events/blooming-osmantus.png",
     cardIds: [],
@@ -3110,7 +3110,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Blooming_Osmanthus",
   },
   {
-    id: 196,
+    id: 223,
     name: "Devoted Banquet",
     image: "../assets/events/devoted-banquet.png",
     cardIds: [],
@@ -3122,7 +3122,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/A_Call_From_Him",
   },
   {
-    id: 197,
+    id: 224,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -3134,7 +3134,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 198,
+    id: 225,
     name: "Illusio",
     image: "../assets/events/illusio.png",
     cardIds: [],
@@ -3146,7 +3146,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Illusio",
   },
   {
-    id: 199,
+    id: 226,
     name: "Refined Revelry",
     image: "../assets/events/refined-revelry.webp",
     cardIds: [],
@@ -3158,7 +3158,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Refined_Revelry",
   },
   {
-    id: 200,
+    id: 227,
     name: "Gracious Treasure",
     image: "../assets/events/gracious-treasure.png",
     cardIds: [],
@@ -3170,7 +3170,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Gracious_Treasure",
   },
   {
-    id: 201,
+    id: 228,
     name: "Moonlit Reserve",
     image: "../assets/events/moonlit-reserve.webp",
     cardIds: [],
@@ -3182,7 +3182,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Moonlit_Reserve",
   },
   {
-    id: 202,
+    id: 229,
     name: "Memory Growth Bonus Event",
     image:
       "../assets/events/memory-growth/memory-growth-a-night-that-never-ends.webp",
@@ -3195,7 +3195,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/A_Night_That_Never_Ends#Memory_Growth_Bonus_Event",
   },
   {
-    id: 203,
+    id: 230,
     name: "Sweet Pancake",
     image: "../assets/events/plushie/sweet-pancake.png",
     cardIds: [],
@@ -3207,7 +3207,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Sweet_Pancake_Drop_Rate_Up",
   },
   {
-    id: 204,
+    id: 231,
     name: "Sleepwear Series",
     image: "../assets/events/kitti-tokens/sleppwear-series.png",
     cardIds: [],
@@ -3219,7 +3219,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Sleepwear_Series_Available",
   },
   {
-    id: 205,
+    id: 232,
     name: "Flicker of Wishes",
     image: "../assets/events/flicker-of-wishes.png",
     cardIds: [122, 430],
@@ -3231,7 +3231,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Flicker_of_Wishes",
   },
   {
-    id: 206,
+    id: 233,
     name: "Rendered Real",
     image: "../assets/events/blade-runner-event.png",
     cardIds: [],
@@ -3243,7 +3243,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Rendered_Real",
   },
   {
-    id: 207,
+    id: 234,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -3255,7 +3255,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 208,
+    id: 235,
     name: "Red Bean Shark",
     image: "../assets/events/plushie/baby-shark-plushie.png",
     cardIds: [],
@@ -3267,7 +3267,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Red_Bean_Shark_Drop_Rate_Up",
   },
   {
-    id: 209,
+    id: 236,
     name: "Plush Rush",
     image: "../assets/events/plush-rush.png",
     cardIds: [],
@@ -3279,7 +3279,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Plush_Rush",
   },
   {
-    id: 210,
+    id: 237,
     name: "Sensory Splendor",
     image: "../assets/events/sensory-splendor.webp",
     cardIds: [],
@@ -3291,7 +3291,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Sensory_Splendor",
   },
   {
-    id: 211,
+    id: 238,
     name: "Memory Growth Bonus Event",
     image: "../assets/events/memory-growth/memory-growth-rebooting-dreams.webp",
     cardIds: [],
@@ -3303,7 +3303,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Rebooting_Dreams#Memory_Growth_Bonus_Event",
   },
   {
-    id: 212,
+    id: 239,
     name: "Glitchtopia",
     image: "../assets/events/glitchtopia.webp",
     cardIds: [],
@@ -3315,7 +3315,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Glitchtopia",
   },
   {
-    id: 213,
+    id: 240,
     name: "Heart Wave Promise",
     image: "../assets/events/heart-wave-promise.webp",
     cardIds: [],
@@ -3327,7 +3327,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Heart_Wave_Promise",
   },
   {
-    id: 214,
+    id: 241,
     name: "Illusio",
     image: "../assets/events/illusio.png",
     cardIds: [],
@@ -3339,7 +3339,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Illusio",
   },
   {
-    id: 215,
+    id: 242,
     name: "Double Drop of Bounty Hunt",
     image: "../assets/events/bounty-hunt.png",
     cardIds: [],
@@ -3351,7 +3351,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Bounty_Hunt",
   },
   {
-    id: 216,
+    id: 243,
     name: "Spring Hamster",
     image: "../assets/events/plushie/spring-hamster.png",
     cardIds: [],
@@ -3364,7 +3364,7 @@ export const eventsData = [
     text: "New plushie",
   },
   {
-    id: 217,
+    id: 244,
     name: "Peril Forth",
     image: "../assets/events/peril-forth.png",
     cardIds: [439],
@@ -3377,7 +3377,7 @@ export const eventsData = [
     text: "Branch event",
   },
   {
-    id: 218,
+    id: 245,
     name: "Travel Series",
     image: "../assets/events/kitti-tokens/travel-series.png",
     cardIds: [],
@@ -3390,7 +3390,7 @@ export const eventsData = [
     text: "New meow badges: Pawyage collection",
   },
   {
-    id: 219,
+    id: 246,
     name: "Warmth Entwined",
     image: "../assets/events/warmth-entwined.png",
     cardIds: [],
@@ -3403,7 +3403,7 @@ export const eventsData = [
     text: "New clothes in the store",
   },
   {
-    id: 220,
+    id: 247,
     name: "Starry Aegis",
     image: "../assets/events/starry-aegis.png",
     cardIds: [441, 443],
@@ -3416,7 +3416,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Starry_Aegis",
   },
   {
-    id: 221,
+    id: 248,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-koe.png",
     cardIds: [442],
@@ -3428,7 +3428,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Xavier:_King_of_Elvenlume_Rehearsal",
   },
   {
-    id: 222,
+    id: 249,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -3440,7 +3440,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 223,
+    id: 250,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/ghosts-final-march.png",
     cardIds: [],

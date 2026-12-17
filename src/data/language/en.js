@@ -770,6 +770,7 @@ export const en = {
     Banners: {
       allBanners: "All banners",
       allPromises: "All Promises",
+      allEvents: "All Events",
       calendar: "Calendar",
     },
     CalendarPage: {
