@@ -431,7 +431,7 @@ export const eventsData = [
     active: true,
     type: "heartfelt-gift",
     text: `During the event, you can check in for a certain number of days to claim the new 5-Star Memory [Sylus: Hushed Floratale], [Diamond 2,000, Empyrean Wish 10, Chocolate 5,000, Stamina 2,000], and enhancement materials—all for FREE!`,
-    link: "",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Heartfelt_Gift_(Sylus:_Hushed_Floratale)",
   },
   {
     id: 26,
@@ -3416,7 +3416,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Starry_Aegis",
   },
   {
-    id: 222,
+    id: 221,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/companion-rehearsal-koe.png",
     cardIds: [442],
@@ -3428,7 +3428,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Xavier:_King_of_Elvenlume_Rehearsal",
   },
   {
-    id: 34,
+    id: 222,
     name: "Double Drop of Protocore",
     image: "../assets/events/double-protocore.png",
     cardIds: [],
@@ -3440,7 +3440,7 @@ export const eventsData = [
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
   {
-    id: 154,
+    id: 223,
     name: "Companion Rehearsal",
     image: "../assets/events/companion-rehearsal/ghosts-final-march.png",
     cardIds: [],

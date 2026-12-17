@@ -1148,7 +1148,7 @@ export const bannersDataFull = [
     type: "solo",
   },
   {
-    id: 70,
+    id: 104,
     name: "Ghosts' Final March",
     image: "../assets/banners/ghosts-final-march.png",
     cardIds: [28, 27],
