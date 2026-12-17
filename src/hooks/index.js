@@ -9,9 +9,6 @@ export { sortTableData } from "./tableSort.js";
 export { useTableSort } from "./useTableSort.js";
 export { useExcludedCards } from "./useExcludedCards.jsx";
 export { notifyActiveAccountChanged, useActiveAccount, notifySlotUpdated } from "./useActiveAccount.js";
-export { getBannerColorMap } from "./banners-hooks/useBannerColorMap.js";
-export { useCalendarNavigation } from "./banners-hooks/useCalendarNavigation.js";
-export { usePredictEditing } from "./banners-hooks/usePredictEditing.js";
 export { useCalculatorState } from "./calculators-hooks/useCalculatorState.js";
 export { useCompanionData } from "./useLocalizedData.js";
 
@@ -34,3 +31,11 @@ export { useProtocoreSort } from "./filter-protocores/useProtocoreSort.js";
 export { useResources } from "./my-resources-hooks/useResources.js";
 export { useNumberInput } from "./my-resources-hooks/useNumberInput.js";
 export { useTotals } from "./my-resources-hooks/useTotals.js";
+
+//banners-hooks
+export { getBannerColorMap } from "./banners-hooks/useBannerColorMap.js";
+export { useCalendarNavigation } from "./banners-hooks/useCalendarNavigation.js";
+export { usePredictEditing } from "./banners-hooks/usePredictEditing.js";
+export { useBannersVisibleTypes } from "./banners-hooks/useBannersVisibleTypes.js";
+export { useBannersVisibleTypesFilter } from "./banners-hooks/useBannersVisibleTypesFilter.js";
+export { useBannersPipeline } from "./banners-hooks/useBannersPipeline";

@@ -11,19 +11,24 @@ import {
   useBannersFilter,
   useBannersSearch,
   useBannersSort,
+  useBannersVisibleTypes,
+  useBannersPipeline,
 } from "@hooks";
 import { useTranslation } from "react-i18next";
+
+const STORAGE_PREFIX = "banners-list";
 
 function BannerList({
   banners,
   showFilters = false,
   onSelect = null,
   source = null,
+  hideTypeSelect = true,
 }) {
   const [selectedBanner, setSelectedBanner] = useState(null);
   const memoriesModalRef = useRef();
   const filterModalRef = useRef();
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
 
   // Хуки для фильтра, поиска и сортировки
   const {
@@ -35,53 +40,50 @@ function BannerList({
     clearFilters,
     clearAll,
     filterBanners,
-  } = useBannersFilter("banners");
+  } = useBannersFilter(STORAGE_PREFIX);
 
-  const { searchQuery, onSearch, clearSearch } = useBannersSearch("banners");
+  const { searchQuery, onSearch, clearSearch } =
+    useBannersSearch(STORAGE_PREFIX);
 
   const { sortCriteria, handleSortChange, clearSorting, sortBanners } =
-    useBannersSort("banners");
+    useBannersSort(STORAGE_PREFIX);
 
-  // Полный сброс всех настроек
+  const [visibleTypes, setVisibleTypes] = useBannersVisibleTypes(
+    STORAGE_PREFIX,
+    [],
+  );
+
+  // Проставляем source всем баннерам, если он передан пропом.
+  // Это нужно, чтобы SPECIAL_GROUPS["events-cards"] (проверяет banner.source === "events")
+  // корректно работал на странице all-events, где eventsData приходят без source.
+  const normalizedBanners = useMemo(() => {
+    if (!source) return banners;
+    if (!banners) return banners;
+    return banners.map((b) => ({ ...b, source }));
+  }, [banners, source]);
+
+  const processedBanners = useBannersPipeline({
+    banners: normalizedBanners,
+    visibleTypes,
+    filterBanners,
+    searchQuery,
+    sortBanners,
+    emptyWhenNoTypes: false,
+  });
+
   const resetAllSettings = () => {
     clearAll();
     clearSearch();
     clearSorting();
+    setVisibleTypes([]);
     if (filterModalRef.current) {
       filterModalRef.current.clearAll();
     }
   };
 
-  // Обрабатываем данные: фильтр → поиск → сортировка
-  const processedBanners = useMemo(() => {
-    if (!banners || banners.length === 0) return [];
-
-    let result = banners;
-
-    // 1. Фильтрация
-    result = filterBanners(result);
-
-    // 2. Поиск (по названию баннера + слово "rerun")
-    if (searchQuery.trim()) {
-      const query = searchQuery.toLowerCase().trim();
-      result = result.filter((banner) => {
-        const nameMatch = banner.name.toLowerCase().includes(query);
-        // Поиск по слову "rerun" (в т.ч. "(Rerun)" в отображении)
-        const rerunMatch = query === "rerun" && banner.rerun === true;
-        return nameMatch || rerunMatch;
-      });
-    }
-
-    // 3. Сортировка
-    result = sortBanners(result);
-
-    return result;
-  }, [banners, filterBanners, searchQuery, sortBanners]);
-
-  // ОДНА функция показа модалки / выбора баннера
   const showMemoriesModal = (banner) => {
     if (onSelect) {
-      onSelect(banner); // <-- Если передан onSelect, возвращаем баннер
+      onSelect(banner);
       return;
     }
     setSelectedBanner(banner);
@@ -104,17 +106,22 @@ function BannerList({
           clearFilters={clearFilters}
           filterModalRef={filterModalRef}
           resetAllSettings={resetAllSettings}
-          storagePrefix="banners"
+          storagePrefix={STORAGE_PREFIX}
+          hideTypeSelect={hideTypeSelect}
+          visibleTypes={visibleTypes}
+          setVisibleTypes={setVisibleTypes}
         />
       )}
 
-      {(!banners || banners.length === 0) && (
+      {(!normalizedBanners || normalizedBanners.length === 0) && (
         <div className={styles.noBanners}> {t("BannerList.noBanners")}</div>
       )}
 
-      {banners && banners.length > 0 && processedBanners.length === 0 && (
-        <div className={styles.noBanners}>{t("BannerList.noMatch")}</div>
-      )}
+      {normalizedBanners &&
+        normalizedBanners.length > 0 &&
+        processedBanners.length === 0 && (
+          <div className={styles.noBanners}>{t("BannerList.noMatch")}</div>
+        )}
 
       <div className={styles.bannersGrid}>
         {processedBanners.map((banner) => (

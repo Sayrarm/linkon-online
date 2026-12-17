@@ -1,42 +1,38 @@
-import {useEffect, useMemo, useRef, useState} from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import styles from "./Banners.module.css";
+import { bannersDataFull, battlePassData, eventsData } from "@data";
+import { AsideList, BannersCalendar, FilterSortBarBanners } from "@components";
 import {
-    BANNER_TYPE_GROUPS,
-    SPECIAL_GROUPS,
-    bannersDataFull,
-    battlePassData,
-    eventsData
-} from "@data";
-import {
-    AsideList,
-    BannersCalendar,
-    FilterSortBarBanners,
-} from "@components";
-import { useBannersFilter, useBannersSearch } from "@hooks";
+  useBannersFilter,
+  useBannersSearch,
+  useBannersVisibleTypes,
+  useBannersPipeline,
+} from "@hooks";
 import { useTranslation } from "react-i18next";
 import {
   addPredict,
   clearPredicts,
-  getBannerVisibleTypes,
   getPredicts,
   getShowPredicts,
   getShowSpecialDays,
   removePredict,
-  saveBannerVisibleTypes,
   saveShowSpecialDays,
 } from "@localstorage";
 
+const STORAGE_PREFIX = "banners";
+
 function CalendarPage() {
   const filterModalRef = useRef();
-  const [editMode, setEditMode] = useState(false); // Режим редактирования
+  const [editMode, setEditMode] = useState(false);
   const DEFAULT_VISIBLE_TYPES = ["banner"];
   const [predicts, setPredicts] = useState(() => getPredicts());
   const [showPredicts, setShowPredicts] = useState(getShowPredicts);
-  const [visibleTypes, setVisibleTypes] = useState(
-    () => getBannerVisibleTypes("banners"), // initial — из storage
+  const [visibleTypes, setVisibleTypes] = useBannersVisibleTypes(
+    STORAGE_PREFIX,
+    DEFAULT_VISIBLE_TYPES,
   );
   const [showSpecialDays, setShowSpecialDays] = useState(() =>
-    getShowSpecialDays("banners"),
+    getShowSpecialDays(STORAGE_PREFIX),
   );
   const { t } = useTranslation();
 
@@ -50,9 +46,10 @@ function CalendarPage() {
     clearFilters,
     clearAll,
     filterBanners,
-  } = useBannersFilter("banners");
+  } = useBannersFilter(STORAGE_PREFIX);
 
-  const { searchQuery, onSearch, clearSearch } = useBannersSearch("banners");
+  const { searchQuery, onSearch, clearSearch } =
+    useBannersSearch(STORAGE_PREFIX);
 
   // Перечитываем предикты при монтировании/возврате на страницу,
   // если их меняют где-то ещё (не обязательно, если только здесь)
@@ -60,14 +57,8 @@ function CalendarPage() {
     setPredicts(getPredicts());
   }, []);
 
-  // сохраняем при каждом изменении
   useEffect(() => {
-    console.log("visibleTypes changed:", visibleTypes);
-    saveBannerVisibleTypes("banners", visibleTypes);
-  }, [visibleTypes]);
-
-  useEffect(() => {
-    saveShowSpecialDays("banners", showSpecialDays);
+    saveShowSpecialDays(STORAGE_PREFIX, showSpecialDays);
   }, [showSpecialDays]);
 
   // 2. Функция полного сброса (без clearSorting)
@@ -115,47 +106,14 @@ function CalendarPage() {
     return base;
   }, [battlePassAsBanners, eventsAsBanners, predicts, showPredicts]);
 
-  // 3. Применяем только фильтры и поиск
-  const processedBanners = useMemo(() => {
-    let result = allBanners;
-
-    if (visibleTypes.length > 0) {
-      // 1. Обычные группы — по type
-      const allowedTypes = new Set(
-        visibleTypes
-          .filter((g) => BANNER_TYPE_GROUPS[g])
-          .flatMap((g) => BANNER_TYPE_GROUPS[g]),
-      );
-
-      // 2. Спец-группы — по предикату
-      const specialPredicates = visibleTypes
-        .filter((g) => SPECIAL_GROUPS[g])
-        .map((g) => SPECIAL_GROUPS[g]);
-
-      result = result.filter((banner) => {
-        const byType = allowedTypes.has(banner.type);
-        const bySpecial = specialPredicates.some((fn) => fn(banner));
-        return byType || bySpecial;
-      });
-    } else {
-      return [];
-    }
-
-    // фильтрация (useBannersFilter)
-    result = filterBanners(result);
-
-    // поиск
-    if (searchQuery.trim()) {
-      const query = searchQuery.toLowerCase().trim();
-      result = result.filter((banner) => {
-        const nameMatch = banner.name.toLowerCase().includes(query);
-        const rerunMatch = query === "rerun" && banner.rerun === true;
-        return nameMatch || rerunMatch;
-      });
-    }
-
-    return result;
-  }, [allBanners, visibleTypes, filterBanners, searchQuery]);
+  const processedBanners = useBannersPipeline({
+    banners: allBanners,
+    visibleTypes,
+    filterBanners,
+    searchQuery,
+    sortBanners: null,
+    emptyWhenNoTypes: true,
+  });
 
   const items = [
     {
@@ -206,7 +164,6 @@ function CalendarPage() {
           sortCriteria={[]}
           handleSortChange={() => {}}
           clearSorting={() => {}}
-
           selectedChar={selectedChar}
           setSelectedChar={setSelectedChar}
           isModalOpen={isModalOpen}
@@ -216,7 +173,7 @@ function CalendarPage() {
           filterModalRef={filterModalRef}
           resetAllSettings={resetAllSettings}
           hideSort={true}
-          storagePrefix="banners"
+          storagePrefix={STORAGE_PREFIX}
           hideTypeSelect={false}
           visibleTypes={visibleTypes}
           setVisibleTypes={setVisibleTypes}

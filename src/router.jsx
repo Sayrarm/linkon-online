@@ -76,6 +76,7 @@ export const router = createBrowserRouter(
                   banners={eventsData}
                   showFilters={true}
                   source="events"
+                  hideTypeSelect={false}
                 />
               ),
             },
