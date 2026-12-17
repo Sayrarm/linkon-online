@@ -1133,7 +1133,7 @@ export const bannersDataFull = [
     startDate: "2026-12-03T05:00:00",
     endDate: "2026-12-17T04:59:59",
     rerun: false,
-    active: true,
+    active: false,
     type: "myth",
   },
   {
@@ -1144,7 +1144,7 @@ export const bannersDataFull = [
     startDate: "2026-12-10T05:00:00",
     endDate: "2026-12-17T04:59:59",
     rerun: true,
-    active: true,
+    active: false,
     type: "solo",
   },
   {
