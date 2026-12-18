@@ -2606,7 +2606,8 @@ export const eventsData = [
   {
     id: 181,
     name: "Companion Rehearsal",
-    image: "../assets/events/companion-rehearsal/ghosts-final-march.png",
+    image:
+      "../assets/events/companion-rehearsal/companion-rehearsal-netherlord.png",
     cardIds: [8],
     startDate: "2026-03-28T05:00:00",
     endDate: "2026-04-11T04:59:59",
@@ -3442,7 +3443,8 @@ export const eventsData = [
   {
     id: 250,
     name: "Companion Rehearsal",
-    image: "../assets/events/companion-rehearsal/ghosts-final-march.png",
+    image:
+      "../assets/events/companion-rehearsal/companion-rehearsal-netherlord.png",
     cardIds: [],
     startDate: "2026-12-18T05:00:00",
     endDate: "2026-12-25T04:59:59",
