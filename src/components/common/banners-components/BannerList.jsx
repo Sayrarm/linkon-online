@@ -24,6 +24,7 @@ function BannerList({
   onSelect = null,
   source = null,
   hideTypeSelect = true,
+  hiddenTypeOptions = [],
 }) {
   const [selectedBanner, setSelectedBanner] = useState(null);
   const memoriesModalRef = useRef();
@@ -53,9 +54,10 @@ function BannerList({
     [],
   );
 
-  // Проставляем source всем баннерам, если он передан пропом.
-  // Это нужно, чтобы SPECIAL_GROUPS["events-cards"] (проверяет banner.source === "events")
-  // корректно работал на странице all-events, где eventsData приходят без source.
+  // Если селект типов скрыт — не используем visibleTypes для фильтрации,
+  // чтобы дефолт "banner" из localStorage не скрывал все баннеры.
+  const effectiveVisibleTypes = hideTypeSelect ? [] : visibleTypes;
+
   const normalizedBanners = useMemo(() => {
     if (!source) return banners;
     if (!banners) return banners;
@@ -64,7 +66,7 @@ function BannerList({
 
   const processedBanners = useBannersPipeline({
     banners: normalizedBanners,
-    visibleTypes,
+    visibleTypes: effectiveVisibleTypes,
     filterBanners,
     searchQuery,
     sortBanners,
@@ -108,8 +110,9 @@ function BannerList({
           resetAllSettings={resetAllSettings}
           storagePrefix={STORAGE_PREFIX}
           hideTypeSelect={hideTypeSelect}
-          visibleTypes={visibleTypes}
+          visibleTypes={effectiveVisibleTypes}
           setVisibleTypes={setVisibleTypes}
+          hiddenTypeOptions={hiddenTypeOptions}
         />
       )}
 

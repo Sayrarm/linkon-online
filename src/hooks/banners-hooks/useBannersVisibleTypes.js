@@ -6,7 +6,7 @@ export function useBannersVisibleTypes(
   defaultTypes = [],
 ) {
   const [visibleTypes, setVisibleTypes] = useState(() => {
-    const stored = getBannerVisibleTypes(storagePrefix);
+    const stored = getBannerVisibleTypes(storagePrefix, defaultTypes);
     return stored ?? defaultTypes;
   });
 

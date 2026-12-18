@@ -58,21 +58,24 @@ export const getShowPredicts = () => {
 };
 
 export const saveShowPredicts = (value) => {
-    try {
-        localStorage.setItem(SHOW_PREDICTS_KEY, String(value));
-    } catch (e) {
-        console.error("Failed to save showPredicts", e);
-    }
+  try {
+    localStorage.setItem(SHOW_PREDICTS_KEY, String(value));
+  } catch (e) {
+    console.error("Failed to save showPredicts", e);
+  }
 };
 
-export const getBannerVisibleTypes = (prefix = "") => {
-    const key = prefix ? `${prefix}_visible_types` : "banners_visible_types";
-    return get(key, ["banner"]);   // по умолчанию — показываем баннер
+export const getBannerVisibleTypes = (
+  prefix = "",
+  defaultValue = ["banner"],
+) => {
+  const key = prefix ? `${prefix}_visible_types` : "banners_visible_types";
+  return get(key, defaultValue);
 };
 
 export const saveBannerVisibleTypes = (prefix = "", value) => {
-    const key = prefix ? `${prefix}_visible_types` : "banners_visible_types";
-    return set(key, value);
+  const key = prefix ? `${prefix}_visible_types` : "banners_visible_types";
+  return set(key, value);
 };
 
 export const getShowSpecialDays = (prefix = "") => {
