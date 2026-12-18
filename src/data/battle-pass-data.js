@@ -8,7 +8,8 @@ export const battlePassData = [
     endDate: "2024-03-16T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Rafayel:_Homecoming_Sonata)",
   },
   {
     id: 2,
@@ -19,7 +20,8 @@ export const battlePassData = [
     endDate: "2024-05-14T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Xavier:_Succumb)",
   },
   {
     id: 3,
@@ -30,7 +32,8 @@ export const battlePassData = [
     endDate: "2024-07-11T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Zayne:_Heartstring_Healer)",
   },
   {
     id: 4,
@@ -41,7 +44,8 @@ export const battlePassData = [
     endDate: "2024-09-11T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Rafayel:_Tipsy,_Sylus:_No_Way_Out)",
   },
   {
     id: 5,
@@ -52,7 +56,8 @@ export const battlePassData = [
     endDate: "2024-11-11T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Xavier:_Winter%27s_Sun,_Zayne:_Dream_Revisited)",
   },
   {
     id: 6,
@@ -63,7 +68,8 @@ export const battlePassData = [
     endDate: "2025-01-09T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Rafayel:_Scarlet_Invitation,_Sylus:_Searing_Touch)",
   },
   {
     id: 7,
@@ -74,7 +80,8 @@ export const battlePassData = [
     endDate: "2025-03-09T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Xavier:_Love_Syndrome,_Zayne:_Steamy_Proximity)",
   },
   {
     id: 8,
@@ -85,7 +92,8 @@ export const battlePassData = [
     endDate: "2025-05-06T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Xavier:_Sweetness_Pursuit,_Caleb:_Deceptive_Solitude)",
   },
   {
     id: 9,
@@ -96,7 +104,8 @@ export const battlePassData = [
     endDate: "2025-07-03T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Rafayel:_Banquet_Ablaze,_Sylus:_Freefall_Gambit)",
   },
   {
     id: 10,
@@ -107,7 +116,8 @@ export const battlePassData = [
     endDate: "2025-08-30T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Xavier:_Nocturnal_Hunt,_Zayne:_Morning_Drift)",
   },
   {
     id: 101,
@@ -118,7 +128,8 @@ export const battlePassData = [
     endDate: "2025-08-31T04:59:59",
     rerun: true,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise#Season_1,_2_&_3",
   },
   {
     id: 11,
@@ -129,7 +140,8 @@ export const battlePassData = [
     endDate: "2025-10-28T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Sylus:_Shared_Bliss,_Caleb:_Burnline)",
   },
   {
     id: 12,
@@ -140,7 +152,8 @@ export const battlePassData = [
     endDate: "2025-12-26T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Zayne:_Holding_Autumn,_Rafayel:_Sunlit_Raindrops)",
   },
   {
     id: 13,
@@ -151,7 +164,8 @@ export const battlePassData = [
     endDate: "2026-02-27T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Xavier:_Firelit_Embrace,_Caleb:_Held_Orchard)",
   },
   {
     id: 14,
@@ -162,7 +176,8 @@ export const battlePassData = [
     endDate: "2026-04-28T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Zayne:_Chasing_Silhouettes,_Sylus:_Rosy_Hues)",
   },
   {
     id: 202,
@@ -173,7 +188,8 @@ export const battlePassData = [
     endDate: "2026-04-03T04:59:59",
     rerun: true,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise#Seasons_4_&_5",
   },
   {
     id: 15,
@@ -184,7 +200,8 @@ export const battlePassData = [
     endDate: "2026-06-27T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Rafayel:_Trueheart_Flip,_Caleb:_Spotlit_Gaze)",
   },
   {
     id: 16,
@@ -195,7 +212,8 @@ export const battlePassData = [
     endDate: "2026-08-23T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Xavier:_Beachside_Victory,_Zayne:_Your_Voice)",
   },
   {
     id: 303,
@@ -206,7 +224,8 @@ export const battlePassData = [
     endDate: "2026-08-02T04:59:59",
     rerun: true,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise#Seasons_6_&_7",
   },
   {
     id: 17,
@@ -217,7 +236,8 @@ export const battlePassData = [
     endDate: "2026-10-21T04:59:59",
     rerun: false,
     active: false,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Rafayel:_Sunny_Swing,_Sylus:_Tipping_Point)",
   },
   {
     id: 18,
@@ -228,6 +248,7 @@ export const battlePassData = [
     endDate: "2026-12-18T04:59:59",
     rerun: false,
     active: true,
-    type: 'promise',
+    type: "promise",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Promise_(Xavier:_Favored_Exception,_Caleb:_Glistening_Intent)",
   },
 ];
