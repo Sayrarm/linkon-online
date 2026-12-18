@@ -845,7 +845,7 @@ export const eventsData = [
   {
     id: 35,
     name: "Cuddly Llama",
-    image: "../assets/events/plushie/diving-dolphin.png",
+    image: "../assets/events/plushie/cuddly-llama.webp",
     cardIds: [],
     startDate: "2024-09-02T05:00:00",
     endDate: "2024-09-15T04:59:59",
@@ -1954,7 +1954,7 @@ export const eventsData = [
   {
     id: 127,
     name: "Autumn Series",
-    image: "../assets/events/kitti-tokens/summer-series.png",
+    image: "../assets/events/kitti-tokens/autumn_series.png",
     cardIds: [],
     startDate: "2025-09-15T05:00:00",
     endDate: "2025-10-05T04:59:59",
