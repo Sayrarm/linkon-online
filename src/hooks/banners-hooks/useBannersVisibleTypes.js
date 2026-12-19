@@ -1,18 +1,25 @@
-import { useEffect, useState } from "react";
+import { useState, useCallback } from "react";
 import { getBannerVisibleTypes, saveBannerVisibleTypes } from "@localstorage";
 
 export function useBannersVisibleTypes(
   storagePrefix = "banners",
   defaultTypes = [],
 ) {
-  const [visibleTypes, setVisibleTypes] = useState(() => {
+  const [visibleTypes, setVisibleTypesState] = useState(() => {
     const stored = getBannerVisibleTypes(storagePrefix, defaultTypes);
     return stored ?? defaultTypes;
   });
 
-  useEffect(() => {
-    saveBannerVisibleTypes(storagePrefix, visibleTypes);
-  }, [storagePrefix, visibleTypes]);
+  const setVisibleTypes = useCallback(
+    (value) => {
+      setVisibleTypesState((prev) => {
+        const next = typeof value === "function" ? value(prev) : value;
+        saveBannerVisibleTypes(storagePrefix, next);
+        return next;
+      });
+    },
+    [storagePrefix],
+  );
 
   return [visibleTypes, setVisibleTypes];
 }

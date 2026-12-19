@@ -60,13 +60,21 @@ export const router = createBrowserRouter(
             {
               path: "all-banners",
               element: (
-                <BannerList banners={bannersDataFull} showFilters={true} />
+                <BannerList
+                  banners={bannersDataFull}
+                  showFilters={true}
+                  storagePrefix="banners-all"
+                />
               ),
             },
             {
               path: "all-promises",
               element: (
-                <BannerList banners={battlePassData} showFilters={true} />
+                <BannerList
+                  banners={battlePassData}
+                  showFilters={true}
+                  storagePrefix="banners-promises"
+                />
               ),
             },
             {
@@ -78,6 +86,7 @@ export const router = createBrowserRouter(
                   source="events"
                   hideTypeSelect={false}
                   hiddenTypeOptions={["banner", "promise"]}
+                  storagePrefix="banners-events"
                 />
               ),
             },

@@ -1,11 +1,11 @@
-import { useEffect, useState, useCallback } from "react";
+import { useState, useCallback } from "react";
 import {
-    getBannerSelectedChar,
-    saveBannerSelectedChar,
-    getBannerFilters,
-    saveBannerFilters,
-    getDefaultBannerFilters,
-    clearAllBannerFilters,
+  getBannerSelectedChar,
+  saveBannerSelectedChar,
+  getBannerFilters,
+  saveBannerFilters,
+  getDefaultBannerFilters,
+  clearAllBannerFilters,
 } from "@localstorage";
 import { memoriesData } from "@data";
 
@@ -16,115 +16,98 @@ const getBannerCharacters = (banner) => {
   // 1. Персонаж из cardIds (как было)
   banner.cardIds?.forEach((cardId) => {
     const memory = memoriesData.find((m) => m.id === cardId);
-    if (memory) {
-      chars.add(memory.char);
-    }
+    if (memory) chars.add(memory.char);
   });
-
-  // 2. Кастомный/предикт-баннер: персонаж лежит в customChar
-  if (banner.customChar) {
-    chars.add(banner.customChar);
-  }
-
-  // 3. На всякий случай — если где-то уже есть готовое поле
+  if (banner.customChar) chars.add(banner.customChar);
   if (banner.char) chars.add(banner.char);
   if (Array.isArray(banner.characters)) {
     banner.characters.forEach((c) => c && chars.add(c));
   }
-
   return Array.from(chars);
 };
 
 export const useBannersFilter = (prefix = "") => {
-    // Загружаем начальные значения из localStorage
-    const [selectedChar, setSelectedChar] = useState(() =>
-        getBannerSelectedChar(prefix),
-    );
-    const [isModalOpen, setIsModalOpen] = useState(false);
-    const [filters, setFilters] = useState(() => getBannerFilters(prefix));
+  const [selectedChar, setSelectedCharState] = useState(() =>
+    getBannerSelectedChar(prefix),
+  );
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [filters, setFiltersState] = useState(() => getBannerFilters(prefix));
 
-    // Сохраняем selectedChar в localStorage
-    useEffect(() => {
-        saveBannerSelectedChar(prefix, selectedChar);
-    }, [selectedChar, prefix]);
+  const setSelectedChar = useCallback(
+    (value) => {
+      setSelectedCharState((prev) => {
+        const next = typeof value === "function" ? value(prev) : value;
+        saveBannerSelectedChar(prefix, next);
+        return next;
+      });
+    },
+    [prefix],
+  );
 
-    // Сохраняем filters в localStorage
-    useEffect(() => {
-        saveBannerFilters(prefix, filters);
-    }, [filters, prefix]);
+  const applyFilters = useCallback(
+    (newFilters) => {
+      setFiltersState(newFilters);
+      saveBannerFilters(prefix, newFilters);
+    },
+    [prefix],
+  );
 
-    const applyFilters = useCallback((newFilters) => {
-        setFilters(newFilters);
-    }, []);
+  const clearFilters = useCallback(() => {
+    const defaultFilters = getDefaultBannerFilters();
+    setFiltersState(defaultFilters);
+    saveBannerFilters(prefix, defaultFilters);
+  }, [prefix]);
 
-    const clearFilters = useCallback(() => {
-        const defaultFilters = getDefaultBannerFilters();
-        setFilters(defaultFilters);
-        saveBannerFilters(prefix, defaultFilters);
-    }, [prefix]);
+  const clearAll = useCallback(() => {
+    clearAllBannerFilters(prefix);
+    setSelectedCharState("ALL");
+    setFiltersState(getDefaultBannerFilters());
+  }, [prefix]);
 
-    // Полная очистка всех фильтров (включая localStorage)
-    const clearAll = useCallback(() => {
-        clearAllBannerFilters(prefix);
-        setSelectedChar("ALL");
-        setFilters(getDefaultBannerFilters());
-    }, [prefix]);
+  const filterBanners = useCallback(
+    (banners) => {
+      return banners.filter((banner) => {
+        const bannerChars = getBannerCharacters(banner);
+        const matchesChar =
+          selectedChar === "ALL" ||
+          bannerChars.some(
+            (c) => c.toLowerCase() === selectedChar.toLowerCase(),
+          );
 
-    // Фильтруем баннеры
-    const filterBanners = useCallback(
-        (banners) => {
-            return banners.filter((banner) => {
-                // --- Фильтр по персонажу (кнопки) ---
-                const bannerChars = getBannerCharacters(banner);
-                const matchesChar =
-                    selectedChar === "ALL" ||
-                    bannerChars.some(
-                        (c) => c.toLowerCase() === selectedChar.toLowerCase(),
-                    );
+        const typeFilter = filters.type || [];
+        const matchesType =
+          typeFilter.length === 0 ||
+          (banner.type != null && typeFilter.includes(banner.type));
 
-                // --- Фильтр по типу баннера (standard/multi/myth/solo/birthday) ---
-                // Если type не задан в данных баннера — не отфильтровываем
-                const typeFilter = filters.type || [];
-                const matchesType =
-                    typeFilter.length === 0 ||
-                    (banner.type != null && typeFilter.includes(banner.type));
+        const newRerunFilter = filters.newRerun || [];
+        const matchesNewRerun =
+          newRerunFilter.length === 0 ||
+          (newRerunFilter.includes("new") && banner.rerun === false) ||
+          (newRerunFilter.includes("rerun") && banner.rerun === true);
 
-                // --- Фильтр New/Rerun ---
-                // Массив может содержать "new" и/или "rerun"
-                // Фильтр применяется только если массив не пуст
-                const newRerunFilter = filters.newRerun || [];
-                const matchesNewRerun =
-                    newRerunFilter.length === 0 ||
-                    (newRerunFilter.includes("new") && banner.rerun === false) ||
-                    (newRerunFilter.includes("rerun") && banner.rerun === true);
+        const availabilityFilter = filters.availability || [];
+        const matchesAvailability =
+          availabilityFilter.length === 0 ||
+          (availabilityFilter.includes("active") && banner.active === true) ||
+          (availabilityFilter.includes("inactive") && banner.active === false);
 
-                // --- Фильтр Active/Inactive ---
-                const availabilityFilter = filters.availability || [];
-                const matchesAvailability =
-                    availabilityFilter.length === 0 ||
-                    (availabilityFilter.includes("active") && banner.active === true) ||
-                    (availabilityFilter.includes("inactive") && banner.active === false);
+        return (
+          matchesChar && matchesType && matchesNewRerun && matchesAvailability
+        );
+      });
+    },
+    [selectedChar, filters],
+  );
 
-                return (
-                    matchesChar &&
-                    matchesType &&
-                    matchesNewRerun &&
-                    matchesAvailability
-                );
-            });
-        },
-        [selectedChar, filters],
-    );
-
-    return {
-        selectedChar,
-        setSelectedChar,
-        isModalOpen,
-        setIsModalOpen,
-        filters,
-        applyFilters,
-        clearFilters,
-        clearAll,
-        filterBanners,
-    };
+  return {
+    selectedChar,
+    setSelectedChar,
+    isModalOpen,
+    setIsModalOpen,
+    filters,
+    applyFilters,
+    clearFilters,
+    clearAll,
+    filterBanners,
+  };
 };

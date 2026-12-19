@@ -16,22 +16,30 @@ import {
 } from "@hooks";
 import { useTranslation } from "react-i18next";
 
-const STORAGE_PREFIX = "banners-list";
+const DEFAULT_STORAGE_PREFIX = "banners-list";
 
-function BannerList({
+// Внешний компонент — задаёт key, чтобы при смене префикса всё перемонтировалось
+function BannerList(props) {
+  const { storagePrefix = DEFAULT_STORAGE_PREFIX } = props;
+  return <BannerListInner {...props} key={storagePrefix} />;
+}
+
+function BannerListInner({
   banners,
   showFilters = false,
   onSelect = null,
   source = null,
   hideTypeSelect = true,
   hiddenTypeOptions = [],
+  storagePrefix = DEFAULT_STORAGE_PREFIX, //позволяет разделять localstorage для фильтра-сортировки разных BannerList
 }) {
   const [selectedBanner, setSelectedBanner] = useState(null);
   const memoriesModalRef = useRef();
   const filterModalRef = useRef();
   const { t } = useTranslation();
 
-  // Хуки для фильтра, поиска и сортировки
+  const STORAGE_PREFIX = storagePrefix;
+
   const {
     selectedChar,
     setSelectedChar,
@@ -54,7 +62,6 @@ function BannerList({
     [],
   );
 
-  // Если фильтры не показываются — не применяем сохранённые фильтры/поиск/типы.
   const effectiveVisibleTypes =
     showFilters && !hideTypeSelect ? visibleTypes : [];
   const effectiveFilterBanners = showFilters ? filterBanners : (list) => list;
