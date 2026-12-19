@@ -3453,4 +3453,32 @@ export const eventsData = [
     type: "companion-rehearsal",
     link: "",
   },
+  {
+    id: 251,
+    name: "Betrothal Promise",
+    image: "../assets/events/betrothal-promise.png",
+    cardIds: [],
+    startDate: "2026-12-19T05:00:00",
+    endDate: "2026-12-22T04:59:59",
+    rerun: false,
+    active: true,
+    type: "event",
+    link: "",
+    text: `Appointments for [A Call From Him] will open soon!
+Choose a love interest for Fated Match and celebrate a blessed union with him.
+Make an appointment for his special call, hear his heartfelt confession across a thousand years, and share a promise of lifelong love.`,
+  },
+  {
+    id: 252,
+    name: "Yummy Milk",
+    image: "../assets/events/plushie/yummy-milk.png",
+    cardIds: [],
+    startDate: "2026-12-21T05:00:00",
+    endDate: "2027-01-03T04:59:59",
+    rerun: false,
+    active: true,
+    type: "plushie",
+    link: "",
+    text: "New plushie",
+  },
 ];
