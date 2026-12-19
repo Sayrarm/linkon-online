@@ -109,11 +109,12 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
                     alt={`Heartsand ${type}`}
                     className={styles.smallIcon}
                   />
-                  <span>
-                    {toBottles > 0 && `${toBottles} → Bottle of Wishes: ${type}`}
-                    {toBottles > 0 && toCredits > 0 && " | "}
-                    {toCredits > 0 && `${toCredits} → Credits`}
-                  </span>
+                  {toBottles > 0 && (
+                    <span>
+                      {toBottles} → Bottle of Wishes: {type}
+                    </span>
+                  )}
+                  {toCredits > 0 && <span>{toCredits} → Credits</span>}
                 </div>
               );
             })}
@@ -269,8 +270,8 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
 
             <div className={styles.boxesContainer}>
               {usage ? (
-                // С распределением: показываем, сколько general box пошло на каждый тип
-                <>
+                // С распределением: один контейнер, текст разбит на отдельные span
+                <div className={styles.replaceableItemsCrystalWith}>
                   {usage.box_general.toN > 0 && (
                     <span>{usage.box_general.toN} → Crystals: N</span>
                   )}
@@ -280,7 +281,7 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
                   {usage.box_general.toSR > 0 && (
                     <span>{usage.box_general.toSR} → Crystals: SR</span>
                   )}
-                </>
+                </div>
               ) : (
                 // Без распределения: показываем, сколько можно получить (как раньше)
                 <>

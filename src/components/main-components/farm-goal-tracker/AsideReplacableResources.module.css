@@ -44,6 +44,13 @@
   gap: 5px;
 }
 
+.replaceableItemsCrystalWith {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
 .replaceableItemGeneralBox {
   display: flex;
   flex-direction: column;

@@ -331,4 +331,8 @@
     zoom: 1.0;
   }
 
+  .linkRow {
+    flex-direction: column;
+  }
+
 }
