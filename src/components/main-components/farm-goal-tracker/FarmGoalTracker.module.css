@@ -275,15 +275,34 @@
   flex-direction: column;
 }
 
-.linktoResources {
+.linkRow {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  align-items: center;
+}
+
+.linktoResources,
+.replaceableButton {
   width: max-content;
-  margin-left: auto;
   align-self: flex-end;
   text-decoration: none;
   color: var(--colorText);
   background-color: var(--forSelect);
   box-shadow: var(--box-shadow);
   padding: 5px;
+  transition: 0.2s;
+}
+
+.replaceableButton {
+  border: none;
+  font-family: TikTok Sans, monospace;
+  font-size: 14px;
+}
+
+.linktoResources:hover,
+.replaceableButton:hover {
+  transform: translateY(-2px);
 }
 
 .asideResources {

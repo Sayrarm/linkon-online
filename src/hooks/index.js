@@ -11,6 +11,7 @@ export { useExcludedCards } from "./useExcludedCards.jsx";
 export { notifyActiveAccountChanged, useActiveAccount, notifySlotUpdated } from "./useActiveAccount.js";
 export { useCalculatorState } from "./calculators-hooks/useCalculatorState.js";
 export { useCompanionData } from "./useLocalizedData.js";
+export { useReplaceableResources } from "./useReplaceableResources.js";
 
 //filter banners
 export { useBannersFilter } from "./filter-banners/useBannersFilter.js";

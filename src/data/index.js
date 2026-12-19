@@ -59,6 +59,7 @@ export {
   DEFAULT_DUNGEON_LEVELS,
   DAILY_STAMINA,
 } from "./main-page-data/farmGoalTracker-data/constants-farmgoal.js";
+export { calculateReplaceable } from "./main-page-data/farmGoalTracker-data/replaceable.js";
 export { getDungeonIcon } from "./main-page-data/farmGoalTracker-data/dungeonIcons.js";
 export { getTotalStaminaFromCapsules } from "./main-page-data/farmGoalTracker-data/resources.js";
 export { useGoalActions } from "./main-page-data/farmGoalTracker-data/useGoalActions.js";

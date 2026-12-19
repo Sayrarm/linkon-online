@@ -53,6 +53,8 @@ export const ru = {
       resourcesNeeded: "Ресурсов нужно:",
       remainingToFarm: "Осталось собрать:",
       linktoResources: "Перейти в Мои Ресурсы",
+      useReplaceableOn: "Без заменяемых ресурсов",
+      useReplaceableOff: "С заменяемыми ресурсами",
       titleFarmingSection: "План для фарма:",
       runs: "забегов",
       estimated: "Предполагаемо",

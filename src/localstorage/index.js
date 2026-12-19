@@ -43,6 +43,8 @@ export {
   saveFarmGoals,
   completeFarmGoal,
   deleteFarmGoal,
+  setUseReplaceable,
+  getUseReplaceableMap,
 } from "./calculator-storage.js";
 export { getTheme, saveTheme } from "./theme-storage.js";
 export { getTimezone, saveTimezone } from "./timezone-storage.js";

@@ -79,6 +79,7 @@ export const calculateRemaining = (
   userResources,
   getCrystalCount,
   getHeartCount,
+  replaceable = null,
 ) => {
   const totalExp =
     goal.type === "memory"
@@ -87,10 +88,15 @@ export const calculateRemaining = (
         ? getTotalCoreExp(userResources.coreEnergy)
         : 0;
 
-  const remainingExp = Math.max(0, goal.neededExp - totalExp);
+  const remainingExp = Math.max(
+    0,
+    goal.neededExp - totalExp - (replaceable?.expCovered || 0),
+  );
   const remainingCredits = Math.max(
     0,
-    goal.neededCredits - (userResources.credits || 0),
+    goal.neededCredits -
+      (userResources.credits || 0) -
+      (replaceable?.creditsCovered || 0),
   );
 
   let remainingCrystals = null;
@@ -104,15 +110,21 @@ export const calculateRemaining = (
     remainingCrystals = {
       N: Math.max(
         0,
-        (goal.neededCrystalsN || 0) - getCrystalCount(color, "crystal_n"),
+        (goal.neededCrystalsN || 0) -
+          getCrystalCount(color, "crystal_n") -
+          (replaceable?.crystalsCovered?.N || 0),
       ),
       R: Math.max(
         0,
-        (goal.neededCrystalsR || 0) - getCrystalCount(color, "crystal_r"),
+        (goal.neededCrystalsR || 0) -
+          getCrystalCount(color, "crystal_r") -
+          (replaceable?.crystalsCovered?.R || 0),
       ),
       SR: Math.max(
         0,
-        (goal.neededCrystalsSR || 0) - getCrystalCount(color, "crystal_sr"),
+        (goal.neededCrystalsSR || 0) -
+          getCrystalCount(color, "crystal_sr") -
+          (replaceable?.crystalsCovered?.SR || 0),
       ),
     };
   }

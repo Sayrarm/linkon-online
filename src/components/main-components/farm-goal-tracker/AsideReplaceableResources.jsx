@@ -6,7 +6,7 @@ import { KEYS } from "@localstorage";
 import { AsideList } from "@components";
 import { useTranslation } from "react-i18next";
 
-function AsideReplaceableResources({ goal, remaining }) {
+function AsideReplaceableResources({ goal, remaining, replaceable }) {
   const [heartsandExchange, setHeartsandExchange] = useState(null);
   const [crystalBoxExchange, setCrystalBoxExchange] = useState(null);
   const { t } = useTranslation();
@@ -80,63 +80,106 @@ function AsideReplaceableResources({ goal, remaining }) {
   const asideItems = [];
 
   // Memory Heartsand - только если нужны Bottles или Credits
+  // ===== HEARTSAND =====
   if (hasRelevantHeartsand && heartsandExchange) {
+    const usage = replaceable?.heartsandUsage;
+
+    // Если replaceable ещё не посчитан (кнопка выключена) —
+    // показываем доступные бутылки/кредиты без распределения (как раньше).
+    // Если посчитан — показываем, сколько heartsand каждого типа
+    // идёт на bottles, а сколько на credits.
+
     const heartsandContent = (
       <div className={styles.replaceableItems}>
-        {/* Показываем Bottles только если они нужны (remaining.exp > 0) и есть */}
-        {needsBottles && heartsandExchange.bottles.R > 0 && (
-          <div className={styles.replaceableItem}>
-            <span className={styles.itemTitle}>Bottle of Wishes</span>
-            <img
-              src={getImageUrl("../assets/icons/bottle-r.png")}
-              alt="Bottle R"
-              className={styles.smallIcon}
-            />
-            <span>R: {heartsandExchange.bottles.R}</span>
-          </div>
-        )}
-        {needsBottles && heartsandExchange.bottles.SR > 0 && (
-          <div className={styles.replaceableItem}>
-            <span className={styles.itemTitle}>Bottle of Wishes</span>
-            <img
-              src={getImageUrl("../assets/icons/bottle-sr.png")}
-              alt="Bottle SR"
-              className={styles.smallIcon}
-            />
-            <span>SR: {heartsandExchange.bottles.SR}</span>
-          </div>
-        )}
-        {needsBottles && heartsandExchange.bottles.SSR > 0 && (
-          <div className={styles.replaceableItem}>
-            <span className={styles.itemTitle}>Bottle of Wishes</span>
-            <img
-              src={getImageUrl("../assets/icons/bottle-ssr.png")}
-              alt="Bottle SSR"
-              className={styles.smallIcon}
-            />
-            <span>SSR: {heartsandExchange.bottles.SSR}</span>
-          </div>
-        )}
+        {usage ? (
+          // ===== С распределением =====
+          <>
+            {["R", "SR", "SSR"].map((type) => {
+              const u = usage[type];
+              const toBottles = u?.toBottles || 0;
+              const toCredits = u?.toCredits || 0;
+              if (toBottles === 0 && toCredits === 0) return null;
+              return (
+                <div key={type} className={styles.replaceableItem}>
+                  <span className={styles.itemTitle}>Heartsand {type}</span>
+                  <img
+                    src={getImageUrl(
+                      `../assets/icons/heartsand-${type.toLowerCase()}.png`,
+                    )}
+                    alt={`Heartsand ${type}`}
+                    className={styles.smallIcon}
+                  />
+                  <span>
+                    {toBottles > 0 && `${toBottles} → Bottles.${type}`}
+                    {toBottles > 0 && toCredits > 0 && " | "}
+                    {toCredits > 0 && `${toCredits} → Credits`}
+                  </span>
+                </div>
+              );
+            })}
+          </>
+        ) : (
+          // ===== Без распределения (как раньше) =====
+          <>
+            {/* Bottles — только если нужны (remaining.exp > 0) и есть */}
+            {needsBottles && heartsandExchange.bottles.R > 0 && (
+              <div className={styles.replaceableItem}>
+                <span className={styles.itemTitle}>Bottle of Wishes</span>
+                <img
+                  src={getImageUrl("../assets/icons/bottle-r.png")}
+                  alt="Bottle R"
+                  className={styles.smallIcon}
+                />
+                <span>R: {heartsandExchange.bottles.R}</span>
+              </div>
+            )}
+            {needsBottles && heartsandExchange.bottles.SR > 0 && (
+              <div className={styles.replaceableItem}>
+                <span className={styles.itemTitle}>Bottle of Wishes</span>
+                <img
+                  src={getImageUrl("../assets/icons/bottle-sr.png")}
+                  alt="Bottle SR"
+                  className={styles.smallIcon}
+                />
+                <span>SR: {heartsandExchange.bottles.SR}</span>
+              </div>
+            )}
+            {needsBottles && heartsandExchange.bottles.SSR > 0 && (
+              <div className={styles.replaceableItem}>
+                <span className={styles.itemTitle}>Bottle of Wishes</span>
+                <img
+                  src={getImageUrl("../assets/icons/bottle-ssr.png")}
+                  alt="Bottle SSR"
+                  className={styles.smallIcon}
+                />
+                <span>SSR: {heartsandExchange.bottles.SSR}</span>
+              </div>
+            )}
 
-        {/* Разделитель "or" если показываем и Bottles, и Credits */}
-        {needsBottles &&
-          needsCredits &&
-          heartsandExchange.bottles.hasAny &&
-          heartsandExchange.credits.total > 0 && (
-            <span className={styles.span}> {t('AsideReplacableResources.or')} </span>
-          )}
+            {/* Разделитель "or" если показываем и Bottles, и Credits */}
+            {needsBottles &&
+              needsCredits &&
+              heartsandExchange.bottles.hasAny &&
+              heartsandExchange.credits.total > 0 && (
+                <span className={styles.span}>
+                  {" "}
+                  {t("AsideReplacableResources.or")}{" "}
+                </span>
+              )}
 
-        {/* Показываем Credits только если они нужны (remaining.credits > 0) и есть */}
-        {needsCredits && heartsandExchange.credits.total > 0 && (
-          <div className={styles.replaceableItem}>
-            <span className={styles.itemTitle}>Credits</span>
-            <img
-              src={getImageUrl("../assets/icons/credits.png")}
-              alt="Credits"
-              className={styles.smallIcon}
-            />
-            <span>{heartsandExchange.credits.total.toLocaleString()}</span>
-          </div>
+            {/* Credits — только если нужны (remaining.credits > 0) и есть */}
+            {needsCredits && heartsandExchange.credits.total > 0 && (
+              <div className={styles.replaceableItem}>
+                <span className={styles.itemTitle}>Credits</span>
+                <img
+                  src={getImageUrl("../assets/icons/credits.png")}
+                  alt="Credits"
+                  className={styles.smallIcon}
+                />
+                <span>{heartsandExchange.credits.total.toLocaleString()}</span>
+              </div>
+            )}
+          </>
         )}
       </div>
     );
@@ -149,56 +192,71 @@ function AsideReplaceableResources({ goal, remaining }) {
   }
 
   // Ascension Crystal Box - только если нужны Crystals
+  // ===== CRYSTAL BOX =====
   if (hasRelevantCrystalBox && crystalBoxExchange) {
-    const crystalBoxContent = (
+    const usage = replaceable?.boxUsage;
+
+    // Если replaceable ещё не посчитан (кнопка выключена) —
+    // показываем доступные боксы без распределения (как раньше).
+    // Если посчитан — показываем, сколько чего идёт на кристаллы.
+
+    const boxContent = (
       <div className={styles.replaceableItemsCrystal}>
         <div className={styles.replaceableItems}>
-          {/* Показываем Crystal N только если нужен N (remaining.crystals.N > 0) */}
-          {needsCrystals &&
-            remaining.crystals.N > 0 &&
-            crystalBoxExchange.box_n > 0 && (
-              <div className={styles.replaceableItem}>
-                <span className={styles.itemTitle}>Crystal</span>
-                <img
-                  src={getImageUrl("../assets/icons/crystal-box-n.png")}
-                  alt="Box N"
-                  className={styles.smallIcon}
-                />
-                <span>N: {crystalBoxExchange.box_n}</span>
-              </div>
-            )}
-          {/* Показываем Crystal R только если нужен R (remaining.crystals.R > 0) */}
-          {needsCrystals &&
-            remaining.crystals.R > 0 &&
-            crystalBoxExchange.box_r > 0 && (
-              <div className={styles.replaceableItem}>
-                <span className={styles.itemTitle}>Crystal</span>
-                <img
-                  src={getImageUrl("../assets/icons/crystal-box-r.png")}
-                  alt="Box R"
-                  className={styles.smallIcon}
-                />
-                <span>R: {crystalBoxExchange.box_r}</span>
-              </div>
-            )}
-          {/* Показываем Crystal SR только если нужен SR (remaining.crystals.SR > 0) */}
-          {needsCrystals &&
-            remaining.crystals.SR > 0 &&
-            crystalBoxExchange.box_sr > 0 && (
-              <div className={styles.replaceableItem}>
-                <span className={styles.itemTitle}>Crystal</span>
-                <img
-                  src={getImageUrl("../assets/icons/crystal-box-sr.png")}
-                  alt="Box SR"
-                  className={styles.smallIcon}
-                />
-                <span>SR: {crystalBoxExchange.box_sr}</span>
-              </div>
-            )}
+          {/* box_n */}
+          {(usage?.box_n > 0 || (!usage && crystalBoxExchange.box_n > 0)) && (
+            <div className={styles.replaceableItem}>
+              <span className={styles.itemTitle}>Crystal</span>
+              <img
+                src={getImageUrl("../assets/icons/crystal-box-n.png")}
+                alt="Box N"
+                className={styles.smallIcon}
+              />
+              <span>
+                N: {usage ? usage.box_n : crystalBoxExchange.box_n}
+                {usage && usage.box_n > 0 && " → Crystals.N"}
+              </span>
+            </div>
+          )}
+
+          {/* box_r */}
+          {(usage?.box_r > 0 || (!usage && crystalBoxExchange.box_r > 0)) && (
+            <div className={styles.replaceableItem}>
+              <span className={styles.itemTitle}>Crystal</span>
+              <img
+                src={getImageUrl("../assets/icons/crystal-box-r.png")}
+                alt="Box R"
+                className={styles.smallIcon}
+              />
+              <span>
+                R: {usage ? usage.box_r : crystalBoxExchange.box_r}
+                {usage && usage.box_r > 0 && " → Crystals.R"}
+              </span>
+            </div>
+          )}
+
+          {/* box_sr */}
+          {(usage?.box_sr > 0 || (!usage && crystalBoxExchange.box_sr > 0)) && (
+            <div className={styles.replaceableItem}>
+              <span className={styles.itemTitle}>Crystal</span>
+              <img
+                src={getImageUrl("../assets/icons/crystal-box-sr.png")}
+                alt="Box SR"
+                className={styles.smallIcon}
+              />
+              <span>
+                SR: {usage ? usage.box_sr : crystalBoxExchange.box_sr}
+                {usage && usage.box_sr > 0 && " → Crystals.SR"}
+              </span>
+            </div>
+          )}
         </div>
 
-        {/* General Box показываем если нужны любые кристаллы и есть General Box */}
-        {needsCrystals && crystalBoxExchange.box_general > 0 && (
+        {/* General Box */}
+        {(usage?.box_general?.toN > 0 ||
+          usage?.box_general?.toR > 0 ||
+          usage?.box_general?.toSR > 0 ||
+          (!usage && crystalBoxExchange.box_general > 0)) && (
           <div className={styles.replaceableItemGeneralBox}>
             <span className={styles.itemTitle}>
               General Box
@@ -210,24 +268,59 @@ function AsideReplaceableResources({ goal, remaining }) {
             </span>
 
             <div className={styles.boxesContainer}>
-              {/* Показываем N только если нужен N */}
-              {remaining.crystals.N > 0 && (
-                <span>N: {crystalBoxExchange.box_general_to_n}</span>
-              )}
-              {remaining.crystals.N > 0 &&
-                (remaining.crystals.R > 0 || remaining.crystals.SR > 0) && (
-                  <span className={styles.span}> {t('AsideReplacableResources.or')} </span>
-                )}
-              {/* Показываем R только если нужен R */}
-              {remaining.crystals.R > 0 && (
-                <span>R: {crystalBoxExchange.box_general_to_r}</span>
-              )}
-              {remaining.crystals.R > 0 && remaining.crystals.SR > 0 && (
-                <span className={styles.span}> {t('AsideReplacableResources.or')} </span>
-              )}
-              {/* Показываем SR только если нужен SR */}
-              {remaining.crystals.SR > 0 && (
-                <span>SR: {crystalBoxExchange.box_general_to_sr}</span>
+              {usage ? (
+                // С распределением: показываем, сколько general box пошло на каждый тип
+                <>
+                  {usage.box_general.toN > 0 && (
+                    <span>N: {usage.box_general.toN}</span>
+                  )}
+                  {usage.box_general.toN > 0 &&
+                    (usage.box_general.toR > 0 ||
+                      usage.box_general.toSR > 0) && (
+                      <span className={styles.span}>
+                        {" "}
+                        {t("AsideReplacableResources.or")}{" "}
+                      </span>
+                    )}
+                  {usage.box_general.toR > 0 && (
+                    <span>R: {usage.box_general.toR}</span>
+                  )}
+                  {usage.box_general.toR > 0 && usage.box_general.toSR > 0 && (
+                    <span className={styles.span}>
+                      {" "}
+                      {t("AsideReplacableResources.or")}{" "}
+                    </span>
+                  )}
+                  {usage.box_general.toSR > 0 && (
+                    <span>SR: {usage.box_general.toSR}</span>
+                  )}
+                </>
+              ) : (
+                // Без распределения: показываем, сколько можно получить (как раньше)
+                <>
+                  {remaining.crystals.N > 0 && (
+                    <span>N: {crystalBoxExchange.box_general_to_n}</span>
+                  )}
+                  {remaining.crystals.N > 0 &&
+                    (remaining.crystals.R > 0 || remaining.crystals.SR > 0) && (
+                      <span className={styles.span}>
+                        {" "}
+                        {t("AsideReplacableResources.or")}{" "}
+                      </span>
+                    )}
+                  {remaining.crystals.R > 0 && (
+                    <span>R: {crystalBoxExchange.box_general_to_r}</span>
+                  )}
+                  {remaining.crystals.R > 0 && remaining.crystals.SR > 0 && (
+                    <span className={styles.span}>
+                      {" "}
+                      {t("AsideReplacableResources.or")}{" "}
+                    </span>
+                  )}
+                  {remaining.crystals.SR > 0 && (
+                    <span>SR: {crystalBoxExchange.box_general_to_sr}</span>
+                  )}
+                </>
               )}
             </div>
           </div>
@@ -238,7 +331,7 @@ function AsideReplaceableResources({ goal, remaining }) {
     asideItems.push({
       key: "crystalbox",
       label: "Ascension Crystal Box",
-      children: crystalBoxContent,
+      children: boxContent,
     });
   }
 
@@ -248,7 +341,7 @@ function AsideReplaceableResources({ goal, remaining }) {
   return (
     <AsideList
       className={styles.aside}
-      title={t('AsideReplacableResources.titleReplacableResources')}
+      title={t("AsideReplacableResources.titleReplacableResources")}
       items={asideItems}
     />
   );

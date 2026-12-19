@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import styles from "./FarmGoalTracker.module.css";
 import { useFarmGoals } from "@hooks";
@@ -16,7 +17,14 @@ import {
   calculateCreditsFarming,
   calculateCrystalsFarming,
   calculateRemaining,
+  calculateReplaceable,
+  crystalDungeonData,
 } from "@data";
+import {
+  getUseReplaceableMap,
+  setUseReplaceable as persistUseReplaceable,
+} from "@localstorage";
+import { useReplaceableResources } from "@hooks";
 import { useTranslation } from "react-i18next";
 
 function FarmGoalTracker() {
@@ -33,6 +41,16 @@ function FarmGoalTracker() {
 
   const { protocoreModalRef, handleComplete, handleProtocoreUpdate } =
     useGoalActions(completeGoal);
+
+  const [useReplaceableMap, setUseReplaceableMap] =
+    useState(getUseReplaceableMap);
+  const toggleReplaceable = (goalId) => {
+    const next = !useReplaceableMap[goalId];
+    persistUseReplaceable(goalId, next);
+    setUseReplaceableMap({ ...useReplaceableMap, [goalId]: next });
+  };
+
+  const { heartsandState, crystalBoxesState } = useReplaceableResources();
 
   const totalCapsulesStamina = getTotalStaminaFromCapsules(
     userResources.capsules,
@@ -70,12 +88,32 @@ function FarmGoalTracker() {
     <div className={styles.container}>
       <div className={styles.goalsList}>
         {goals.map((goal) => {
-          const remaining = calculateRemaining(
+          const useRep = !!useReplaceableMap[goal.id];
+          const baseRemaining = calculateRemaining(
             goal,
             userResources,
             getCrystalCount,
             getHeartCount,
           );
+          const replaceable = useRep
+            ? calculateReplaceable(
+                goal,
+                baseRemaining,
+                heartsandState,
+                crystalBoxesState,
+                crystalDungeonData,
+              )
+            : null;
+          const remaining = useRep
+            ? calculateRemaining(
+                goal,
+                userResources,
+                getCrystalCount,
+                getHeartCount,
+                replaceable,
+              )
+            : baseRemaining;
+
           const expDungeonLvl =
             goal.expDungeonLevel ||
             (goal.type === "memory"
@@ -135,16 +173,28 @@ function FarmGoalTracker() {
 
               <div className={styles.goalContent}>
                 <GoalResources goal={goal} remaining={remaining} />
-                <Link
-                  className={styles.linktoResources}
-                  to="/my-account/inventory"
-                >
-                  {t("FarmGoalTracker.linktoResources")}
-                </Link>
+                <div className={styles.linkRow}>
+                  <button
+                    className={styles.replaceableButton}
+                    onClick={() => toggleReplaceable(goal.id)}
+                  >
+                    {useRep
+                      ? t("FarmGoalTracker.useReplaceableOn")
+                      : t("FarmGoalTracker.useReplaceableOff")}
+                  </button>
+                  <Link
+                    className={styles.linktoResources}
+                    to="/my-account/inventory"
+                  >
+                    {t("FarmGoalTracker.linktoResources")}
+                  </Link>
+                </div>
                 <div className={styles.asideResources}>
                   <AsideReplaceableResources
                     goal={goal}
-                    remaining={remaining}
+                    remaining={baseRemaining}
+                    replaceable={replaceable}
+                    heartsandExchange={undefined}
                   />
                 </div>
 

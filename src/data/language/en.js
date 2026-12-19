@@ -53,6 +53,8 @@ export const en = {
       resourcesNeeded: "Resources Needed:",
       remainingToFarm: "Remaining To Farm:",
       linktoResources: "Go to My Resources",
+      useReplaceableOn: "Without replaceable resources",
+      useReplaceableOff: "With replaceable resources",
       titleFarmingSection: "Farming Plan:",
       runs: "runs",
       estimated: "Estimated",

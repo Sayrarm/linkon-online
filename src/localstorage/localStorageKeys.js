@@ -3,8 +3,9 @@ export const KEYS = {
   MEMORY_OPTIMIZER: "memory_optimizer_data",
   SHOWCASE: "showcase_teams", //витрина(шоукейс) команды
   SHOWCASE_MINI_MODE: "showcase_mini_mode", // mini/full режим витрины
-  ACTIVE_TEAM_KEY: 'showcase_active_team_id',
-  CALC_RESULT: "farm_goals", //трекер
+  ACTIVE_TEAM_KEY: "showcase_active_team_id",
+  CALC_RESULT: "farm_goals", //трекер FarmGoal
+  USE_REPLACEABLE_MAP: "farm_goal_use_replaceable_map", //для FarmGoal состояние кнопки заменяемые ресурсы
   TABLE_SORT_KEY: "mymemories_table_sort", //фильтр таблицы в MyMemories
   CARD_SIZE: "card_image_size", //карточка маленького/большого размера
   SHOW_USER_INFO: "show_user_info", //показывать информацию о карточке (уровень, ранг, возвышение)

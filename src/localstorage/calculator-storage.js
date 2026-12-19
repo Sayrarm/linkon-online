@@ -40,3 +40,25 @@ export const deleteFarmGoal = (goalId) => {
   saveFarmGoals(newGoals);
   return newGoals;
 };
+
+// ===== USE REPLACEABLE MAP =====
+export const getUseReplaceableMap = () => {
+  try {
+    const data = localStorage.getItem(KEYS.USE_REPLACEABLE_MAP);
+    return data ? JSON.parse(data) : {};
+  } catch {
+    return {};
+  }
+};
+
+export const setUseReplaceable = (goalId, value) => {
+  try {
+    const map = getUseReplaceableMap();
+    map[goalId] = value;
+    localStorage.setItem(KEYS.USE_REPLACEABLE_MAP, JSON.stringify(map));
+    return map;
+  } catch (error) {
+    console.error("Ошибка сохранения use_replaceable_map:", error);
+    return getUseReplaceableMap();
+  }
+};
