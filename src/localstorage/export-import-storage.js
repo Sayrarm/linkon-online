@@ -9,6 +9,7 @@ export const STORAGE_KEYS = [
 
     // Трекер
     "farm_goals",
+    "farm_goal_use_replaceable_map",
 
     // Настройки
     "app_timezone",
