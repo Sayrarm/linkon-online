@@ -110,7 +110,7 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
                     className={styles.smallIcon}
                   />
                   <span>
-                    {toBottles > 0 && `${toBottles} → Bottles.${type}`}
+                    {toBottles > 0 && `${toBottles} → Bottle of Wishes: ${type}`}
                     {toBottles > 0 && toCredits > 0 && " | "}
                     {toCredits > 0 && `${toCredits} → Credits`}
                   </span>
@@ -214,7 +214,7 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
               />
               <span>
                 N: {usage ? usage.box_n : crystalBoxExchange.box_n}
-                {usage && usage.box_n > 0 && " → Crystals.N"}
+                {usage && usage.box_n > 0}
               </span>
             </div>
           )}
@@ -230,7 +230,7 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
               />
               <span>
                 R: {usage ? usage.box_r : crystalBoxExchange.box_r}
-                {usage && usage.box_r > 0 && " → Crystals.R"}
+                {usage && usage.box_r > 0}
               </span>
             </div>
           )}
@@ -246,7 +246,7 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
               />
               <span>
                 SR: {usage ? usage.box_sr : crystalBoxExchange.box_sr}
-                {usage && usage.box_sr > 0 && " → Crystals.SR"}
+                {usage && usage.box_sr > 0}
               </span>
             </div>
           )}
@@ -272,27 +272,13 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
                 // С распределением: показываем, сколько general box пошло на каждый тип
                 <>
                   {usage.box_general.toN > 0 && (
-                    <span>N: {usage.box_general.toN}</span>
+                    <span>{usage.box_general.toN} → Crystals: N</span>
                   )}
-                  {usage.box_general.toN > 0 &&
-                    (usage.box_general.toR > 0 ||
-                      usage.box_general.toSR > 0) && (
-                      <span className={styles.span}>
-                        {" "}
-                        {t("AsideReplacableResources.or")}{" "}
-                      </span>
-                    )}
                   {usage.box_general.toR > 0 && (
-                    <span>R: {usage.box_general.toR}</span>
-                  )}
-                  {usage.box_general.toR > 0 && usage.box_general.toSR > 0 && (
-                    <span className={styles.span}>
-                      {" "}
-                      {t("AsideReplacableResources.or")}{" "}
-                    </span>
+                    <span>{usage.box_general.toR} → Crystals: R</span>
                   )}
                   {usage.box_general.toSR > 0 && (
-                    <span>SR: {usage.box_general.toSR}</span>
+                    <span>{usage.box_general.toSR} → Crystals: SR</span>
                   )}
                 </>
               ) : (
