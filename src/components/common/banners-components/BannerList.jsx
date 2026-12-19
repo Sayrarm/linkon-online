@@ -54,9 +54,12 @@ function BannerList({
     [],
   );
 
-  // Если селект типов скрыт — не используем visibleTypes для фильтрации,
-  // чтобы дефолт "banner" из localStorage не скрывал все баннеры.
-  const effectiveVisibleTypes = hideTypeSelect ? [] : visibleTypes;
+  // Если фильтры не показываются — не применяем сохранённые фильтры/поиск/типы.
+  const effectiveVisibleTypes =
+    showFilters && !hideTypeSelect ? visibleTypes : [];
+  const effectiveFilterBanners = showFilters ? filterBanners : (list) => list;
+  const effectiveSearchQuery = showFilters ? searchQuery : "";
+  const effectiveSortBanners = showFilters ? sortBanners : null;
 
   const normalizedBanners = useMemo(() => {
     if (!source) return banners;
@@ -67,9 +70,9 @@ function BannerList({
   const processedBanners = useBannersPipeline({
     banners: normalizedBanners,
     visibleTypes: effectiveVisibleTypes,
-    filterBanners,
-    searchQuery,
-    sortBanners,
+    filterBanners: effectiveFilterBanners,
+    searchQuery: effectiveSearchQuery,
+    sortBanners: effectiveSortBanners,
     emptyWhenNoTypes: false,
   });
 
