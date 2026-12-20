@@ -39,7 +39,7 @@ export const en = {
       titleReplacableResources: "You have replaceable resources:",
       titleReplacableResourcesActive: "You need to replace the resources with:",
       noReplaceableResources:
-        "You have no replaceable resources (Memory Heartsand / Crystal Box)",
+        "You have no replaceable resources (Memory Heartsand / Crystal Box), or there’s nothing to replace.",
     },
     FarmGoalTracker: {
       mainStatTitleMemory: "Memory",
