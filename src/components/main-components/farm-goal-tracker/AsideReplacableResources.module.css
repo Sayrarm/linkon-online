@@ -17,14 +17,17 @@
   gap: 5px;
 }
 
-.replaceableItem {
+.replaceableItem,
+.replaceableItemCrystal {
   height: 100%;
   padding: 10px;
   background-color: var(--forSelect);
 }
 
 .replaceableItem,
-.replaceableItemlast {
+.replaceableItemlast,
+.replaceableItemCrystal,
+.replaceableItemsCrystalContainer {
   display: flex;
   align-items: center;
   gap: 2px;
@@ -32,7 +35,8 @@
   font-weight: 600;
 }
 
-.replaceableItem span {
+.replaceableItem span,
+.replaceableItemCrystal span {
   color: var(--colorTextBright);
   padding-right: 3px;
 }
@@ -46,6 +50,16 @@
 .replaceableItemsCrystal {
   display: flex;
   flex-direction: column;
+  gap: 5px;
+}
+
+.replaceableItemCrystal {
+  flex-direction: column;
+}
+
+.replaceableItemsCrystalContainer {
+  display: flex;
+  justify-content: center;
   gap: 5px;
 }
 
@@ -75,7 +89,7 @@
   color: var(--colorTextBright);
   font-weight: 600;
   gap: 5px;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
 }
 
@@ -99,4 +113,10 @@
 
 .aside {
   width: 100%;
+}
+
+@media screen and (max-width: 415px) {
+  .replaceableItem {
+    font-size: 12px;
+  }
 }

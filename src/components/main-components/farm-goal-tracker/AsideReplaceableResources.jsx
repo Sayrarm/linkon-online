@@ -227,18 +227,18 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
 
     const boxContent = (
       <div className={styles.replaceableItemsCrystal}>
-        <div className={styles.replaceableItems}>
+        <div className={styles.replaceableItemsCrystalContainer}>
           {/* box_n */}
           {(usage?.box_n > 0 || (!usage && crystalBoxExchange.box_n > 0)) && (
-            <div className={styles.replaceableItem}>
-              <span className={styles.itemTitle}>Crystal</span>
+            <div className={styles.replaceableItemCrystal}>
               <img
                 src={getImageUrl("../assets/icons/crystal-box-n.png")}
                 alt="Box N"
                 className={styles.smallIcon}
               />
+              Crystal N:
               <span>
-                N: {usage ? usage.box_n : crystalBoxExchange.box_n}
+                {usage ? usage.box_n : crystalBoxExchange.box_n}
                 {usage && usage.box_n > 0}
               </span>
             </div>
@@ -246,15 +246,15 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
 
           {/* box_r */}
           {(usage?.box_r > 0 || (!usage && crystalBoxExchange.box_r > 0)) && (
-            <div className={styles.replaceableItem}>
-              <span className={styles.itemTitle}>Crystal</span>
+            <div className={styles.replaceableItemCrystal}>
               <img
                 src={getImageUrl("../assets/icons/crystal-box-r.png")}
                 alt="Box R"
                 className={styles.smallIcon}
               />
+              Crystal R:
               <span>
-                R: {usage ? usage.box_r : crystalBoxExchange.box_r}
+                {usage ? usage.box_r : crystalBoxExchange.box_r}
                 {usage && usage.box_r > 0}
               </span>
             </div>
@@ -262,15 +262,15 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
 
           {/* box_sr */}
           {(usage?.box_sr > 0 || (!usage && crystalBoxExchange.box_sr > 0)) && (
-            <div className={styles.replaceableItem}>
-              <span className={styles.itemTitle}>Crystal</span>
+            <div className={styles.replaceableItemCrystal}>
               <img
                 src={getImageUrl("../assets/icons/crystal-box-sr.png")}
                 alt="Box SR"
                 className={styles.smallIcon}
               />
+              Crystal SR:
               <span>
-                SR: {usage ? usage.box_sr : crystalBoxExchange.box_sr}
+                {usage ? usage.box_sr : crystalBoxExchange.box_sr}
                 {usage && usage.box_sr > 0}
               </span>
             </div>
@@ -282,56 +282,90 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
           usage?.box_general?.toR > 0 ||
           usage?.box_general?.toSR > 0 ||
           (!usage && crystalBoxExchange.box_general > 0)) && (
-          <div className={styles.replaceableItemGeneralBox}>
-            <span className={styles.itemTitle}>
-              General Box
-              <img
-                src={getImageUrl("../assets/icons/crystal-box-general.png")}
-                alt="Box General"
-                className={styles.smallIcon}
-              />
-            </span>
-
+          <div className={styles.replaceableItems}>
             <div className={styles.boxesContainer}>
               {usage ? (
                 // С распределением: один контейнер, текст разбит на отдельные span
                 <div className={styles.replaceableItemsCrystalWith}>
                   {usage.box_general.toN > 0 && (
-                    <span>{usage.box_general.toN} → Crystals: N</span>
+                    <div className={styles.replaceableItem}>
+                      <img
+                        src={getImageUrl(
+                          "../assets/icons/crystal-box-general.png",
+                        )}
+                        alt="Box General"
+                        className={styles.smallIcon}
+                      />
+                      <span>{usage.box_general.toN}</span>
+                      General Box → Crystals: N
+                    </div>
                   )}
                   {usage.box_general.toR > 0 && (
-                    <span>{usage.box_general.toR} → Crystals: R</span>
+                    <div className={styles.replaceableItem}>
+                      <img
+                        src={getImageUrl(
+                          "../assets/icons/crystal-box-general.png",
+                        )}
+                        alt="Box General"
+                        className={styles.smallIcon}
+                      />
+                      <span>{usage.box_general.toR}</span>
+                      General Box → Crystals: R
+                    </div>
                   )}
                   {usage.box_general.toSR > 0 && (
-                    <span>{usage.box_general.toSR} → Crystals: SR</span>
+                    <div className={styles.replaceableItem}>
+                      <img
+                        src={getImageUrl(
+                          "../assets/icons/crystal-box-general.png",
+                        )}
+                        alt="Box General"
+                        className={styles.smallIcon}
+                      />
+                      <span>{usage.box_general.toSR}</span>
+                      General Box → Crystals: SR
+                    </div>
                   )}
                 </div>
               ) : (
                 // Без распределения: показываем, сколько можно получить (как раньше)
-                <>
-                  {remaining.crystals.N > 0 && (
-                    <span>N: {crystalBoxExchange.box_general_to_n}</span>
-                  )}
-                  {remaining.crystals.N > 0 &&
-                    (remaining.crystals.R > 0 || remaining.crystals.SR > 0) && (
+                <div className={styles.replaceableItemGeneralBox}>
+                  <div className={styles.itemTitle}>
+                    <img
+                      src={getImageUrl(
+                        "../assets/icons/crystal-box-general.png",
+                      )}
+                      alt="Box General"
+                      className={styles.smallIcon}
+                    />
+                    General Box
+                  </div>
+                  <div className={styles.boxesContainer}>
+                    {remaining.crystals.N > 0 && (
+                      <span>N: {crystalBoxExchange.box_general_to_n}</span>
+                    )}
+                    {remaining.crystals.N > 0 &&
+                      (remaining.crystals.R > 0 ||
+                        remaining.crystals.SR > 0) && (
+                        <span className={styles.span}>
+                          {" "}
+                          {t("AsideReplacableResources.or")}{" "}
+                        </span>
+                      )}
+                    {remaining.crystals.R > 0 && (
+                      <span>R: {crystalBoxExchange.box_general_to_r}</span>
+                    )}
+                    {remaining.crystals.R > 0 && remaining.crystals.SR > 0 && (
                       <span className={styles.span}>
                         {" "}
                         {t("AsideReplacableResources.or")}{" "}
                       </span>
                     )}
-                  {remaining.crystals.R > 0 && (
-                    <span>R: {crystalBoxExchange.box_general_to_r}</span>
-                  )}
-                  {remaining.crystals.R > 0 && remaining.crystals.SR > 0 && (
-                    <span className={styles.span}>
-                      {" "}
-                      {t("AsideReplacableResources.or")}{" "}
-                    </span>
-                  )}
-                  {remaining.crystals.SR > 0 && (
-                    <span>SR: {crystalBoxExchange.box_general_to_sr}</span>
-                  )}
-                </>
+                    {remaining.crystals.SR > 0 && (
+                      <span>SR: {crystalBoxExchange.box_general_to_sr}</span>
+                    )}
+                  </div>
+                </div>
               )}
             </div>
           </div>
