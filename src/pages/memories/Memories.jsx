@@ -1,10 +1,7 @@
-import { useRef, useState, useEffect } from "react";
+import { useRef, useState, useEffect, useMemo } from "react";
 import { Link } from "react-router-dom";
 import styles from "./Memories.module.css";
-import {
-  Card,
-  FilterSortBarMemories,
-} from "@components";
+import { Card, FilterSortBarMemories } from "@components";
 import { useSearch, useSort, useFilter } from "@hooks";
 import { memoriesData as initialMemoriesData } from "@data";
 import {
@@ -67,13 +64,15 @@ function Memories() {
     setShowUserInfo((prev) => !prev);
   };
 
-  // Фильтруем данные
-  const filteredMemories = filterMemories(memoriesData).filter((memory) => {
-    return (
-      memory.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      memory.char.toLowerCase().includes(searchQuery.toLowerCase())
-    );
-  });
+  // Фильтруем данные (мемоизировано)
+  const filteredMemories = useMemo(() => {
+    return filterMemories(memoriesData).filter((memory) => {
+      return (
+        memory.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        memory.char.toLowerCase().includes(searchQuery.toLowerCase())
+      );
+    });
+  }, [memoriesData, searchQuery, filterMemories]);
 
   // ===== СИНХРОНИЗАЦИЯ С LOCALSTORAGE =====
   useEffect(() => {
@@ -105,8 +104,11 @@ function Memories() {
       );
   }, []);
 
-  // Сортируем отфильтрованные данные
-  const sortedMemories = sortMemories(filteredMemories);
+  // Сортируем отфильтрованные данные (мемоизировано)
+  const sortedMemories = useMemo(
+    () => sortMemories(filteredMemories),
+    [filteredMemories, sortMemories],
+  );
 
   // Функция сброса всех настроек
   const resetAllSettings = () => {
@@ -142,43 +144,37 @@ function Memories() {
           {
             onClick: toggleImageSize,
             icon: "../assets/icons/icons8-change-64.png",
-            title: t('Memories.sizeButton'),
+            title: t("Memories.sizeButton"),
           },
           {
             onClick: toggleUserInfo,
             icon: "../assets/icons/icons8-info-80.png",
-            title: showUserInfo ? t('Memories.hideUserInfoButton') : t('Memories.showUserInfoButton'),
+            title: showUserInfo
+              ? t("Memories.hideUserInfoButton")
+              : t("Memories.showUserInfoButton"),
           },
         ]}
       />
 
       <div className={styles.cardsGrid}>
-        {sortedMemories.map((memory) => {
-          // Находим индекс текущей карточки в отсортированном списке
-          const currentIndex = sortedMemories.indexOf(memory);
-          return (
-            <Link
-              key={memory.id}
-              to={`/memories/${memory.id}`}
-              state={{
-                cards: sortedMemories,
-                currentIndex: currentIndex,
-              }}
-              className={styles.cardLink}
-            >
-              <Card
-                key={memory.id}
-                data={memory}
-                isSmall={isImageSmall}
-                showUserInfo={showUserInfo}
-              />
-            </Link>
-          );
-        })}
+        {sortedMemories.map((memory, currentIndex) => (
+          <Link
+            key={memory.id}
+            to={`/memories/${memory.id}`}
+            state={{ cards: sortedMemories, currentIndex }}
+            className={styles.cardLink}
+          >
+            <Card
+              data={memory}
+              isSmall={isImageSmall}
+              showUserInfo={showUserInfo}
+            />
+          </Link>
+        ))}
       </div>
 
       {sortedMemories.length === 0 && (
-        <p className={styles.noResults}>{t('Memories.noMemoriestext')}</p>
+        <p className={styles.noResults}>{t("Memories.noMemoriestext")}</p>
       )}
     </section>
   );
