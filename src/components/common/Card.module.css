@@ -112,7 +112,7 @@
 
   filter: drop-shadow(0 0 1px rgba(0, 0, 0, 0.8))
   drop-shadow(0 0 1px rgba(0, 0, 0, 0.8))
-  /*drop-shadow(0 0 1px rgba(0, 0, 0, 0.6));*/
+  drop-shadow(0 0 1px rgba(0, 0, 0, 0.6));
 }
 
 .userLevel {
@@ -162,20 +162,6 @@
   bottom: 8px;
   left: 5px;
   z-index: 3;
-}
-
-.card img {
-  opacity: 0;
-  animation: fadeIn 0.3s ease forwards;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
 }
 
 @media screen and (max-width: 900px) {
