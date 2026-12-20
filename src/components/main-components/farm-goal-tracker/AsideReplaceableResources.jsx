@@ -100,21 +100,45 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
               const toCredits = u?.toCredits || 0;
               if (toBottles === 0 && toCredits === 0) return null;
               return (
-                <div key={type} className={styles.replaceableItem}>
-                  <span className={styles.itemTitle}>Heartsand {type}</span>
-                  <img
-                    src={getImageUrl(
-                      `../assets/icons/heartsand-${type.toLowerCase()}.png`,
-                    )}
-                    alt={`Heartsand ${type}`}
-                    className={styles.smallIcon}
-                  />
+                <div key={type} className={styles.replaceableItems}>
                   {toBottles > 0 && (
-                    <span>
-                      {toBottles} → Bottle of Wishes: {type}
-                    </span>
+                    <div className={styles.replaceableItem}>
+                      <img
+                        src={getImageUrl(
+                          `../assets/icons/heartsand-${type.toLowerCase()}.png`,
+                        )}
+                        alt={`Heartsand ${type}`}
+                        className={styles.smallIcon}
+                      />
+                      <span>{toBottles}</span> Memory Heartsand: {type} →
+                      <img
+                        src={getImageUrl(
+                          `../assets/icons/bottle-${type.toLowerCase()}.png`,
+                        )}
+                        alt={`bottle ${type}`}
+                        className={styles.smallIcon}
+                      />
+                      Bottle of Wishes: {type}
+                    </div>
                   )}
-                  {toCredits > 0 && <span>{toCredits} → Credits</span>}
+                  {toCredits > 0 && (
+                    <div className={styles.replaceableItem}>
+                      <img
+                        src={getImageUrl(
+                          `../assets/icons/heartsand-${type.toLowerCase()}.png`,
+                        )}
+                        alt={`Heartsand ${type}`}
+                        className={styles.smallIcon}
+                      />
+                      <span>{toCredits}</span> Memory Heartsand: {type} →
+                      <img
+                        src={getImageUrl(`../assets/icons/credits.png`)}
+                        alt={`Credits`}
+                        className={styles.smallIcon}
+                      />
+                      Credits
+                    </div>
+                  )}
                 </div>
               );
             })}
