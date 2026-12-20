@@ -73,8 +73,6 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
   // Проверяем, есть ли подходящие Crystal Box для замены
   const hasRelevantCrystalBox = needsCrystals && crystalBoxExchange?.hasAny;
 
-  // Если нет подходящих ресурсов - не показываем блок
-  if (!hasRelevantHeartsand && !hasRelevantCrystalBox) return null;
 
   // Формируем items для AsideList
   const asideItems = [];
@@ -381,7 +379,21 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
   }
 
   // Если после фильтрации нет items - не показываем
-  if (asideItems.length === 0) return null;
+  const hasAnyRelevant = hasRelevantHeartsand || hasRelevantCrystalBox;
+
+  if (!hasAnyRelevant) {
+    // Если кнопка выключена — просто не показываем блок (как раньше)
+    if (!replaceable) return null;
+
+    // Если кнопка включена, но заменяемых ресурсов нет — показываем сообщение
+    return (
+      <div className={styles.aside}>
+        <div className={styles.noReplaceable}>
+          {t("AsideReplacableResources.noReplaceableResources")}
+        </div>
+      </div>
+    );
+  }
 
   const isUseReplaceable = !!replaceable;
 

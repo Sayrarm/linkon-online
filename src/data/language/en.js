@@ -38,6 +38,8 @@ export const en = {
       or: "or",
       titleReplacableResources: "You have replaceable resources:",
       titleReplacableResourcesActive: "You need to replace the resources with:",
+      noReplaceableResources:
+        "You have no replaceable resources (Memory Heartsand / Crystal Box)",
     },
     FarmGoalTracker: {
       mainStatTitleMemory: "Memory",

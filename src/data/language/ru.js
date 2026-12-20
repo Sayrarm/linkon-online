@@ -38,6 +38,8 @@ export const ru = {
       or: "или",
       titleReplacableResources: "У вас есть заменяемые ресурсы:",
       titleReplacableResourcesActive: "Вам нужно заменить ресурсы на:",
+      noReplaceableResources:
+        "У вас нет заменяемых ресурсов (Memory Heartsand / Crystal Box)",
     },
     FarmGoalTracker: {
       mainStatTitleMemory: "Воспоминание",
