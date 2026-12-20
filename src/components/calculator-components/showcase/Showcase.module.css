@@ -96,7 +96,9 @@
 .teamNameButton,
 .renameButton,
 .deleteTab,
-.addTeamButton {
+.addTeamButton,
+.sendToOptimizerButton,
+.miniModeButton {
   text-decoration: none;
   border: none;
   background: none;
