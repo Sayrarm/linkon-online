@@ -37,6 +37,7 @@ export const ru = {
     AsideReplacableResources: {
       or: "или",
       titleReplacableResources: "У вас есть заменяемые ресурсы:",
+      titleReplacableResourcesActive: "Вам нужно заменить ресурсы на:",
     },
     FarmGoalTracker: {
       mainStatTitleMemory: "Воспоминание",
@@ -53,8 +54,8 @@ export const ru = {
       resourcesNeeded: "Ресурсов нужно:",
       remainingToFarm: "Осталось собрать:",
       linktoResources: "Перейти в Мои Ресурсы",
-      useReplaceableOn: "Без заменяемых ресурсов",
-      useReplaceableOff: "С заменяемыми ресурсами",
+      useReplaceableOn: "Заменяемые ресурсы ✓",
+      useReplaceableOff: "Заменяемые ресурсы",
       titleFarmingSection: "План для фарма:",
       runs: "забегов",
       estimated: "Предполагаемо",

@@ -383,10 +383,16 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
   // Если после фильтрации нет items - не показываем
   if (asideItems.length === 0) return null;
 
+  const isUseReplaceable = !!replaceable;
+
   return (
     <AsideList
       className={styles.aside}
-      title={t("AsideReplacableResources.titleReplacableResources")}
+      title={
+        isUseReplaceable
+          ? t("AsideReplacableResources.titleReplacableResourcesActive")
+          : t("AsideReplacableResources.titleReplacableResources")
+      }
       items={asideItems}
     />
   );

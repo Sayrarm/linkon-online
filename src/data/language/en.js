@@ -37,6 +37,7 @@ export const en = {
     AsideReplacableResources: {
       or: "or",
       titleReplacableResources: "You have replaceable resources:",
+      titleReplacableResourcesActive: "You need to replace the resources with:",
     },
     FarmGoalTracker: {
       mainStatTitleMemory: "Memory",
@@ -53,8 +54,8 @@ export const en = {
       resourcesNeeded: "Resources Needed:",
       remainingToFarm: "Remaining To Farm:",
       linktoResources: "Go to My Resources",
-      useReplaceableOn: "Without replaceable resources",
-      useReplaceableOff: "With replaceable resources",
+      useReplaceableOn: "Replaceable resources ✓",
+      useReplaceableOff: "Replaceable resources",
       titleFarmingSection: "Farming Plan:",
       runs: "runs",
       estimated: "Estimated",
