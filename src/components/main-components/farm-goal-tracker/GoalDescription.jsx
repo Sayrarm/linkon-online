@@ -18,9 +18,11 @@ const GoalDescription = ({ goal }) => {
         <div className={styles.card}>
           <Card data={cardData} isSmall linkToCard />
         </div>
-        <div className={styles.spanLVL}>
-          Lvl {goal.currentLevel}
-          {goal.currentAscended ? "+" : ""} →{" "}
+        <div className={styles.spanLVLMemorySpecific}>
+          <span>
+            Lvl {goal.currentLevel}
+            {goal.currentAscended ? "+" : ""} →
+          </span>{" "}
           <span>
             Lvl {goal.targetLevel}
             {goal.targetAscended ? "+" : ""}
@@ -38,8 +40,9 @@ const GoalDescription = ({ goal }) => {
             {RARITY_MAP[goal.rarity]} {t("FarmGoalTracker.mainStatTitleMemory")}
           </span>
         </div>
-        <div className={styles.spanLVL}>
-          Lvl {goal.currentLevel} → <span>Lvl {goal.targetLevel}</span>
+        <div className={styles.spanLVLMemory}>
+          <span>Lvl {goal.currentLevel} →</span>{" "}
+          <span>Lvl {goal.targetLevel}</span>
         </div>
       </div>
     );
@@ -66,7 +69,7 @@ const GoalDescription = ({ goal }) => {
             </div>
           </div>
           <div className={styles.spanLVL}>
-            Lvl {goal.currentLevel} → <span>Lvl {goal.targetLevel}</span>
+            Lvl {goal.currentLevel} → Lvl {goal.targetLevel}
           </div>
         </div>
       );
@@ -82,8 +85,9 @@ const GoalDescription = ({ goal }) => {
             hideGoal
           />
         </div>
-        <div className={styles.spanLVL}>
-          Lvl {protocore.level} → <span>Lvl {goal.targetLevel}</span>
+        <div className={styles.spanLVLProtocoreSpecific}>
+          <span>Lvl {protocore.level} →</span>{" "}
+          <span>Lvl {goal.targetLevel}</span>
         </div>
       </div>
     );

@@ -270,6 +270,24 @@
   text-shadow: var(--text-shadow);
 }
 
+.spanLVL {
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: column;
+  align-items: flex-end;
+  width: 50%;
+}
+
+.spanLVLMemory span {
+  display: flex;
+}
+
+.spanLVLMemorySpecific,
+.spanLVLProtocoreSpecific {
+  display: flex;
+  gap: 3px;
+}
+
 .protocoreName {
   display: flex;
   flex-direction: column;
@@ -321,11 +339,6 @@
 }
 
 @media screen and (max-width: 408px) {
-
-  .spanLVL {
-    display: flex;
-    flex-direction: column;
-  }
 
   .card {
     zoom: 1.0;
