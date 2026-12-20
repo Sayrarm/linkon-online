@@ -43,9 +43,9 @@ const GoalFarmingPlan = ({
                 alt=""
                 className={styles.itemIcon}
               />
+              <span className={styles.farmingItem}>(Lvl {expDungeonLvl})</span>
               <span className={styles.farmingItem}>
-                {expFarming.runs} {t("FarmGoalTracker.runs")} (Lvl{" "}
-                {expDungeonLvl})
+                {expFarming.runs} {t("FarmGoalTracker.runs")}
               </span>
               <span className={styles.farmingValue}>
                 {expFarming.stamina} stamina
@@ -61,8 +61,10 @@ const GoalFarmingPlan = ({
                 className={styles.itemIcon}
               />
               <span className={styles.farmingItem}>
-                {crystalsFarming.runs} {t("FarmGoalTracker.runs")} (Lvl{" "}
-                {crystalDungeonLvl})
+                (Lvl {crystalDungeonLvl})
+              </span>
+              <span className={styles.farmingItem}>
+                {crystalsFarming.runs} {t("FarmGoalTracker.runs")}
               </span>
               <span className={styles.farmingValue}>
                 {crystalsFarming.stamina} stamina
@@ -78,8 +80,10 @@ const GoalFarmingPlan = ({
                 className={styles.itemIcon}
               />
               <span className={styles.farmingItem}>
-                {creditsFarming.runs} {t("FarmGoalTracker.runs")} (Lvl{" "}
-                {creditDungeonLvl})
+                (Lvl {creditDungeonLvl})
+              </span>
+              <span className={styles.farmingItem}>
+                {creditsFarming.runs} {t("FarmGoalTracker.runs")}
               </span>
               <span className={styles.farmingValue}>
                 {creditsFarming.stamina} stamina
