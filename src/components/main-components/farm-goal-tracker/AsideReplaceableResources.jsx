@@ -149,35 +149,35 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
             {/* Bottles — только если нужны (remaining.exp > 0) и есть */}
             {needsBottles && heartsandExchange.bottles.R > 0 && (
               <div className={styles.replaceableItem}>
-                <span className={styles.itemTitle}>Bottle of Wishes</span>
                 <img
                   src={getImageUrl("../assets/icons/bottle-r.png")}
                   alt="Bottle R"
                   className={styles.smallIcon}
                 />
-                <span>R: {heartsandExchange.bottles.R}</span>
+                Bottle of Wishes R:
+                <span>{heartsandExchange.bottles.R}</span>
               </div>
             )}
             {needsBottles && heartsandExchange.bottles.SR > 0 && (
               <div className={styles.replaceableItem}>
-                <span className={styles.itemTitle}>Bottle of Wishes</span>
                 <img
                   src={getImageUrl("../assets/icons/bottle-sr.png")}
                   alt="Bottle SR"
                   className={styles.smallIcon}
                 />
-                <span>SR: {heartsandExchange.bottles.SR}</span>
+                Bottle of Wishes SR:
+                <span>{heartsandExchange.bottles.SR}</span>
               </div>
             )}
             {needsBottles && heartsandExchange.bottles.SSR > 0 && (
               <div className={styles.replaceableItem}>
-                <span className={styles.itemTitle}>Bottle of Wishes</span>
                 <img
                   src={getImageUrl("../assets/icons/bottle-ssr.png")}
                   alt="Bottle SSR"
                   className={styles.smallIcon}
                 />
-                <span>SSR: {heartsandExchange.bottles.SSR}</span>
+                Bottle of Wishes SSR:
+                <span>{heartsandExchange.bottles.SSR}</span>
               </div>
             )}
 
@@ -195,12 +195,12 @@ function AsideReplaceableResources({ goal, remaining, replaceable }) {
             {/* Credits — только если нужны (remaining.credits > 0) и есть */}
             {needsCredits && heartsandExchange.credits.total > 0 && (
               <div className={styles.replaceableItem}>
-                <span className={styles.itemTitle}>Credits</span>
                 <img
                   src={getImageUrl("../assets/icons/credits.png")}
                   alt="Credits"
                   className={styles.smallIcon}
                 />
+                Credits:
                 <span>{heartsandExchange.credits.total.toLocaleString()}</span>
               </div>
             )}
