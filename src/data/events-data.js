@@ -3385,7 +3385,7 @@ export const eventsData = [
     startDate: "2026-11-30T05:00:00",
     endDate: "2026-12-21T04:59:59",
     rerun: false,
-    active: true,
+    active: false,
     type: "kitty-tokens",
     link: "https://loveanddeepspace.wiki.gg/wiki/Meow_Badge:_Travel_Series_Available",
     text: "New meow badges: Pawyage collection",
