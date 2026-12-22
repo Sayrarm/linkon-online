@@ -111,7 +111,7 @@ function RenderCardSlot({
                 >
                   <div className={c.iconWrap}>{statIcon("critRate")}</div>
                   <div className={c.value}>
-                    {statsToShow.critRate.toFixed(2)}%
+                    {statsToShow.critRate.toFixed(1)}%
                   </div>
                 </div>
               )}
@@ -121,7 +121,7 @@ function RenderCardSlot({
                 >
                   <div className={c.iconWrap}>{statIcon("critDmg")}</div>
                   <div className={c.value}>
-                    {statsToShow.critDmg.toFixed(2)}%
+                    {statsToShow.critDmg.toFixed(1)}%
                   </div>
                 </div>
               )}
@@ -131,8 +131,8 @@ function RenderCardSlot({
                 <div className={c.iconWrap}>{statIcon("dmgBoost")}</div>
                 <div className={c.value}>
                   {isFinal
-                    ? `${statsToShow.dmgBoost.toFixed(2)}%`
-                    : `${baseStats.dmgBoost.toFixed(2)}%${dmgBoostGrowth > 0.01 ? ` + ${dmgBoostGrowth.toFixed(2)}%` : ""}`}
+                    ? `${statsToShow.dmgBoost.toFixed(1)}%`
+                    : `${baseStats.dmgBoost.toFixed(1)}%${dmgBoostGrowth > 0.01 ? ` + ${dmgBoostGrowth.toFixed(2)}%` : ""}`}
                 </div>
               </div>
 
@@ -146,7 +146,7 @@ function RenderCardSlot({
                       {statIcon("expeditedEnergyBoost")}
                     </div>
                     <div className={c.value}>
-                      {statsToShow.expeditedEnergyBoost.toFixed(2)}%
+                      {statsToShow.expeditedEnergyBoost.toFixed(1)}%
                     </div>
                   </div>
                   <div
@@ -154,7 +154,7 @@ function RenderCardSlot({
                   >
                     <div className={c.iconWrap}>{statIcon("oathStrength")}</div>
                     <div className={c.value}>
-                      {statsToShow.oathStrength.toFixed(2)}%
+                      {statsToShow.oathStrength.toFixed(1)}%
                     </div>
                   </div>
                   <div
@@ -164,7 +164,7 @@ function RenderCardSlot({
                       {statIcon("oathRecoveryBoost")}
                     </div>
                     <div className={c.value}>
-                      {statsToShow.oathRecoveryBoost.toFixed(2)}%
+                      {statsToShow.oathRecoveryBoost.toFixed(1)}%
                     </div>
                   </div>
                 </>

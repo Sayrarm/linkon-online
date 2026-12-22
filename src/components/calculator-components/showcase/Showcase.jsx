@@ -238,9 +238,9 @@ function Showcase() {
             ...finalStats,
             critDmgContent: (
                 <div className={styles.critDmgCell}>
-                    <span>{finalStats.critDmg.toFixed(2)}%</span>
+                    <span>{finalStats.critDmg.toFixed(1)}%</span>
                     <small className={styles.critDmgSubtext}>
-                        {critDmgBase}%  <span>+ {critDmgExtra.toFixed(2)}%</span>
+                        {critDmgBase}%  <span>+ {critDmgExtra.toFixed(1)}%</span>
                     </small>
                 </div>
             )
