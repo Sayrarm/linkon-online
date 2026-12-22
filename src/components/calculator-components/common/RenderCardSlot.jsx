@@ -132,7 +132,7 @@ function RenderCardSlot({
                 <div className={c.value}>
                   {isFinal
                     ? `${statsToShow.dmgBoost.toFixed(1)}%`
-                    : `${baseStats.dmgBoost.toFixed(1)}%${dmgBoostGrowth > 0.01 ? ` + ${dmgBoostGrowth.toFixed(2)}%` : ""}`}
+                    : `${baseStats.dmgBoost.toFixed(1)}%${dmgBoostGrowth > 0.01 ? ` + ${dmgBoostGrowth.toFixed(1)}%` : ""}`}
                 </div>
               </div>
 
