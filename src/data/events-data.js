@@ -3459,7 +3459,7 @@ export const eventsData = [
     image: "../assets/events/betrothal-promise.png",
     cardIds: [],
     startDate: "2026-12-19T05:00:00",
-    endDate: "2026-12-22T04:59:59",
+    endDate: "2026-12-24T23:59:59",
     rerun: false,
     active: true,
     type: "event",
