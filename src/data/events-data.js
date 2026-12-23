@@ -3451,7 +3451,7 @@ export const eventsData = [
     rerun: true,
     active: true,
     type: "companion-rehearsal",
-    link: "",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Caleb:_Netherlord_Rehearsal",
   },
   {
     id: 251,
@@ -3463,7 +3463,7 @@ export const eventsData = [
     rerun: false,
     active: true,
     type: "event",
-    link: "",
+    link: "https://loveanddeepspace.wiki.gg/wiki/A_Call_From_Him#Betrothal_Promise",
     text: `Appointments for [A Call From Him] will open soon!
 Choose a love interest for Fated Match and celebrate a blessed union with him.
 Make an appointment for his special call, hear his heartfelt confession across a thousand years, and share a promise of lifelong love.`,
@@ -3478,7 +3478,7 @@ Make an appointment for his special call, hear his heartfelt confession across a
     rerun: false,
     active: true,
     type: "plushie",
-    link: "",
+    link: "https://loveanddeepspace.wiki.gg/wiki/Yummy_Milk_Drop_Rate_Up",
     text: "New plushie",
   },
 ];
