@@ -7975,7 +7975,7 @@ export const memoriesData = [
   {
     id: 449,
     char: "Rafayel",
-    name: "N/n",
+    name: "Destinies Inscribed",
     image: "../assets/pictures/Rafayel/Rafayel_449.jpg",
     imageSmall: "../assets/pictures/card-middle/Rafayel_449.png",
     stellaName: "",
@@ -7993,7 +7993,7 @@ export const memoriesData = [
   {
     id: 450,
     char: "Xavier",
-    name: "N/n",
+    name: "Blossoms Rejoice",
     image: "../assets/pictures/Xavier/Xavier_450.jpg",
     imageSmall: "../assets/pictures/card-middle/Xavier_450.png",
     stellaName: "",
@@ -8011,7 +8011,7 @@ export const memoriesData = [
   {
     id: 451,
     char: "Zayne",
-    name: "N/n",
+    name: "Plighted Strings",
     image: "../assets/pictures/Zayne/Zayne_451.jpg",
     imageSmall: "../assets/pictures/card-middle/Zayne_451.png",
     stellaName: "",
@@ -8029,7 +8029,7 @@ export const memoriesData = [
   {
     id: 452,
     char: "Sylus",
-    name: "N/n",
+    name: "Jadebound Troth",
     image: "../assets/pictures/Sylus/Sylus_452.jpg",
     imageSmall: "../assets/pictures/card-middle/Sylus_452.png",
     stellaName: "",
@@ -8047,7 +8047,7 @@ export const memoriesData = [
   {
     id: 453,
     char: "Caleb",
-    name: "N/n",
+    name: "Windborne Wishes",
     image: "../assets/pictures/Caleb/Caleb_453.jpg",
     imageSmall: "../assets/pictures/card-middle/Caleb_453.png",
     stellaName: "",
