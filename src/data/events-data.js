@@ -3461,7 +3461,7 @@ export const eventsData = [
     startDate: "2026-12-19T05:00:00",
     endDate: "2026-12-24T23:59:59",
     rerun: false,
-    active: true,
+    active: false,
     type: "event",
     link: "https://loveanddeepspace.wiki.gg/wiki/A_Call_From_Him#Betrothal_Promise",
     text: `Appointments for [A Call From Him] will open soon!
@@ -3480,5 +3480,21 @@ Make an appointment for his special call, hear his heartfelt confession across a
     type: "plushie",
     link: "https://loveanddeepspace.wiki.gg/wiki/Yummy_Milk_Drop_Rate_Up",
     text: "New plushie",
+  },
+  {
+    id: 253,
+    name: "Three-Year Devotion",
+    image: "../assets/events/three-year-devotion.png",
+    cardIds: [],
+    startDate: "2026-12-23T05:00:00",
+    endDate: "2027-01-21T04:59:59",
+    rerun: false,
+    active: true,
+    type: "event",
+    link: "",
+    text: `Log in to your account to join the event and invite friends to help you.
+Tap "Invite Friends" to copy a prewritten
+message containing your unique link. Share
+it on social media platforms such as X. Friends who visit the event page through your link and complete the assist will help you complete the task.`,
   },
 ];
