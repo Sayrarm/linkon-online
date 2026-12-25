@@ -4157,7 +4157,7 @@ export const memoriesData = [
     rarityName: "4-star",
     rarity: "../assets/icons/4-star.png",
     rarityStars: 4,
-    stella: "../assets/icons/ruby.png",
+    stella: "../assets/icons/sapphire.png",
     placement: "../assets/icons/lunar.png",
     talent: "../assets/icons/hp.png",
     link: "",
