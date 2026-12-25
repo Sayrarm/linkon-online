@@ -3449,7 +3449,7 @@ export const eventsData = [
     startDate: "2026-12-18T05:00:00",
     endDate: "2026-12-25T04:59:59",
     rerun: true,
-    active: true,
+    active: false,
     type: "companion-rehearsal",
     link: "https://loveanddeepspace.wiki.gg/wiki/Caleb:_Netherlord_Rehearsal",
   },
