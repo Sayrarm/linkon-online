@@ -3497,4 +3497,17 @@ Tap "Invite Friends" to copy a prewritten
 message containing your unique link. Share
 it on social media platforms such as X. Friends who visit the event page through your link and complete the assist will help you complete the task.`,
   },
+  {
+    id: 254,
+    name: "Anniversary Presale",
+    image: "../assets/events/anniversary-presale-2026.png",
+    cardIds: [],
+    startDate: "2026-12-26T05:00:00",
+    endDate: "2026-12-29T04:59:59",
+    rerun: false,
+    active: true,
+    type: "event",
+    link: "",
+    text: ``,
+  },
 ];

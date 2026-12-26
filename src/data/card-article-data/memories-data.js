@@ -8065,7 +8065,7 @@ export const memoriesData = [
   {
     id: 454,
     char: "Rafayel",
-    name: "N/n",
+    name: "Burning Embrace",
     image: "../assets/pictures/Rafayel/Rafayel_454.jpg",
     imageSmall: "../assets/pictures/card-middle/Rafayel_454.png",
     stellaName: "",
@@ -8083,7 +8083,7 @@ export const memoriesData = [
   {
     id: 455,
     char: "Xavier",
-    name: "N/n",
+    name: "Unquiet Throne",
     image: "../assets/pictures/Xavier/Xavier_455.jpg",
     imageSmall: "../assets/pictures/card-middle/Xavier_455.png",
     stellaName: "",
@@ -8101,7 +8101,7 @@ export const memoriesData = [
   {
     id: 456,
     char: "Zayne",
-    name: "N/n",
+    name: "Foretold Arrival",
     image: "../assets/pictures/Zayne/Zayne_456.jpg",
     imageSmall: "../assets/pictures/card-middle/Zayne_456.png",
     stellaName: "",
@@ -8119,7 +8119,7 @@ export const memoriesData = [
   {
     id: 457,
     char: "Sylus",
-    name: "N/n",
+    name: "Crimson Captives",
     image: "../assets/pictures/Sylus/Sylus_457.jpg",
     imageSmall: "../assets/pictures/card-middle/Sylus_457.png",
     stellaName: "",
@@ -8137,7 +8137,7 @@ export const memoriesData = [
   {
     id: 458,
     char: "Caleb",
-    name: "N/n",
+    name: "Fevered Dreams",
     image: "../assets/pictures/Caleb/Caleb_458.jpg",
     imageSmall: "../assets/pictures/card-middle/Caleb_458.png",
     stellaName: "",
