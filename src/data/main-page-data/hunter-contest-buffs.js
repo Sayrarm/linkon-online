@@ -383,8 +383,31 @@ export const hunterContestBuffs = [
     teamCStella1Count: 3,
     teamCStella2: "../assets/icons/amber.png",
     teamCStella2Count: 1,
-    teamC:
-      "Advancement: Increases CRIT DMG of all allied units.",
+    teamC: "Advancement: Increases CRIT DMG of all allied units.",
+
+    active: false,
+  },
+  {
+    id: 16,
+    teamAStella1: "../assets/icons/pearl.png",
+    teamAStella1Count: 5,
+    teamAStella2: "../assets/icons/ruby.png",
+    teamAStella2Count: 1,
+    teamA:
+      "Contested Defense: When you or your Companion casts an Active Skill, both you and your Companion gain 180% DEF for 4s. This effect can stack up to 2 times, with DEF increasing by 430% at the second stack.",
+
+    teamBStella1: "../assets/icons/emerald.png",
+    teamBStella1Count: 4,
+    teamBStella2: "../assets/icons/violet.png",
+    teamBStella2Count: 1,
+    teamB:
+      "Press On Coupling: After using the Support Skill, enemies take 30% increased damage from non-Basic Attacks for 3s",
+
+    teamCStella1: "../assets/icons/sapphire.png",
+    teamCStella1Count: 3,
+    teamCStella2: "../assets/icons/ruby.png",
+    teamCStella2Count: 1,
+    teamC: "Empowerment: Increases ATK of all allied units.",
 
     active: true,
   },

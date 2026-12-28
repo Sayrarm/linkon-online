@@ -75,8 +75,8 @@ function HunterContestBlock() {
           <h3>Hunter Contest</h3>
           <FlexibleTimer
             key={timezone}
-            startDateTime="2026-05-04T05:00:00"
-            endDateTime="2026-05-17T23:59:59"
+            startDateTime="2026-12-28T05:00:00"
+            endDateTime="2027-01-11T04:59:59"
             autoRefresh={true}
           />
         </div>
