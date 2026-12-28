@@ -3436,7 +3436,7 @@ export const eventsData = [
     startDate: "2026-12-21T05:00:00",
     endDate: "2026-12-28T04:59:59",
     rerun: false,
-    active: true,
+    active: false,
     type: "double-protocore",
     link: "https://loveanddeepspace.wiki.gg/wiki/Hunting_Season#Core_Hunt",
   },
