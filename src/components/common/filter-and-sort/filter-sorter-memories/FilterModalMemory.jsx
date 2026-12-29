@@ -161,6 +161,7 @@ const FilterModalMemory = forwardRef(
           { value: "festive-blessing", label: "Festive Blessing" },
           { value: "sweetie-silk", label: "Sweetie Silk" },
           { value: "touring-in-love", label: "Touring In Love" },
+          { value: "somnia-susurrata", label: "Somnia Susurrata" },
         ];
 
         const optionsAvailability = [

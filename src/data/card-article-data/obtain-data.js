@@ -38,7 +38,8 @@ export const obtainData = [
       290, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 313, 314,
       315, 316, 317, 318, 320, 321, 323, 325, 326, 327, 328, 329, 330, 331, 332,
       333, 334, 335, 348, 349, 350, 351, 358, 359, 361, 385, 386, 412, 413, 420,
-      423, 424, 425, 426, 427, 429, 433, 434, 435, 436, 437, 438, 444, 445,
+      423, 424, 425, 426, 427, 429, 433, 434, 435, 436, 437, 438, 444, 445, 449,
+      450, 451, 452, 453,
     ],
     description: "Can be obtain for 'Deepspace Wish' (Event Banner).",
     image: "../assets/main-page/modal-window/limited-banner.png",
@@ -76,7 +77,7 @@ export const obtainData = [
       260, 261, 262, 263, 264, 267, 307, 309, 311, 319, 320, 321, 323, 325, 326,
       327, 328, 329, 330, 331, 332, 333, 334, 335, 348, 349, 350, 351, 337, 339,
       341, 343, 346, 354, 355, 356, 357, 399, 401, 414, 415, 416, 419, 428, 308,
-      215, 120, 440,
+      215, 120, 440, 441, 442, 443, 444, 445,
     ],
     description: "Can be obtain from 'Wish' -> 'Galaxy Explorer'",
     image: "../assets/main-page/modal-window/galaxy-explorer.png",
@@ -87,7 +88,7 @@ export const obtainData = [
     memories: [
       409, 410, 13, 14, 16, 397, 62, 63, 68, 69, 72, 130, 146, 149, 152, 154,
       155, 227, 242, 244, 248, 249, 251, 322, 336, 338, 342, 344, 398, 417, 418,
-      431, 432,
+      431, 432, 447, 448,
     ],
     description:
       "Can be obtain from 'Promise' (check your 'Agenda'). 'Promise' is limited, can be rerun of memories from past 'Promises' in 'Shop', check the news.",
@@ -117,6 +118,14 @@ export const obtainData = [
       "An Event where you can get certain Memories. This event is limited in time.",
     image: "../assets/main-page/modal-window/illusia-locus-event.png",
     bannerType: "illusia-locus",
+  },
+  {
+    obtain: "Somnia Susurrata",
+    memories: [454, 455, 456, 457, 458],
+    description:
+      "An Event where you can get certain Memories. This event is limited in time.",
+    image: "../assets/main-page/modal-window/somnia-susurrata.png",
+    bannerType: "somnia-susurrata",
   },
   {
     obtain: "Birthday Event",
@@ -226,7 +235,8 @@ export const obtainData = [
       75, 76, 64, 148, 243, 339, 11, 12, 66, 151, 246, 341, 9, 17, 67, 153, 356,
       357, 247, 166, 167, 343, 15, 261, 262, 70, 77, 78, 346, 8, 7, 399, 401,
       414, 415, 419, 428, 422, 411, 384, 191, 39, 89, 277, 181, 371, 274, 367,
-      439, 440, 444, 445, 441, 443, 442,
+      439, 440, 444, 445, 441, 443, 442, 446, 447, 448, 449, 450, 451, 452, 453,
+      454, 455, 456, 457, 458,
     ],
     description: "Memory from 'Events'.",
     image: "../assets/main-page/modal-window/events.png",

@@ -84,6 +84,10 @@ function FilterSortBarBanners({
         value: "touring-in-love",
         label: t("FilterSortBarBanners.types.touring-in-love"),
       },*/
+    /*{
+        value: "somnia-susurrata",
+        label: t("FilterSortBarBanners.types.somnia-susurrata"),
+      },*/
     {
       value: "kitty-tokens",
       label: t("FilterSortBarBanners.types.kittyTokens"),

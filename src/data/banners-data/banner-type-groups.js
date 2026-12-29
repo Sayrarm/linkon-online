@@ -4,6 +4,7 @@ export const BANNER_TYPE_GROUPS = {
   "oracle-of-stars": ["oracle-of-stars"],
   "fondness-treasure": ["fondness-treasure"],
   "illusia-locus": ["illusia-locus"],
+  "somnia-susurrata": ["somnia-susurrata"],
   "10-days-with-you": ["10-days-with-you"],
   "heartfelt-gift": ["heartfelt-gift"],
   "kitty-tokens": ["kitty-tokens"],
