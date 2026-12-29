@@ -440,6 +440,7 @@ function Showcase() {
                 className={`${styles.teamNameButton} ${
                   activeTeamIndex === index ? styles.activeTab : ""
                 }`}
+                title={t("Showcase.tabTooltip")}
                 onClick={() => {
                   // Не переключаем, если только что было перетаскивание
                   if (dragState.current.moved) return;
@@ -460,7 +461,10 @@ function Showcase() {
               </button>
             </div>
           ))}
-          <button className={styles.addTeamButton} onClick={addNewTeam}>
+          <button
+            className={styles.addTeamButton}
+            onClick={addNewTeam}
+          >
             {t("Showcase.addTeamButton")}
           </button>
 

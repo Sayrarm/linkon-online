@@ -493,6 +493,8 @@ export const ru = {
       saveButton: "Сохранить",
       miniModeOn: "Сменить на мини режим",
       miniModeOff: "Сменить на фулл режим",
+      tabTooltip:
+        "кликни правой кнопкой мыши/долгий тап для переименования команды",
     },
     KitCombatTable: {
       support: "Навык Поддержки",

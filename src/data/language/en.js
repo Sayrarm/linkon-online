@@ -491,6 +491,7 @@ export const en = {
       saveButton: "Save",
       miniModeOn: "Switch to mini mode",
       miniModeOff: "Switch to full mode",
+      tabTooltip: "right click or long tap to rename team",
     },
     KitCombatTable: {
       support: "Support Skill",
