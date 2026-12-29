@@ -30,6 +30,7 @@
   background-color: var(--bg-glass-dark) !important;
   border-radius: 5px 5px 0 0;
   transition: color 0.3s;
+  height: 100%;
 }
 
 .tabWrapper {
@@ -198,6 +199,31 @@
 
 .critDmgSubtext span {
   color: var(--green-button) !important;
+}
+
+.tabWrapper {
+  position: relative;
+  transition: transform 0.15s ease;
+}
+
+.dragging {
+  opacity: 0.5;
+  z-index: 10;
+  cursor: grabbing;
+  pointer-events: none;
+}
+
+.dragOver {
+  outline: 2px dashed var(--a);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.teamNameButton {
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
 }
 /******************************MEDIA********************************/
 
