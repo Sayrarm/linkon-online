@@ -1416,7 +1416,7 @@ export const memoriesData = [
     rarityStars: 5,
     stella: "../assets/icons/sapphire.png",
     placement: "../assets/icons/lunar.png",
-    talent: "../assets/icons/atk.png",
+    talent: "../assets/icons/def.png",
     link: "",
     release: "2024-07-15",
   },
