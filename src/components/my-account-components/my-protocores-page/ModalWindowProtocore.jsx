@@ -2,10 +2,28 @@ import React, {
   useState,
   useImperativeHandle,
   forwardRef,
-  useRef,
+  useContext,
+  useMemo,
 } from "react";
 import { Button, Modal, Select, InputNumber, Form, Space } from "antd";
-import { MinusCircleOutlined, PlusOutlined } from "@ant-design/icons";
+import {
+  MinusCircleOutlined,
+  PlusOutlined,
+  HolderOutlined,
+} from "@ant-design/icons";
+import {
+  DndContext,
+  PointerSensor,
+  useSensor,
+  useSensors,
+} from "@dnd-kit/core";
+import { restrictToVerticalAxis } from "@dnd-kit/modifiers";
+import {
+  SortableContext,
+  useSortable,
+  verticalListSortingStrategy,
+} from "@dnd-kit/sortable";
+import { CSS } from "@dnd-kit/utilities";
 import { protocoreTypes } from "@data";
 import {
   addProtocore,
@@ -13,6 +31,54 @@ import {
   updateProtocoreInAllCards,
 } from "@localstorage";
 import { useTranslation } from "react-i18next";
+
+const RowContext = React.createContext({});
+
+const DragHandle = () => {
+  const { setActivatorNodeRef, listeners, attributes } = useContext(RowContext);
+  return (
+    <Button
+      type="text"
+      size="small"
+      icon={<HolderOutlined />}
+      style={{ cursor: "move", color: "#8c8c8c" }}
+      ref={setActivatorNodeRef}
+      {...attributes}
+      {...listeners}
+    />
+  );
+};
+
+const SortableItem = ({ id, children }) => {
+  const {
+    setNodeRef,
+    setActivatorNodeRef,
+    attributes,
+    listeners,
+    transform,
+    transition,
+    isDragging,
+  } = useSortable({ id });
+
+  const style = {
+    transform: CSS.Translate.toString(transform),
+    transition,
+    ...(isDragging ? { position: "relative", zIndex: 9999 } : {}),
+  };
+
+  const contextValue = useMemo(
+    () => ({ setActivatorNodeRef, listeners, attributes }),
+    [setActivatorNodeRef, listeners, attributes],
+  );
+
+  return (
+    <RowContext.Provider value={contextValue}>
+      <div ref={setNodeRef} style={style}>
+        {children}
+      </div>
+    </RowContext.Provider>
+  );
+};
 
 const ModalWindowProtocore = forwardRef((props, ref) => {
   const {
@@ -27,8 +93,12 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
   const [selectedType, setSelectedType] = useState(null);
   const [editingProtocore, setEditingProtocore] = useState(null);
 
-  const formRef = useRef(null);
+  const [form] = Form.useForm();
   const { t } = useTranslation();
+
+  const sensors = useSensors(
+    useSensor(PointerSensor, { activationConstraint: { distance: 1 } }),
+  );
 
   const protocoreTypeKeys = Object.keys(protocoreTypes);
   const stellactrumColors = [
@@ -81,19 +151,12 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
     return statData.values[level] || null;
   };
 
-  const getForm = () => {
-    return formRef.current;
-  };
-
   useImperativeHandle(ref, () => ({
     showModal: (protocore = null) => {
       setOpen(true);
       setEditingProtocore(protocore);
 
       setTimeout(() => {
-        const form = getForm();
-        if (!form) return;
-
         if (protocore) {
           setSelectedType(protocore.type);
           form.setFieldsValue({
@@ -119,8 +182,6 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
   }));
 
   const updateMainStatValue = () => {
-    const form = getForm();
-    if (!form) return;
     const type = form.getFieldValue("type");
     const level = form.getFieldValue("level");
     const mainStat = form.getFieldValue("mainStat");
@@ -134,8 +195,6 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
 
   const handleTypeChange = (type) => {
     setSelectedType(type);
-    const form = getForm();
-    if (!form) return;
     if (!type) {
       form.setFieldsValue({ mainStat: undefined, mainStatValue: undefined });
       return;
@@ -161,13 +220,6 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
   const handleOk = async () => {
     try {
       setLoading(true);
-      const form = getForm();
-      if (!form) {
-        console.error("Form not available");
-        setLoading(false);
-        return;
-      }
-
       const values = await form.validateFields();
 
       const substatsWithValues = values.substats
@@ -229,10 +281,7 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
 
   const handleCancel = () => {
     setOpen(false);
-    const form = getForm();
-    if (form) {
-      form.resetFields();
-    }
+    form.resetFields();
     setSelectedType(null);
     setEditingProtocore(null);
   };
@@ -240,10 +289,6 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
   const availableMainStats = selectedType
     ? getAvailableMainStatsForType(selectedType)
     : [];
-  const currentMainStat = (() => {
-    const form = getForm();
-    return form ? form.getFieldValue("mainStat") : null;
-  })();
 
   const typeOptions = protocoreTypeKeys.map((key) => ({
     label: protocoreTypes[key].name,
@@ -323,7 +368,7 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
       )}
 
       <Form
-        ref={formRef}
+        form={form}
         layout="vertical"
         initialValues={{
           level: 0,
@@ -351,13 +396,7 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
           <Select
             placeholder={t("ModalWindowProtocore.placeholderType")}
             options={typeOptions}
-            onChange={(value) => {
-              const form = getForm();
-              if (form) {
-                form.setFieldsValue({ type: value });
-              }
-              handleTypeChange(value);
-            }}
+            onChange={(value) => handleTypeChange(value)}
           />
         </Form.Item>
 
@@ -410,8 +449,6 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
               },
               {
                 validator: (_, value) => {
-                  const form = getForm();
-                  if (!form) return Promise.resolve();
                   const type = form.getFieldValue("type");
                   if (!type) {
                     return Promise.reject(
@@ -439,15 +476,8 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
                   : t("ModalWindowProtocore.placeholderMainStat2")
               }
               disabled={!selectedType}
-              value={currentMainStat}
               options={mainStatOptions}
-              onChange={(value) => {
-                const form = getForm();
-                if (form) {
-                  form.setFieldsValue({ mainStat: value });
-                }
-                updateMainStatValue();
-              }}
+              onChange={() => updateMainStatValue()}
             />
           </Form.Item>
 
@@ -474,86 +504,113 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
 
         <Form.Item label={t("ModalWindowProtocore.titleSubstats")}>
           <Form.List name="substats">
-            {(fields, { add, remove }) => (
-              <>
-                {fields.map((field, index) => (
-                  <Space
-                    key={field.key}
-                    style={{ display: "flex", marginBottom: 8 }}
-                    align="baseline"
+            {(fields, { add, remove, move }) => {
+              const onDragEnd = ({ active, over }) => {
+                if (!over || active.id === over.id) return;
+                const activeIndex = fields.findIndex(
+                  (f) => f.key === active.id,
+                );
+                const overIndex = fields.findIndex((f) => f.key === over.id);
+                if (activeIndex !== -1 && overIndex !== -1) {
+                  move(activeIndex, overIndex);
+                }
+              };
+
+              return (
+                <DndContext
+                  sensors={sensors}
+                  modifiers={[restrictToVerticalAxis]}
+                  onDragEnd={onDragEnd}
+                >
+                  <SortableContext
+                    items={fields.map((f) => f.key)}
+                    strategy={verticalListSortingStrategy}
                   >
-                    <Form.Item
-                      name={[field.name, "stat"]}
-                      rules={[
-                        {
-                          required: true,
-                          message: t("ModalWindowProtocore.messageSubstats"),
-                        },
-                      ]}
-                      style={{ flex: 1, marginBottom: 0 }}
-                    >
-                      <Select
-                        placeholder={t(
-                          "ModalWindowProtocore.placeholderSubstats",
-                          { number: index + 1 },
-                        )}
-                        style={{ width: "230px" }}
-                        options={substatOptions}
-                      />
-                    </Form.Item>
+                    {fields.map((field, index) => (
+                      <SortableItem key={field.key} id={field.key}>
+                        <Space
+                          style={{ display: "flex", marginBottom: 8 }}
+                          align="baseline"
+                        >
+                          <Form.Item
+                            name={[field.name, "stat"]}
+                            rules={[
+                              {
+                                required: true,
+                                message: t(
+                                  "ModalWindowProtocore.messageSubstats",
+                                ),
+                              },
+                            ]}
+                            style={{ flex: 1, marginBottom: 0 }}
+                          >
+                            <Select
+                              placeholder={t(
+                                "ModalWindowProtocore.placeholderSubstats",
+                                { number: index + 1 },
+                              )}
+                              style={{ width: "220px" }}
+                              options={substatOptions}
+                            />
+                          </Form.Item>
 
-                    <Form.Item
-                      name={[field.name, "value"]}
-                      rules={[
-                        {
-                          required: true,
-                          message: t(
-                            "ModalWindowProtocore.messageSubstatsValue",
-                          ),
-                        },
-                      ]}
-                      style={{ marginBottom: 0 }}
-                    >
-                      <InputNumber
-                        placeholder={t(
-                          "ModalWindowProtocore.placeholderSubstatsValue",
-                        )}
-                        style={{ width: "100px" }}
-                        min={0}
-                        step={0.1}
-                        inputMode="decimal"
-                        pattern="[0-9.]*"
-                        parser={numberParser}
-                        formatter={(value) => {
-                          if (!value) return "";
-                          // Показываем значение с точкой для единообразия
-                          return String(value).replace(/,/g, ".");
-                        }}
-                      />
-                    </Form.Item>
+                          <Form.Item
+                            name={[field.name, "value"]}
+                            rules={[
+                              {
+                                required: true,
+                                message: t(
+                                  "ModalWindowProtocore.messageSubstatsValue",
+                                ),
+                              },
+                            ]}
+                            style={{ marginBottom: 0 }}
+                          >
+                            <InputNumber
+                              placeholder={t(
+                                "ModalWindowProtocore.placeholderSubstatsValue",
+                              )}
+                              style={{ width: "60px" }}
+                              min={0}
+                              step={0.1}
+                              inputMode="decimal"
+                              pattern="[0-9.]*"
+                              parser={numberParser}
+                              formatter={(value) => {
+                                if (!value) return "";
+                                return String(value).replace(/,/g, ".");
+                              }}
+                            />
+                          </Form.Item>
 
-                    {fields.length > 1 && (
-                      <MinusCircleOutlined
-                        onClick={() => remove(field.name)}
-                        style={{ color: "#8e1111" }}
-                      />
-                    )}
-                  </Space>
-                ))}
-                {fields.length < 4 && (
-                  <Form.Item>
-                    <Button
-                      type="dashed"
-                      onClick={() => add({ stat: null, value: null })}
-                      block
-                      icon={<PlusOutlined />}
-                    >
-                      {t("ModalWindowProtocore.addSubstatButton")}
-                    </Button>
-                  </Form.Item>
-                )}
-              </>
-            )}
+                          {fields.length > 1 && (
+                            <MinusCircleOutlined
+                              onClick={() => remove(field.name)}
+                              style={{ color: "#8e1111" }}
+                            />
+                          )}
+
+                          <DragHandle />
+                        </Space>
+                      </SortableItem>
+                    ))}
+                  </SortableContext>
+
+                  {fields.length < 4 && (
+                    <Form.Item>
+                      <Button
+                        type="dashed"
+                        onClick={() => add({ stat: null, value: null })}
+                        block
+                        icon={<PlusOutlined />}
+                      >
+                        {t("ModalWindowProtocore.addSubstatButton")}
+                      </Button>
+                    </Form.Item>
+                  )}
+                </DndContext>
+              );
+            }}
           </Form.List>
         </Form.Item>
       </Form>
