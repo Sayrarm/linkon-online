@@ -259,3 +259,10 @@
     font-size: 12px;
   }
 }
+
+@media (max-width: 376px) {
+  .protocoreBlock {
+    width: 170px;
+  }
+
+}

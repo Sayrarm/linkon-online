@@ -13,7 +13,8 @@ import {
 } from "@ant-design/icons";
 import {
   DndContext,
-  PointerSensor,
+  MouseSensor,
+  TouchSensor,
   useSensor,
   useSensors,
 } from "@dnd-kit/core";
@@ -97,7 +98,15 @@ const ModalWindowProtocore = forwardRef((props, ref) => {
   const { t } = useTranslation();
 
   const sensors = useSensors(
-    useSensor(PointerSensor, { activationConstraint: { distance: 1 } }),
+    useSensor(MouseSensor, {
+      activationConstraint: { distance: 1 },
+    }),
+    useSensor(TouchSensor, {
+      activationConstraint: {
+        delay: 50, // удержание 50 мс для активации
+        tolerance: 30, // допустимое смещение пальца 5px, превышение отменяет
+      },
+    }),
   );
 
   const protocoreTypeKeys = Object.keys(protocoreTypes);
