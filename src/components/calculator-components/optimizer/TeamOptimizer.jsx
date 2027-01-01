@@ -202,6 +202,10 @@ function TeamOptimizer() {
         setData((prev) => ({ ...prev, deltaProtocore_1: option }));
     const handleDeltaChange2 = (option) =>
         setData((prev) => ({ ...prev, deltaProtocore_2: option }));
+  const handleDeltaChange3 = (option) =>
+    setData((prev) => ({ ...prev, deltaProtocore_3: option }));
+  const handleDeltaChange4 = (option) =>
+    setData((prev) => ({ ...prev, deltaProtocore_4: option }));
 
     const clearAll = () => {
         if (!window.confirm(t('TeamOptimizer.alertClearAll')))
@@ -253,13 +257,15 @@ function TeamOptimizer() {
         setTimeout(() => {
             try {
                 const targets = {
-                    beta1: data.betaProtocore_1?.value,
-                    beta2: data.betaProtocore_2?.value,
-                    delta: data.deltaProtocore_1?.value,        // ← для обратной совместимости
-                    delta1: data.deltaProtocore_1?.value,
-                    delta2: data.deltaProtocore_2?.value,
-                    subStat1: data.subStat1?.value,
-                    subStat2: data.subStat2?.value,
+                  beta1: data.betaProtocore_1?.value,
+                  beta2: data.betaProtocore_2?.value,
+                  delta: data.deltaProtocore_1?.value, // ← для обратной совместимости
+                  delta1: data.deltaProtocore_1?.value,
+                  delta2: data.deltaProtocore_2?.value,
+                  delta3: data.deltaProtocore_3?.value,
+                  delta4: data.deltaProtocore_4?.value,
+                  subStat1: data.subStat1?.value,
+                  subStat2: data.subStat2?.value,
                 };
 
                 const context = {
@@ -414,182 +420,184 @@ function TeamOptimizer() {
     };
 
     return (
-        <section className={styles.container}>
-            <nav className={styles.navigation}>
-                <div className={styles.companionsContainer}>
-                    <ChooseCompanion
-                        selectedCompanion={data.selectedCompanion}
-                        onSelectCompanion={handleSelectCompanion}
-                    />
-                    <ChooseWeapon
-                        selectedMCWeapon={data.selectedWeapon}
-                        onSelectMCWeapon={handleSelectWeapon}
-                    />
-                </div>
-
-                <div className={styles.selectMenu}>
-                    <div className={styles.protoSelectContainer}>
-                        {t('TeamOptimizer.excludeText')}
-                        <div className={styles.selectContainer}>
-                            <Select
-                                isMulti
-                                options={exclusionOptions}
-                                value={data.excludedCards || []}
-                                onChange={handleExcludedCardsChange}
-                                className={styles.select}
-                                placeholder={t('TeamOptimizer.excludePlaceholder')}
-                                isSearchable
-                                formatOptionLabel={formatCardOption}
-                            />
-                        </div>
-                    </div>
-                    <div className={styles.protoSelectContainer}>
-                        {t('TeamOptimizer.chooseProtocoresText')}
-                        <div className={styles.selectContainer}>
-                            Beta 1:
-                            <Select
-                                placeholder={t('TeamOptimizer.chooseBetaPlaceholder')}
-                                options={betaProtocoreOptions}
-                                value={data.betaProtocore_1}
-                                onChange={handleBetaChange1}
-                                className={styles.select}
-                                isClearable
-                                isSearchable={false}
-                            />
-                        </div>
-                        <div className={styles.selectContainer}>
-                            Beta 2:
-                            <Select
-                                placeholder={t('TeamOptimizer.chooseBetaPlaceholder')}
-                                options={betaProtocoreOptions}
-                                value={data.betaProtocore_2}
-                                onChange={handleBetaChange2}
-                                className={styles.select}
-                                isClearable
-                                isSearchable={false}
-                            />
-                        </div>
-                        <div className={styles.selectContainer}>
-                            Delta 1:
-                            <Select
-                                placeholder={t('TeamOptimizer.chooseDeltaPlaceholder')}
-                                options={deltaProtocoreOptions}
-                                value={data.deltaProtocore_1}
-                                onChange={handleDeltaChange1}
-                                className={styles.select}
-                                isClearable
-                                isSearchable={false}
-                            />
-                        </div>
-                        <div className={styles.selectContainer}>
-                            Delta 2:
-                            <Select
-                                placeholder={t('TeamOptimizer.chooseDeltaPlaceholder')}
-                                options={deltaProtocoreOptions}
-                                value={data.deltaProtocore_2}
-                                onChange={handleDeltaChange2}
-                                className={styles.select}
-                                isClearable
-                                isSearchable={false}
-                            />
-                        </div>
-                    </div>
-
-                </div>
-            </nav>
-
-            <section className={styles.cardsContainer}>
-                {CARD_SLOTS.map((slot) => (
-                    <article key={slot.id} className={styles.articleContainer}>
-                        <RenderCardSlot
-                            card={data.cards[slot.id]}
-                            placement={slot.placement}
-                            index={slot.index}
-                            getCardData={getCardData}
-                            cardModalRef={modalChooseCardRef}
-                            smallCard={true}
-                            showProtocores={false}
-                            className={`${styles.choosenCard} ${!data.cards[slot.id] ? styles.emptySlot : ""}`}
-                            showCardSlotEquipped={false}
-                        />
-
-                        {activeResults && activeResults[slot.id] && (
-                            <div className={styles.resultProtocores}>
-                                {Object.entries(activeResults[slot.id]).map(
-                                    ([type, protocore]) =>
-                                        protocore && (
-                                            <div
-                                                key={type}
-                                                className={styles.resultProtocore}
-                                            >
-                                                <ProtocoreBlock
-                                                    protocore={protocore}
-                                                    hideChange={true}
-                                                    hideDelete={true}
-                                                    cardImage={findCardForProtocore(protocore.id)}
-                                                />
-                                            </div>
-                                        ),
-                                )}
-                            </div>
-                        )}
-                    </article>
-                ))}
-            </section>
-
-            <div className={styles.buttonsContainer}>
-                <button className={styles.clearButton} onClick={clearAll}>
-                    {t('TeamOptimizer.clearButton')}
-                </button>
-                <button
-                    className={styles.startButton}
-                    onClick={startOptimization}
-                    disabled={isOptimizing}
-                >
-                    {isOptimizing ? t('TeamOptimizer.startButtonActive') : t('TeamOptimizer.startButton')}
-                </button>
-                <button
-                    className={styles.sendButton}
-                    onClick={handleEquipOnCards}
-                    disabled={!activeResults || isOptimizing || isEquipping || isSending}
-                >
-                    {isEquipping ? t('TeamOptimizer.equipButtonActive') : t('TeamOptimizer.equipButton')}
-                </button>
-                <button
-                    className={styles.sendButton}
-                    onClick={handleSendToShowcase}
-                    disabled={!activeResults || isOptimizing || isSending || isEquipping}
-                >
-                    {isSending ? t('TeamOptimizer.sendButtonActive') : t('TeamOptimizer.sendButton')}
-                </button>
-            </div>
-
-            {/* Индикатор загрузки */}
-            {isOptimizing && (
-                <div className={styles.loadingIndicator}>
-                    {progressText || t('TeamOptimizer.progressText')}
-                </div>
-            )}
-
-            <div className={styles.resultContainer}>
-                {builds.length > 0 && (
-                    <StatsComparisonTable
-                        beforeStats={oldTeamStats}
-                        beforeDamage={oldDamageData}
-                        builds={builds}
-                        activeIndex={activeBuildIndex}
-                        onSelectBuild={setActiveBuildIndex}
-                        defaultSortKey={damageType}
-                    />
-                )}
-
-            </div>
-
-            <ModalChooseCard
-                ref={modalChooseCardRef}
-                onSelectCard={handleSelectCard}
+      <section className={styles.container}>
+        <nav className={styles.navigation}>
+          <div className={styles.companionsContainer}>
+            <ChooseCompanion
+              selectedCompanion={data.selectedCompanion}
+              onSelectCompanion={handleSelectCompanion}
             />
+            <ChooseWeapon
+              selectedMCWeapon={data.selectedWeapon}
+              onSelectMCWeapon={handleSelectWeapon}
+            />
+          </div>
+
+          <div className={styles.selectMenu}>
+            <div className={styles.protoSelectContainer}>
+              {t("TeamOptimizer.excludeText")}
+              <div className={styles.selectContainer}>
+                <Select
+                  isMulti
+                  options={exclusionOptions}
+                  value={data.excludedCards || []}
+                  onChange={handleExcludedCardsChange}
+                  className={styles.select}
+                  placeholder={t("TeamOptimizer.excludePlaceholder")}
+                  isSearchable
+                  formatOptionLabel={formatCardOption}
+                />
+              </div>
+            </div>
+            <div className={styles.protoSelectContainer}>
+              {t("TeamOptimizer.chooseProtocoresText")}
+              <div className={styles.selectContainer}>
+                Beta 1:
+                <Select
+                  placeholder={t("TeamOptimizer.chooseBetaPlaceholder")}
+                  options={betaProtocoreOptions}
+                  value={data.betaProtocore_1}
+                  onChange={handleBetaChange1}
+                  className={styles.select}
+                  isClearable
+                  isSearchable={false}
+                />
+              </div>
+              <div className={styles.selectContainer}>
+                Beta 2:
+                <Select
+                  placeholder={t("TeamOptimizer.chooseBetaPlaceholder")}
+                  options={betaProtocoreOptions}
+                  value={data.betaProtocore_2}
+                  onChange={handleBetaChange2}
+                  className={styles.select}
+                  isClearable
+                  isSearchable={false}
+                />
+              </div>
+              {[1, 2, 3, 4].map((n) => (
+                <div className={styles.selectContainer} key={n}>
+                  Delta {n}:
+                  <Select
+                    placeholder={t("TeamOptimizer.chooseDeltaPlaceholder")}
+                    options={deltaProtocoreOptions}
+                    value={data[`deltaProtocore_${n}`]}
+                    onChange={
+                      [
+                        handleDeltaChange1,
+                        handleDeltaChange2,
+                        handleDeltaChange3,
+                        handleDeltaChange4,
+                      ][n - 1]
+                    }
+                    className={styles.select}
+                    isClearable
+                    isSearchable={false}
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        </nav>
+
+        <section className={styles.cardsContainer}>
+          {CARD_SLOTS.map((slot) => (
+            <article key={slot.id} className={styles.articleContainer}>
+              <RenderCardSlot
+                card={data.cards[slot.id]}
+                placement={slot.placement}
+                index={slot.index}
+                getCardData={getCardData}
+                cardModalRef={modalChooseCardRef}
+                smallCard={true}
+                showProtocores={false}
+                className={`${styles.choosenCard} ${!data.cards[slot.id] ? styles.emptySlot : ""}`}
+                showCardSlotEquipped={false}
+              />
+
+              {activeResults && activeResults[slot.id] && (
+                <div className={styles.resultProtocores}>
+                  {Object.entries(activeResults[slot.id]).map(
+                    ([type, protocore]) =>
+                      protocore && (
+                        <div key={type} className={styles.resultProtocore}>
+                          <ProtocoreBlock
+                            protocore={protocore}
+                            hideChange={true}
+                            hideDelete={true}
+                            cardImage={findCardForProtocore(protocore.id)}
+                          />
+                        </div>
+                      ),
+                  )}
+                </div>
+              )}
+            </article>
+          ))}
         </section>
+
+        <div className={styles.buttonsContainer}>
+          <button className={styles.clearButton} onClick={clearAll}>
+            {t("TeamOptimizer.clearButton")}
+          </button>
+          <button
+            className={styles.startButton}
+            onClick={startOptimization}
+            disabled={isOptimizing}
+          >
+            {isOptimizing
+              ? t("TeamOptimizer.startButtonActive")
+              : t("TeamOptimizer.startButton")}
+          </button>
+          <button
+            className={styles.sendButton}
+            onClick={handleEquipOnCards}
+            disabled={
+              !activeResults || isOptimizing || isEquipping || isSending
+            }
+          >
+            {isEquipping
+              ? t("TeamOptimizer.equipButtonActive")
+              : t("TeamOptimizer.equipButton")}
+          </button>
+          <button
+            className={styles.sendButton}
+            onClick={handleSendToShowcase}
+            disabled={
+              !activeResults || isOptimizing || isSending || isEquipping
+            }
+          >
+            {isSending
+              ? t("TeamOptimizer.sendButtonActive")
+              : t("TeamOptimizer.sendButton")}
+          </button>
+        </div>
+
+        {/* Индикатор загрузки */}
+        {isOptimizing && (
+          <div className={styles.loadingIndicator}>
+            {progressText || t("TeamOptimizer.progressText")}
+          </div>
+        )}
+
+        <div className={styles.resultContainer}>
+          {builds.length > 0 && (
+            <StatsComparisonTable
+              beforeStats={oldTeamStats}
+              beforeDamage={oldDamageData}
+              builds={builds}
+              activeIndex={activeBuildIndex}
+              onSelectBuild={setActiveBuildIndex}
+              defaultSortKey={damageType}
+            />
+          )}
+        </div>
+
+        <ModalChooseCard
+          ref={modalChooseCardRef}
+          onSelectCard={handleSelectCard}
+        />
+      </section>
     );
 }
 
