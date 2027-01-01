@@ -8,7 +8,6 @@ import {
   getCardBaseStats,
   createBaseStatsCache,
   filterByStella,
-  filterByMainStatWithFallback,
   splitProtocoresByType,
   statMatches,
 } from "@data";
@@ -51,6 +50,15 @@ const sortSlotsByPotential = (slotIds, cards, getBaseStatsFn) => {
 
     return (cardA?.id || 0) - (cardB?.id || 0);
   });
+};
+
+// ===== Жёсткий фильтр по main stat (без fallback) =====
+// ← NEW: если нужного main stat нет — возвращаем пустой пул,
+// а не весь пул. Это гарантирует, что выбранный delta/beta
+// будет стоять именно там, где требуется, или слот останется пустым.
+const filterByMainStatStrict = (pool, mainStatFilter) => {
+  if (!mainStatFilter) return pool;
+  return pool.filter((p) => statMatches(p.mainStat, mainStatFilter));
 };
 
 // ===== Расчёт статов команды =====
@@ -120,12 +128,44 @@ const pickBestPairForSlot = ({
   const candidatesA = poolA.filter((p) => !usedIds.has(p.id));
   const candidatesB = poolB.filter((p) => !usedIds.has(p.id));
 
+  // Если нет ни A, ни B — слот пропускаем (останется пустым)
   if (candidatesA.length === 0 && candidatesB.length === 0) {
     return null;
   }
 
+  // Если B (beta/delta) нет — ставим только A (alpha/gamma), если он есть.
+  // Это позволяет слоту быть частично заполненным, но не ломает оптимизацию.
+  if (candidatesB.length === 0) {
+    if (candidatesA.length === 0) return null;
+    // Ставим лучший A без B
+    let bestA = null;
+    let bestDamage = -Infinity;
+    for (const a of candidatesA) {
+      const trialResults = {
+        ...currentResults,
+        [slotId]: isSolar
+          ? { alpha: a, beta: null }
+          : { gamma: a, delta: null },
+      };
+      const damage = evaluateTeamDamage(
+        cards,
+        trialResults,
+        context,
+        damageType,
+        getBaseStatsFn,
+      );
+      if (damage > bestDamage) {
+        bestDamage = damage;
+        bestA = a;
+      }
+    }
+    return isSolar
+      ? { alpha: bestA, beta: null }
+      : { gamma: bestA, delta: null };
+  }
+
   const listA = candidatesA.length > 0 ? candidatesA : [null];
-  const listB = candidatesB.length > 0 ? candidatesB : [null];
+  const listB = candidatesB;
 
   let bestPair = null;
   let bestDamage = -Infinity;
@@ -259,7 +299,8 @@ export const optimizeTeam = ({
       if (!card) continue;
 
       const alphaPool = filterByStella(alpha, card);
-      const betaPool = filterByMainStatWithFallback(
+      // ← CHANGED: strict-фильтр вместо fallback
+      const betaPool = filterByMainStatStrict(
         filterByStella(beta, card),
         assignment[slotId],
       );
@@ -315,14 +356,24 @@ export const optimizeTeam = ({
     targets.delta4 || null,
   ];
 
-  const deltaAssignments = uniquePermutations(deltaTargets).map(
-    ([d1, d2, d3, d4]) => ({
-      lunar1: d1,
-      lunar2: d2,
-      lunar3: d3,
-      lunar4: d4,
-    }),
-  );
+  // ← NEW: если хоть один null — не перебираем перестановки
+  const hasNullDelta = deltaTargets.some((d) => !d);
+
+  const deltaAssignments = hasNullDelta
+    ? [
+        {
+          lunar1: deltaTargets[0],
+          lunar2: deltaTargets[1],
+          lunar3: deltaTargets[2],
+          lunar4: deltaTargets[3],
+        },
+      ]
+    : uniquePermutations(deltaTargets).map(([d1, d2, d3, d4]) => ({
+        lunar1: d1,
+        lunar2: d2,
+        lunar3: d3,
+        lunar4: d4,
+      }));
 
   let bestLunarResult = null;
   let bestLunarDamage = -Infinity;
@@ -338,7 +389,8 @@ export const optimizeTeam = ({
 
       const deltaFilter = assignment[slotId];
       const gammaPool = filterByStella(gamma, card);
-      const deltaPool = filterByMainStatWithFallback(
+      // ← CHANGED: strict-фильтр вместо fallback
+      const deltaPool = filterByMainStatStrict(
         filterByStella(delta, card),
         deltaFilter,
       );
@@ -410,7 +462,7 @@ export const optimizeTeam = ({
     lunar4: { gamma: null, delta: bestDeltaAssignment?.lunar4 || null },
   };
 
-  // Пулы по цвету + фильтр по main stat (для replace и swap)
+  // Пулы по цвету + strict-фильтр по main stat (для replace и swap)
   const solarPoolsBySlot = {};
   for (const slotId of solarSlots) {
     const card = cards[slotId];
@@ -419,10 +471,8 @@ export const optimizeTeam = ({
     const betaFilter = mainStatFilterBySlot[slotId]?.beta;
     solarPoolsBySlot[slotId] = {
       alpha: filterByStella(alpha, card),
-      beta: filterByMainStatWithFallback(
-        filterByStella(beta, card),
-        betaFilter,
-      ),
+      // ← CHANGED: strict-фильтр
+      beta: filterByMainStatStrict(filterByStella(beta, card), betaFilter),
     };
   }
 
@@ -434,10 +484,8 @@ export const optimizeTeam = ({
     const deltaFilter = mainStatFilterBySlot[slotId]?.delta;
     lunarPoolsBySlot[slotId] = {
       gamma: filterByStella(gamma, card),
-      delta: filterByMainStatWithFallback(
-        filterByStella(delta, card),
-        deltaFilter,
-      ),
+      // ← CHANGED: strict-фильтр
+      delta: filterByMainStatStrict(filterByStella(delta, card), deltaFilter),
     };
   }
 
@@ -470,8 +518,11 @@ export const optimizeTeam = ({
         const filterA = mainStatFilterBySlot[slotA]?.[type];
         const filterB = mainStatFilterBySlot[slotB]?.[type];
 
-        if (filterA && !statMatches(protoB.mainStat, filterA)) continue;
-        if (filterB && !statMatches(protoA.mainStat, filterB)) continue;
+        // ← CHANGED: защита от null + strict-проверка
+        if (filterA && (!protoB || !statMatches(protoB.mainStat, filterA)))
+          continue;
+        if (filterB && (!protoA || !statMatches(protoA.mainStat, filterB)))
+          continue;
 
         const trial = cloneResults(bestResults);
         trial[slotA][type] = protoB;
