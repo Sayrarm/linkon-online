@@ -19,23 +19,25 @@ const findCardById = (id) => {
 
 // ===== ДЕФОЛТНЫЕ ДАННЫЕ TEAM OPTIMIZER =====
 const getDefaultTeamOptimizerData = () => ({
-    selectedCompanion: null,
-    selectedWeapon: null,
-    betaProtocore_1: null,
-    betaProtocore_2: null,
-    deltaProtocore_1: null,
-    deltaProtocore_2: null,
-    mainStat: null,
-    subStat: null,
-    excludedCards: [],
-    cards: {
-        solar1: null,
-        solar2: null,
-        lunar1: null,
-        lunar2: null,
-        lunar3: null,
-        lunar4: null,
-    },
+  selectedCompanion: null,
+  selectedWeapon: null,
+  betaProtocore_1: null,
+  betaProtocore_2: null,
+  deltaProtocore_1: null,
+  deltaProtocore_2: null,
+  deltaProtocore_3: null,
+  deltaProtocore_4: null,
+  mainStat: null,
+  subStat: null,
+  excludedCards: [],
+  cards: {
+    solar1: null,
+    solar2: null,
+    lunar1: null,
+    lunar2: null,
+    lunar3: null,
+    lunar4: null,
+  },
 });
 
 // ===== ДЕФОЛТНЫЕ ДАННЫЕ MEMORY OPTIMIZER =====

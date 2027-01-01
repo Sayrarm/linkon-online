@@ -615,6 +615,7 @@ export const en = {
       equipButtonActive: "Equipping...",
       alertEquipOnCards: "Equip these protocores on the selected cards?",
       alertEquipSuccess: "Protocores equipped successfully!",
+      alertDeltaRequired: "Select all 4 Delta protocores!",
     },
     MemoryOptimizer: {
       alertClearAll: "Are you sure you want to clear all settings?",

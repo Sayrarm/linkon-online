@@ -618,6 +618,8 @@ export const ru = {
       equipButtonActive: "Экипировка...",
       alertEquipOnCards: "Экипировать эти протокоры на Воспоминания?",
       alertEquipSuccess: "Протокоры удачно экипированы!",
+      alertDeltaRequired:
+        "Выберите все 4 Delta протокора!",
     },
     MemoryOptimizer: {
       alertClearAll: "Вы уверены, что хотите сбросить все настройки?",
